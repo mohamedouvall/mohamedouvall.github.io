@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- apply saved/system theme before first paint to avoid flash -->
+<script>
+(function(){
+  var saved = localStorage.getItem('theme');
+  var light = saved ? saved === 'light' : matchMedia('(prefers-color-scheme: light)').matches;
+  if(light) document.documentElement.classList.add('light');
+})();
+</script>
+
+<title>Mohamedou M Vall | Electrical &amp; Electronics Engineer</title>
+<meta name="description" content="Portfolio of Mohamedou M Vall — Electrical &amp; Electronics Engineer focused on embedded systems, edge AI, unmanned systems, and flight control. Based in Ankara, Türkiye.">
+<meta name="author" content="Mohamedou M Vall">
+<link rel="canonical" href="https://mohamedouvall.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamedouvall.github.io/">
+<meta property="og:title" content="Mohamedou M Vall | Electrical & Electronics Engineer">
+<meta property="og:description" content="Embedded systems, edge AI, unmanned systems & flight control. PX4, MAVLink, Jetson Nano, YOLO.">
+<meta property="og:image" content="https://github.com/mohamedouvall.png">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mohamedou M Vall | Electrical & Electronics Engineer">
+<meta name="twitter:description" content="Embedded systems, edge AI, unmanned systems & flight control. PX4, MAVLink, Jetson Nano, YOLO.">
+<meta name="twitter:image" content="https://github.com/mohamedouvall.png">
+
+<meta name="theme-color" content="#0B2027" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F1E9" media="(prefers-color-scheme: light)">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://github.com/mohamedouvall.png">
+<link rel="manifest" href="manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohamedou M Vall",
+  "jobTitle": "Electrical & Electronics Engineer",
+  "url": "https://mohamedouvall.github.io/",
+  "image": "https://github.com/mohamedouvall.png",
+  "sameAs": [
+    "https://github.com/mohamedouvall",
+    "https://www.linkedin.com/in/mohamedou-m-vall-110789283/"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Gazi University"
+  },
+  "knowsLanguage": ["Turkish", "Arabic", "English", "French"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ankara",
+    "addressCountry": "TR"
+  }
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<nav>
+  <div class="nav-left" role="tablist" aria-label="Site sections">
+    <button class="tab" role="tab" data-page="home" id="tab-home" aria-controls="page-home" aria-selected="false">Mohamedou Vall<span class="underline"></span></button>
+    <button class="tab" role="tab" data-page="about" id="tab-about" aria-controls="page-about" aria-selected="false">About<span class="underline"></span></button>
+    <button class="tab" role="tab" data-page="projects" id="tab-projects" aria-controls="page-projects" aria-selected="false">Projects<span class="underline"></span></button>
+    <button class="tab" role="tab" data-page="work" id="tab-work" aria-controls="page-work" aria-selected="false">Experience<span class="underline"></span></button>
+  </div>
+  <div class="nav-right">
+    <a class="icon-link" href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+    </a>
+    <a class="icon-link" href="https://github.com/mohamedouvall" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
+    </a>
+    <button class="icon-link" id="themeToggle" aria-label="Toggle light and dark theme">
+      <svg id="iconMoon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg id="iconSun" viewBox="0 0 24 24" style="display:none" aria-hidden="true"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-19h0a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V1a1 1 0 0 1 1-1zm0 20a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM3.5 3.5a1 1 0 0 1 1.41 0L6.33 4.9A1 1 0 1 1 4.9 6.33L3.5 4.91a1 1 0 0 1 0-1.41zm14.17 14.17a1 1 0 0 1 1.41 0l1.42 1.42a1 1 0 0 1-1.42 1.41l-1.41-1.41a1 1 0 0 1 0-1.42zM0 12a1 1 0 0 1 1-1h2a1 1 0 0 1 0 2H1a1 1 0 0 1-1-1zm20 0a1 1 0 0 1 1-1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM3.5 20.5a1 1 0 0 1 0-1.41l1.4-1.42a1 1 0 1 1 1.43 1.42l-1.42 1.41a1 1 0 0 1-1.41 0zM17.67 6.33a1 1 0 0 1 0-1.42l1.41-1.41a1 1 0 1 1 1.42 1.41L19.08 6.33a1 1 0 0 1-1.41 0z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="main-content">
+
+  <!-- ============ HOME ============ -->
+  <div class="page" id="page-home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
+    <div class="fade greet"><span id="typed"></span><span class="type-cursor" aria-hidden="true"></span></div>
+    <h1 class="fade big-name">Mohamedou Vall<span>.</span></h1>
+    <p class="fade home-blurb">
+      Welcome to my page — feel free to read more <a href="#" data-goto="about">about me</a>,<br>
+      check out my <a href="#" data-goto="projects">projects</a>,
+      or see my <a href="#" data-goto="work">experience</a>.
+    </p>
+    <p class="fade home-sub">ELECTRICAL &amp; ELECTRONICS ENGINEER · EMBEDDED SYSTEMS · EDGE AI · UNMANNED SYSTEMS</p>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <div class="page" id="page-about" role="tabpanel" aria-labelledby="tab-about" tabindex="-1">
+    <h2 class="page-title fade">About</h2>
+
+    <div class="about-top fade">
+      <img class="avatar" src="https://github.com/mohamedouvall.png" alt="Mohamedou M Vall" width="150" height="150" loading="lazy" decoding="async">
+      <div class="about-lead">
+        <p>Hi, welcome to my page! I'm an <b>Electrical &amp; Electronics Engineer</b> based in Ankara, Türkiye, with hands-on experience in embedded systems, flight control, and real-time communication technologies. I've worked with <b>PX4 Autopilot</b>, <b>MAVLink</b>, sensor integration, and EMI/EMC testing, along with hardware validation and communication interface development for UAV systems.</p>
+        <p>I enjoy building systems where hardware and software work seamlessly together, especially in autonomous and connected platforms.</p>
+      </div>
+    </div>
+
+    <div class="fade">
+      <h3 class="block-title">Education</h3>
+      <div class="edu-item">
+        <div class="edu-name">Gazi University — B.Sc. Electrical and Electronics Engineering (2022 – 2026)</div>
+        <ul class="edu-sub">
+          <li>Ranked 3rd in department</li>
+          <li>IsDB–YTB Scholarship awardee</li>
+        </ul>
+      </div>
+      <div class="edu-item">
+        <div class="edu-name">Gazi University — Turkish Language Program (2021 – 2022)</div>
+      </div>
+    </div>
+
+    <div class="fade">
+      <h3 class="block-title">Skills</h3>
+
+      <h4 class="group-title">Flight &amp; Embedded</h4>
+      <div class="chips">
+        <span class="chip">PX4 Autopilot</span><span class="chip">MAVLink</span>
+        <span class="chip">Pixhawk</span><span class="chip">QGroundControl</span>
+        <span class="chip">Sensor Integration</span><span class="chip">EMI/EMC Testing</span>
+      </div>
+
+      <h4 class="group-title">Edge AI &amp; Vision</h4>
+      <div class="chips">
+        <span class="chip">Jetson Nano</span><span class="chip">YOLO</span>
+        <span class="chip">Real-time Detection</span><span class="chip">Low-latency Streaming</span>
+      </div>
+
+      <h4 class="group-title">Tools</h4>
+      <div class="chips">
+        <span class="chip">Git</span><span class="chip">Linux / WSL2</span>
+        <span class="chip">AutoCAD</span><span class="chip">Technical Documentation</span>
+      </div>
+
+      <h4 class="group-title">Languages</h4>
+      <div class="chips">
+        <span class="chip">Turkish</span><span class="chip">Arabic</span>
+        <span class="chip">English</span><span class="chip">French</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PROJECTS ============ -->
+  <div class="page" id="page-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="-1">
+    <h2 class="page-title fade">Projects</h2>
+
+    <div class="proj-card fade">
+      <div class="proj-head">
+        <div class="proj-name">AI-Powered UAV System for Search &amp; Rescue</div>
+        <a class="proj-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system/tree/main" target="_blank" rel="noopener">GitHub →</a>
+      </div>
+      <div class="proj-desc">
+        Graduation project (2025–2026), built with a project teammate: a semi-autonomous UAV enabling real-time on-board (edge) human detection with low-latency data transmission, designed end-to-end under embedded constraints.
+        <ul>
+          <li>Deployed YOLO-based human detection models optimized for Jetson Nano</li>
+          <li>Built the on-board inference + communication pipeline for low-latency streaming</li>
+          <li>Validated the system through field tests in realistic scenarios</li>
+        </ul>
+      </div>
+      <div class="proj-tags">
+        <span class="ptag">Jetson Nano</span><span class="ptag">YOLO</span>
+        <span class="ptag">PX4</span><span class="ptag">Edge AI</span>
+        <span class="ptag">Search &amp; Rescue</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <div class="page" id="page-work" role="tabpanel" aria-labelledby="tab-work" tabindex="-1">
+    <h2 class="page-title fade">Experience</h2>
+
+    <div class="fade">
+      <div class="work-item">
+        <div class="work-date">Feb 2026 – May 2026</div>
+        <div>
+          <div class="work-role">Computer Vision Engineer Intern</div>
+          <div class="work-org">Z-Sistem Aviation &amp; Informatics Industry · Ankara, Türkiye</div>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-date">Aug 2025 – Sep 2025</div>
+        <div>
+          <div class="work-role">Communication &amp; Information Technologies Intern</div>
+          <div class="work-org">Aselsan</div>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-date">Jul 2025 – Aug 2025</div>
+        <div>
+          <div class="work-role">Flight Control Systems Intern — PX4 Sensor Integration</div>
+          <div class="work-org">Infinitus Engineering and Software Inc.</div>
+          <ul class="work-detail">
+            <li>Integrated the AHRS-02-01 sensor with PX4 Autopilot via UART interface</li>
+            <li>Developed a custom binary protocol aligned with VN-100 packet format</li>
+            <li>Built and configured PX4 SITL and FMUv2 firmware using WSL2 + Ubuntu</li>
+            <li>Adapted PX4 parameters and validated real-time data flow on Pixhawk 2.4.8</li>
+            <li>Encoded orientation and IMU data (YPR, Accel, Gyro, Timestamp) in IEEE-754 format</li>
+            <li>Verified compatibility with EKF2 estimator via QGroundControl and MAVLink tools</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div>Last updated: Jul 17th, 2026 by Mohamedou M Vall</div>
+  <div class="foot-links">
+    <a href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/mohamedouvall" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
