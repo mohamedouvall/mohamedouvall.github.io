@@ -171,20 +171,22 @@
 
     <div class="proj-card fade">
       <div class="proj-head">
-        <div class="proj-name">AI-Powered UAV System for Search &amp; Rescue</div>
-        <a class="proj-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system/tree/main" target="_blank" rel="noopener">GitHub →</a>
+        <div class="proj-name">AI-Powered UAV System for Rapid Human Detection in Search &amp; Rescue</div>
+        <a class="proj-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system" target="_blank" rel="noopener">GitHub →</a>
       </div>
+      <div class="proj-coauthor">Bachelor's thesis · Gazi University, EEE · Jan 2026 · Co-author: <a href="https://github.com/maliyildirim" target="_blank" rel="noopener">Muhammed Ali Yıldırım</a></div>
       <div class="proj-desc">
-        Graduation project (2025–2026), built with a project teammate: a semi-autonomous UAV enabling real-time on-board (edge) human detection with low-latency data transmission, designed end-to-end under embedded constraints.
+        A real-time UAV-based human detection system for search &amp; rescue: a Holybro X500 V2 quadcopter with a Pixhawk 6C flight controller carries an NVIDIA Jetson Nano as an independent onboard perception unit, deliberately decoupled from flight control so the AI only supports — never overrides — the operator's decisions.
         <ul>
-          <li>Deployed YOLO-based human detection models optimized for Jetson Nano</li>
-          <li>Built the on-board inference + communication pipeline for low-latency streaming</li>
-          <li>Validated the system through field tests in realistic scenarios</li>
+          <li>Trained and benchmarked YOLOv8n vs. YOLOv11n on a curated 19.8k-image dataset (SARD + WiSARD); YOLOv11n won with mAP@0.5:0.95 of 0.448, an 11.7% relative gain</li>
+          <li>Built the Jetson Nano deployment pipeline: ONNX → TensorRT (FP16) → DeepStream inference → RTSP streaming to a VLC-based ground station</li>
+          <li>Field-validated detection at Gazi University campus across altitude, distance, and partial-visibility conditions</li>
         </ul>
       </div>
       <div class="proj-tags">
-        <span class="ptag">Jetson Nano</span><span class="ptag">YOLO</span>
-        <span class="ptag">PX4</span><span class="ptag">Edge AI</span>
+        <span class="ptag">Jetson Nano</span><span class="ptag">YOLOv11n</span>
+        <span class="ptag">TensorRT</span><span class="ptag">DeepStream</span>
+        <span class="ptag">PX4 / Pixhawk</span><span class="ptag">Edge AI</span>
         <span class="ptag">Search &amp; Rescue</span>
       </div>
     </div>
