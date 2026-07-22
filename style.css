@@ -133,8 +133,9 @@ nav.nav-enter{animation:fadeUp .6s ease both;}
 .btn-simple:hover{background:var(--ink);color:var(--bg);transform:translateY(-2px);}
 
 .home-social{
-  display:inline-flex;gap:2px;padding:7px;margin-top:22px;
+  display:inline-flex;gap:2px;padding:7px;
   background:var(--bg);border:1.5px solid var(--ink);border-radius:999px;
+  position:fixed;left:50%;bottom:16px;transform:translateX(-50%);
 }
 .pill-icon{
   display:inline-flex;align-items:center;justify-content:center;
