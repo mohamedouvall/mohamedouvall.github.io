@@ -117,11 +117,11 @@ const moon = document.getElementById('iconMoon');
 const sun = document.getElementById('iconSun');
 function setTheme(light, persist){
   document.documentElement.classList.toggle('light', light);
-  moon.style.display = light ? '' : 'none';
-  sun.style.display = light ? 'none' : '';
+  if(moon) moon.style.display = light ? '' : 'none';
+  if(sun) sun.style.display = light ? 'none' : '';
   if(persist) localStorage.setItem('theme', light ? 'light' : 'dark');
 }
-toggle.addEventListener('click', () => setTheme(!document.documentElement.classList.contains('light'), true));
+if(toggle) toggle.addEventListener('click', () => setTheme(!document.documentElement.classList.contains('light'), true));
 setTheme(document.documentElement.classList.contains('light'), false);
 
 /* ---------- live age counter ---------- */
