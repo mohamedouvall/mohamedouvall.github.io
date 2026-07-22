@@ -32,8 +32,8 @@
 <meta name="twitter:description" content="Embedded systems, edge AI, unmanned systems & flight control. PX4, MAVLink, Jetson Nano, YOLO.">
 <meta name="twitter:image" content="https://github.com/mohamedouvall.png">
 
-<meta name="theme-color" content="#0B2027" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F1E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1F1A" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F1E6" media="(prefers-color-scheme: light)">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://github.com/mohamedouvall.png">
@@ -41,7 +41,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Pacifico&family=Train+One&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
 
@@ -74,7 +74,7 @@
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
-<nav>
+<nav class="nav-enter">
   <div class="nav-left" role="tablist" aria-label="Site sections">
     <button class="tab" role="tab" data-page="home" id="tab-home" aria-controls="page-home" aria-selected="false">Mohamedou Vall<span class="underline"></span></button>
     <button class="tab" role="tab" data-page="about" id="tab-about" aria-controls="page-about" aria-selected="false">About<span class="underline"></span></button>
@@ -100,141 +100,421 @@
   <!-- ============ HOME ============ -->
   <div class="page" id="page-home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
     <div class="fade greet"><span id="typed"></span><span class="type-cursor" aria-hidden="true"></span></div>
-    <h1 class="fade big-name">Mohamedou Vall<span>.</span></h1>
+
+    <div class="hero-stack fade">
+      <span class="hero-ghost" aria-hidden="true">AVIONICS</span>
+      <h1 class="hero-name">Mohamedou Vall<span>.</span></h1>
+    </div>
+
     <p class="fade home-blurb">
       Welcome to my page — feel free to read more <a href="#" data-goto="about">about me</a>,<br>
       check out my <a href="#" data-goto="projects">projects</a>,
       or see my <a href="#" data-goto="work">experience</a>.
     </p>
-    <p class="fade home-sub">ELECTRICAL &amp; ELECTRONICS ENGINEER · EMBEDDED SYSTEMS · EDGE AI · UNMANNED SYSTEMS</p>
+
+    <div class="fade instrument-strip">
+      <span>Ankara, TR</span><span>EEE · Gazi University</span><span>PX4 · MAVLink · Jetson Nano</span><span>Est. 2026</span>
+    </div>
+
+    <div class="fade home-cta">
+      <a href="#" class="btn-blob" data-goto="projects">See my work<span aria-hidden="true"> →</span></a>
+    </div>
   </div>
 
   <!-- ============ ABOUT ============ -->
   <div class="page" id="page-about" role="tabpanel" aria-labelledby="tab-about" tabindex="-1">
-    <h2 class="page-title fade">About</h2>
 
-    <div class="about-top fade">
-      <img class="avatar" src="https://github.com/mohamedouvall.png" alt="Mohamedou M Vall" width="150" height="150" loading="lazy" decoding="async">
-      <div class="about-lead">
+    <div class="about-hero fade">
+      <div class="about-photo-wrap">
+        <span class="about-shape shape-a" aria-hidden="true"></span>
+        <span class="about-shape shape-b" aria-hidden="true"></span>
+        <img class="about-photo" src="assets/me.jpeg" alt="Mohamedou M Vall" width="320" height="320" loading="lazy" decoding="async">
+        <span class="avatar-tag">Based in Ankara, TR</span>
+      </div>
+      <div class="about-intro">
+        <span class="section-index">01</span>
+        <h2 class="about-heading">About <span>Me</span>.</h2>
         <p>Hi, welcome to my page! I'm an <b>Electrical &amp; Electronics Engineer</b> based in Ankara, Türkiye, with hands-on experience in embedded systems, flight control, and real-time communication technologies. I've worked with <b>PX4 Autopilot</b>, <b>MAVLink</b>, sensor integration, and EMI/EMC testing, along with hardware validation and communication interface development for UAV systems.</p>
         <p>I enjoy building systems where hardware and software work seamlessly together, especially in autonomous and connected platforms.</p>
+        <div class="chips">
+          <span class="chip">Turkish</span><span class="chip">Arabic</span>
+          <span class="chip">English</span><span class="chip">French</span>
+        </div>
       </div>
     </div>
 
-    <div class="fade">
-      <h3 class="block-title">Education</h3>
-      <div class="edu-item">
-        <div class="edu-name">Gazi University — B.Sc. Electrical and Electronics Engineering (2022 – 2026)</div>
-        <ul class="edu-sub">
-          <li>Ranked 3rd in department</li>
-          <li>IsDB–YTB Scholarship awardee</li>
-        </ul>
-      </div>
-      <div class="edu-item">
-        <div class="edu-name">Gazi University — Turkish Language Program (2021 – 2022)</div>
-      </div>
-    </div>
+    <div class="stats-section" id="statsSection">
+      <div class="stats-col info-col" id="infoCol">
+        <div class="info-card">
+          <span class="poster-label">EDUCATION</span>
+          <div class="poster-degree">B.Sc. Electrical &amp; Electronics Engineering</div>
+          <div class="poster-block">
+            <p>GAZI UNIVERSITY</p>
+            <p class="poster-sub">Sept 2022 – June 2026</p>
+          </div>
+          <ul class="edu-sub">
+            <li>GPA 3.65 / 4.00 — ranked 3rd in graduating class</li>
+            <li>IsDB–YTB full merit scholarship</li>
+            <li>Ranked 50th nationally, Mauritanian Baccalauréat 2021 (Math &amp; Physics)</li>
+          </ul>
+          <div class="edu-item">
+            <div class="edu-name">Turkish Language Program · 2021 – 2022</div>
+          </div>
+        </div>
 
-    <div class="fade">
-      <h3 class="block-title">Skills</h3>
-
-      <h4 class="group-title">Flight &amp; Embedded</h4>
-      <div class="chips">
-        <span class="chip">PX4 Autopilot</span><span class="chip">MAVLink</span>
-        <span class="chip">Pixhawk</span><span class="chip">QGroundControl</span>
-        <span class="chip">Sensor Integration</span><span class="chip">EMI/EMC Testing</span>
-      </div>
-
-      <h4 class="group-title">Edge AI &amp; Vision</h4>
-      <div class="chips">
-        <span class="chip">Jetson Nano</span><span class="chip">YOLO</span>
-        <span class="chip">Real-time Detection</span><span class="chip">Low-latency Streaming</span>
-      </div>
-
-      <h4 class="group-title">Tools</h4>
-      <div class="chips">
-        <span class="chip">Git</span><span class="chip">Linux / WSL2</span>
-        <span class="chip">AutoCAD</span><span class="chip">Technical Documentation</span>
-      </div>
-
-      <h4 class="group-title">Languages</h4>
-      <div class="chips">
-        <span class="chip">Turkish</span><span class="chip">Arabic</span>
-        <span class="chip">English</span><span class="chip">French</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============ PROJECTS ============ -->
-  <div class="page" id="page-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="-1">
-    <h2 class="page-title fade">Projects</h2>
-
-    <div class="proj-card fade">
-      <div class="proj-head">
-        <div class="proj-name">AI-Powered UAV System for Rapid Human Detection in Search &amp; Rescue</div>
-        <a class="proj-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system" target="_blank" rel="noopener">GitHub →</a>
-      </div>
-      <div class="proj-coauthor">Bachelor's thesis · Gazi University, EEE · Jan 2026 · Co-author: <a href="https://github.com/maliyildirim" target="_blank" rel="noopener">Muhammed Ali Yıldırım</a></div>
-      <div class="proj-desc">
-        A real-time UAV-based human detection system for search &amp; rescue: a Holybro X500 V2 quadcopter with a Pixhawk 6C flight controller carries an NVIDIA Jetson Nano as an independent onboard perception unit, deliberately decoupled from flight control so the AI only supports — never overrides — the operator's decisions.
-        <ul>
-          <li>Trained and benchmarked YOLOv8n vs. YOLOv11n on a curated 19.8k-image dataset (SARD + WiSARD); YOLOv11n won with mAP@0.5:0.95 of 0.448, an 11.7% relative gain</li>
-          <li>Built the Jetson Nano deployment pipeline: ONNX → TensorRT (FP16) → DeepStream inference → RTSP streaming to a VLC-based ground station</li>
-          <li>Field-validated detection at Gazi University campus across altitude, distance, and partial-visibility conditions</li>
-        </ul>
-      </div>
-      <div class="proj-tags">
-        <span class="ptag">Jetson Nano</span><span class="ptag">YOLOv11n</span>
-        <span class="ptag">TensorRT</span><span class="ptag">DeepStream</span>
-        <span class="ptag">PX4 / Pixhawk</span><span class="ptag">Edge AI</span>
-        <span class="ptag">Search &amp; Rescue</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============ WORK ============ -->
-  <div class="page" id="page-work" role="tabpanel" aria-labelledby="tab-work" tabindex="-1">
-    <h2 class="page-title fade">Experience</h2>
-
-    <div class="fade">
-      <div class="work-item">
-        <div class="work-date">Feb 2026 – May 2026</div>
-        <div>
-          <div class="work-role">Computer Vision Engineer Intern</div>
-          <div class="work-org">Z-Sistem Aviation &amp; Informatics Industry · Ankara, Türkiye</div>
+        <div class="age-card">
+          <span class="poster-label">CURRENT AGE</span>
+          <div class="age-value" id="ageValue" data-birth="2002-12-31T00:00:00">—</div>
         </div>
       </div>
 
-      <div class="work-item">
-        <div class="work-date">Aug 2025 – Sep 2025</div>
-        <div>
-          <div class="work-role">Communication &amp; Information Technologies Intern</div>
-          <div class="work-org">Aselsan</div>
-        </div>
-      </div>
+      <div class="stats-col skills-col" id="skillsCol">
+        <p class="skills-eyebrow">COMPUTER</p>
+        <p class="skills-title">SKILLS</p>
+        <hr class="skills-rule">
 
-      <div class="work-item">
-        <div class="work-date">Jul 2025 – Aug 2025</div>
-        <div>
-          <div class="work-role">Flight Control Systems Intern — PX4 Sensor Integration</div>
-          <div class="work-org">Infinitus Engineering and Software Inc.</div>
-          <ul class="work-detail">
-            <li>Integrated the AHRS-02-01 sensor with PX4 Autopilot via UART interface</li>
-            <li>Developed a custom binary protocol aligned with VN-100 packet format</li>
-            <li>Built and configured PX4 SITL and FMUv2 firmware using WSL2 + Ubuntu</li>
-            <li>Adapted PX4 parameters and validated real-time data flow on Pixhawk 2.4.8</li>
-            <li>Encoded orientation and IMU data (YPR, Accel, Gyro, Timestamp) in IEEE-754 format</li>
-            <li>Verified compatibility with EKF2 estimator via QGroundControl and MAVLink tools</li>
+        <div class="skill-body">
+          <div class="skill-list" role="list">
+            <button type="button" class="skill-btn is-active" data-level="Advanced" data-arc="90">PX4 Autopilot</button>
+            <button type="button" class="skill-btn" data-level="Advanced" data-arc="90">MAVLink</button>
+            <button type="button" class="skill-btn" data-level="Advanced" data-arc="90">Sensor Integration</button>
+            <button type="button" class="skill-btn" data-level="Advanced" data-arc="90">YOLO / TensorRT / DeepStream</button>
+            <button type="button" class="skill-btn" data-level="Proficient" data-arc="62">Pixhawk / QGroundControl</button>
+            <button type="button" class="skill-btn" data-level="Proficient" data-arc="62">Jetson Nano / Orin Nano</button>
+            <button type="button" class="skill-btn" data-level="Proficient" data-arc="62">RF / EMI-EMC Testing</button>
+          </div>
+
+          <div class="skill-ring-wrap">
+            <svg class="skill-ring" viewBox="0 0 260 260" aria-hidden="true">
+              <circle class="ring-track" cx="130" cy="130" r="110"/>
+              <circle class="ring-arc" id="ringArc" cx="130" cy="130" r="110"/>
+            </svg>
+            <div class="skill-ring-label"><span id="skillLevel">Advanced</span></div>
+          </div>
+        </div>
+
+        <div class="skills-extra">
+          <h4 class="group-title">Programming</h4>
+          <div class="chips">
+            <span class="chip">C</span><span class="chip">C++</span>
+            <span class="chip">Python</span><span class="chip">MATLAB</span>
+          </div>
+
+          <h4 class="group-title">Tools</h4>
+          <div class="chips">
+            <span class="chip">Git</span><span class="chip">Linux / WSL2</span>
+            <span class="chip">Proteus</span><span class="chip">Simulink</span>
+            <span class="chip">AutoCAD</span><span class="chip">Technical Documentation</span>
+          </div>
+
+          <h4 class="group-title">Certifications</h4>
+          <ul class="cert-list">
+            <li>Photonics and Defense Technologies — ASISGUARD</li>
+            <li>IoT and Embedded Systems — Coursera (UC Irvine)</li>
+            <li>Image Processing with Python and OpenCV — Udemy</li>
+            <li>Work Smarter with Microsoft Excel — Microsoft</li>
           </ul>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- ============ PROJECTS ============ -->
+  <div class="page" id="page-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="-1">
+    <div class="section-head fade">
+      <span class="section-index">02</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+
+    <div class="proj-card fade">
+      <a class="proj-image-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system" target="_blank" rel="noopener">
+        <img class="proj-image" src="assets/detection-sample.png" alt="YOLOv11n human detection output from a field test, showing bounding boxes and confidence scores over aerial footage" loading="lazy" decoding="async">
+      </a>
+      <div class="proj-head">
+        <div class="proj-name">AI-Powered UAV System for Rapid Human Detection in Search &amp; Rescue</div>
+        <a class="proj-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system" target="_blank" rel="noopener">GitHub →</a>
+      </div>
+      <div class="proj-coauthor">Bachelor's thesis, BAP-funded · Gazi University, EEE · Jan 2026 · Co-author: <a href="https://github.com/maliyildirim" target="_blank" rel="noopener">Muhammed Ali Yıldırım</a></div>
+      <div class="proj-desc">
+        A real-time UAV-based human detection system for search &amp; rescue: a Holybro X500 V2 quadcopter with a Pixhawk 6C flight controller carries an NVIDIA Jetson Nano and a Sony IMX477 camera as an independent onboard perception unit, deliberately decoupled from flight control so the AI only supports — never overrides — the operator's decisions.
+        <ul>
+          <li>Benchmarked YOLOv8 against YOLOv11 on a curated 19,794-image dataset (SARD + WiSARD); deployed YOLOv11 (0.869 mAP@0.5, 0.807 recall, ~23% fewer false positives) over TensorRT FP16 and DeepStream at 18–21 FPS</li>
+          <li>Configured PX4 auto-takeoff, position hold, return-to-launch, and battery/RC-loss failsafes, keeping the perception stack decoupled from the flight-critical control loop</li>
+          <li>Field-validated detection at Gazi University campus across altitude, distance, and partial-visibility conditions</li>
+        </ul>
+      </div>
+      <div class="proj-tags">
+        <span class="ptag">Jetson Nano</span><span class="ptag">YOLOv11</span>
+        <span class="ptag">TensorRT</span><span class="ptag">DeepStream</span>
+        <span class="ptag">PX4 / Pixhawk</span><span class="ptag">Edge AI</span>
+        <span class="ptag">Search &amp; Rescue</span>
+      </div>
+    </div>
+
+    <div class="proj-card proj-card--pending fade">
+      <div class="proj-head">
+        <div class="proj-name">Femtosecond Laser Process Optimization</div>
+      </div>
+      <div class="proj-coauthor">TÜBİTAK 2209-A funded research · 2024 – 2025 · Manuscript under review, Isı Bilimi ve Tekniği Dergisi</div>
+      <div class="proj-desc">
+        <p class="exp-placeholder-text">Full write-up on hold until the manuscript clears peer review — details to follow after publication.</p>
+      </div>
+      <div class="proj-tags">
+        <span class="ptag">Machine Learning</span><span class="ptag">Python</span>
+        <span class="ptag">OpenCV</span><span class="ptag">TÜBİTAK</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <div class="page" id="page-work" role="tabpanel" aria-labelledby="tab-work" tabindex="-1">
+
+    <div class="exp-list-view" id="expListView">
+      <div class="section-head fade">
+        <span class="section-index">03</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="fade exp-list">
+        <button type="button" class="exp-row" data-exp="z-sistem">
+          <span class="exp-row-meta">
+            <span class="timeline-date">Feb 2026 – May 2026</span>
+            <span class="timeline-role">Computer Vision Engineer Intern</span>
+            <span class="timeline-org">Z-Sistem Aviation &amp; Informatics Industry · Ankara, Türkiye</span>
+          </span>
+          <span class="exp-chevron" aria-hidden="true">›</span>
+        </button>
+
+        <button type="button" class="exp-row" data-exp="aselsan">
+          <span class="exp-row-meta">
+            <span class="timeline-date">Aug 2025 – Sep 2025</span>
+            <span class="timeline-role">Communications &amp; Hardware Test Intern</span>
+            <span class="timeline-org">ASELSAN — HBT Group · Ankara, Türkiye</span>
+          </span>
+          <span class="exp-chevron" aria-hidden="true">›</span>
+        </button>
+
+        <button type="button" class="exp-row" data-exp="infinitus">
+          <span class="exp-row-meta">
+            <span class="timeline-date">Jul 2025 – Aug 2025</span>
+            <span class="timeline-role">Flight Control Systems Intern — PX4 Sensor Integration</span>
+            <span class="timeline-org">Infinitus Engineering and Software Inc.</span>
+          </span>
+          <span class="exp-chevron" aria-hidden="true">›</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ---- Z-Sistem detail ---- -->
+    <article class="exp-detail" id="exp-z-sistem" data-exp="z-sistem" tabindex="-1" hidden>
+      <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
+      <div class="exp-detail-head">
+        <div class="timeline-date">Feb 2026 – May 2026</div>
+        <h2 class="exp-detail-title">Computer Vision Engineer Intern</h2>
+        <div class="timeline-org">Z-Sistem Aviation &amp; Informatics Industry · Ankara, Türkiye</div>
+      </div>
+
+      <div class="exp-detail-body">
+        <nav class="exp-toc" aria-label="Sections in this internship">
+          <a href="#exp-z-sistem-introduction" class="exp-toc-link">Introduction</a>
+          <a href="#exp-z-sistem-company" class="exp-toc-link">Company</a>
+          <a href="#exp-z-sistem-role" class="exp-toc-link">Role</a>
+          <a href="#exp-z-sistem-goals" class="exp-toc-link">Goals</a>
+          <a href="#exp-z-sistem-conclusion" class="exp-toc-link">Conclusion</a>
+          <a href="#exp-z-sistem-thanks" class="exp-toc-link">Thanks</a>
+          <a href="#exp-z-sistem-scenes" class="exp-toc-link">Behind the Scenes</a>
+        </nav>
+
+        <div class="exp-sections">
+          <section id="exp-z-sistem-introduction" class="exp-section">
+            <div class="exp-section-columns">
+              <div>
+                <h3>Introduction</h3>
+                <p>From February to May 2026, I worked as a Computer Vision Engineer Intern at Z-Sistem Aviation &amp; Informatics Industry in Ankara, Türkiye — an on-site role building a real-time detection pipeline for Jetson edge hardware.</p>
+              </div>
+              <div class="exp-photo-placeholder">Photo coming soon</div>
+            </div>
+          </section>
+
+          <section id="exp-z-sistem-company" class="exp-section">
+            <h3>Company</h3>
+            <p>Z-Sistem Aviation &amp; Informatics Industry is an Ankara-based company operating at the intersection of aviation and information technology.</p>
+          </section>
+
+          <section id="exp-z-sistem-role" class="exp-section">
+            <h3>Role</h3>
+            <ul class="timeline-detail">
+              <li>Trained a two-class YOLO26s detector reaching 0.911 mAP@0.5, deployed via ONNX and FP16 TensorRT into an NVIDIA DeepStream 7.1 pipeline running 58–60 FPS on a Jetson Orin Nano 8 GB</li>
+              <li>Merged three public datasets into a 29,642-image training set and rebalanced the object-size distribution, extending reliable detection across the full 0.5–3 km altitude envelope</li>
+            </ul>
+          </section>
+
+          <section id="exp-z-sistem-goals" class="exp-section exp-section--placeholder">
+            <h3>Goals</h3>
+            <p class="exp-placeholder-text">Add your reflections here — what you set out to learn or achieve in this role.</p>
+          </section>
+
+          <section id="exp-z-sistem-conclusion" class="exp-section exp-section--placeholder">
+            <h3>Conclusion</h3>
+            <p class="exp-placeholder-text">Add your takeaways and what this experience led to next.</p>
+          </section>
+
+          <section id="exp-z-sistem-thanks" class="exp-section exp-section--placeholder">
+            <h3>Thanks</h3>
+            <p class="exp-placeholder-text">Add acknowledgments — mentors, teammates, or anyone you'd like to credit.</p>
+          </section>
+
+          <section id="exp-z-sistem-scenes" class="exp-section exp-section--placeholder">
+            <h3>Behind the Scenes</h3>
+            <p class="exp-placeholder-text">Add photos or notes from day-to-day life in this role.</p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---- Aselsan detail ---- -->
+    <article class="exp-detail" id="exp-aselsan" data-exp="aselsan" tabindex="-1" hidden>
+      <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
+      <div class="exp-detail-head">
+        <div class="timeline-date">Aug 2025 – Sep 2025</div>
+        <h2 class="exp-detail-title">Communications &amp; Hardware Test Intern</h2>
+        <div class="timeline-org">ASELSAN — HBT Group · Ankara, Türkiye</div>
+      </div>
+
+      <div class="exp-detail-body">
+        <nav class="exp-toc" aria-label="Sections in this internship">
+          <a href="#exp-aselsan-introduction" class="exp-toc-link">Introduction</a>
+          <a href="#exp-aselsan-company" class="exp-toc-link">Company</a>
+          <a href="#exp-aselsan-role" class="exp-toc-link">Role</a>
+          <a href="#exp-aselsan-goals" class="exp-toc-link">Goals</a>
+          <a href="#exp-aselsan-conclusion" class="exp-toc-link">Conclusion</a>
+          <a href="#exp-aselsan-thanks" class="exp-toc-link">Thanks</a>
+          <a href="#exp-aselsan-scenes" class="exp-toc-link">Behind the Scenes</a>
+        </nav>
+
+        <div class="exp-sections">
+          <section id="exp-aselsan-introduction" class="exp-section">
+            <div class="exp-section-columns">
+              <div>
+                <h3>Introduction</h3>
+                <p>In August–September 2025, I completed a Communications &amp; Hardware Test internship with ASELSAN's HBT Group, on-site in Ankara, focused on RF/EMC testing and hardware quality control.</p>
+              </div>
+              <div class="exp-photo-placeholder">Photo coming soon</div>
+            </div>
+          </section>
+
+          <section id="exp-aselsan-company" class="exp-section">
+            <h3>Company</h3>
+            <p>Aselsan is Türkiye's largest defense electronics company, developing systems spanning communications, radar, electronic warfare, and more.</p>
+          </section>
+
+          <section id="exp-aselsan-role" class="exp-section">
+            <h3>Role</h3>
+            <ul class="timeline-detail">
+              <li>Performed EMI/EMC pre-compliance testing (VSWR, harmonic, conducted emission) and RF/antenna characterization using spectrum and network analyzers</li>
+              <li>Ran hardware quality control through PCB inspection and ICT/flying-probe verification under MIL-STD-810G and IEEE procedures</li>
+            </ul>
+          </section>
+
+          <section id="exp-aselsan-goals" class="exp-section exp-section--placeholder">
+            <h3>Goals</h3>
+            <p class="exp-placeholder-text">Add your reflections here — what you set out to learn or achieve in this role.</p>
+          </section>
+
+          <section id="exp-aselsan-conclusion" class="exp-section exp-section--placeholder">
+            <h3>Conclusion</h3>
+            <p class="exp-placeholder-text">Add your takeaways and what this experience led to next.</p>
+          </section>
+
+          <section id="exp-aselsan-thanks" class="exp-section exp-section--placeholder">
+            <h3>Thanks</h3>
+            <p class="exp-placeholder-text">Add acknowledgments — mentors, teammates, or anyone you'd like to credit.</p>
+          </section>
+
+          <section id="exp-aselsan-scenes" class="exp-section exp-section--placeholder">
+            <h3>Behind the Scenes</h3>
+            <p class="exp-placeholder-text">Add photos or notes from day-to-day life in this role.</p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---- Infinitus detail ---- -->
+    <article class="exp-detail" id="exp-infinitus" data-exp="infinitus" tabindex="-1" hidden>
+      <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
+      <div class="exp-detail-head">
+        <div class="timeline-date">Jul 2025 – Aug 2025</div>
+        <h2 class="exp-detail-title">Flight Control Systems Intern — PX4 Sensor Integration</h2>
+        <div class="timeline-org">Infinitus Engineering and Software Inc.</div>
+      </div>
+
+      <div class="exp-detail-body">
+        <nav class="exp-toc" aria-label="Sections in this internship">
+          <a href="#exp-infinitus-introduction" class="exp-toc-link">Introduction</a>
+          <a href="#exp-infinitus-company" class="exp-toc-link">Company</a>
+          <a href="#exp-infinitus-role" class="exp-toc-link">Role</a>
+          <a href="#exp-infinitus-goals" class="exp-toc-link">Goals</a>
+          <a href="#exp-infinitus-conclusion" class="exp-toc-link">Conclusion</a>
+          <a href="#exp-infinitus-thanks" class="exp-toc-link">Thanks</a>
+          <a href="#exp-infinitus-scenes" class="exp-toc-link">Behind the Scenes</a>
+        </nav>
+
+        <div class="exp-sections">
+          <section id="exp-infinitus-introduction" class="exp-section">
+            <div class="exp-section-columns">
+              <div>
+                <h3>Introduction</h3>
+                <p>From July to August 2025, I worked as a Flight Control Systems Intern at Infinitus Engineering and Software Inc., focused on PX4 sensor integration.</p>
+              </div>
+              <div class="exp-photo-placeholder">Photo coming soon</div>
+            </div>
+          </section>
+
+          <section id="exp-infinitus-company" class="exp-section">
+            <h3>Company</h3>
+            <p>Infinitus Engineering and Software Inc. — an engineering and software company where this internship centered on PX4 flight-control sensor integration.</p>
+          </section>
+
+          <section id="exp-infinitus-role" class="exp-section">
+            <h3>Role</h3>
+            <ul class="timeline-detail">
+              <li>Integrated the AHRS-02-01 sensor with PX4 Autopilot via UART interface</li>
+              <li>Developed a custom binary protocol aligned with VN-100 packet format</li>
+              <li>Built and configured PX4 SITL and FMUv2 firmware using WSL2 + Ubuntu</li>
+              <li>Adapted PX4 parameters and validated real-time data flow on Pixhawk 2.4.8</li>
+              <li>Encoded orientation and IMU data (YPR, Accel, Gyro, Timestamp) in IEEE-754 format</li>
+              <li>Verified compatibility with EKF2 estimator via QGroundControl and MAVLink tools</li>
+            </ul>
+          </section>
+
+          <section id="exp-infinitus-goals" class="exp-section exp-section--placeholder">
+            <h3>Goals</h3>
+            <p class="exp-placeholder-text">Add your reflections here — what you set out to learn or achieve in this role.</p>
+          </section>
+
+          <section id="exp-infinitus-conclusion" class="exp-section exp-section--placeholder">
+            <h3>Conclusion</h3>
+            <p class="exp-placeholder-text">Add your takeaways and what this experience led to next.</p>
+          </section>
+
+          <section id="exp-infinitus-thanks" class="exp-section exp-section--placeholder">
+            <h3>Thanks</h3>
+            <p class="exp-placeholder-text">Add acknowledgments — mentors, teammates, or anyone you'd like to credit.</p>
+          </section>
+
+          <section id="exp-infinitus-scenes" class="exp-section exp-section--placeholder">
+            <h3>Behind the Scenes</h3>
+            <p class="exp-placeholder-text">Add photos or notes from day-to-day life in this role.</p>
+          </section>
+        </div>
+      </div>
+    </article>
+  </div>
+
 </main>
 
 <footer>
-  <div>Last updated: Jul 17th, 2026 by Mohamedou M Vall</div>
+  <div>Last updated: Jul 22nd, 2026 by Mohamedou M Vall</div>
   <div class="foot-links">
     <a href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://github.com/mohamedouvall" target="_blank" rel="noopener">GitHub</a>
