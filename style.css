@@ -81,7 +81,7 @@ html:not(.light) .brand-signature{filter:brightness(0) invert(1);}
 .nav-right{display:flex;align-items:center;gap:6px;}
 
 /* ============ LAYOUT ============ */
-main{flex:1;width:100%;max-width:880px;margin:0 auto;padding:0 24px;position:relative;z-index:1;}
+main{flex:1;width:100%;max-width:880px;margin:0 auto;padding:0 24px;position:relative;}
 .page{display:none;}
 .page.active{display:block;}
 
@@ -135,7 +135,8 @@ nav.nav-enter{animation:fadeUp .6s ease both;}
 .home-social{
   display:inline-flex;gap:2px;padding:7px;
   background:var(--bg);border:1.5px solid var(--ink);border-radius:999px;
-  position:fixed;left:50%;bottom:16px;transform:translateX(-50%);
+  position:fixed;left:50%;bottom:76px;transform:translateX(-50%);
+  z-index:2;
 }
 .pill-icon{
   display:inline-flex;align-items:center;justify-content:center;
