@@ -62,7 +62,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 nav{
   display:flex;justify-content:space-between;align-items:center;
   padding:14px 22px; flex-wrap:wrap; gap:10px;
-  border-bottom:1px solid var(--line);
   position:relative; z-index:2;
 }
 .nav-left{display:flex;gap:4px;font-weight:600;flex-wrap:wrap;}
@@ -132,15 +131,24 @@ nav.nav-enter{animation:fadeUp .6s ease both;}
 .home-cta{margin-top:26px;}
 .btn-simple{
   display:inline-block;padding:.8rem 1.8rem;
-  background:var(--bg-soft);color:var(--ink);
+  background:var(--bg);color:var(--ink);
   font-family:var(--sans);font-weight:600;font-size:15px;
   border:1.5px solid var(--ink);border-radius:10px;
-  box-shadow:0 8px 18px -12px var(--shadow);
-  transition:transform .2s ease,background .2s ease;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
 }
-.btn-simple:hover{background:var(--accent);color:var(--bg);transform:translateY(-2px);}
+.btn-simple:hover{background:var(--ink);color:var(--bg);transform:translateY(-2px);}
 
-.home-social{display:flex;gap:8px;margin-top:30px;}
+.home-social{
+  display:inline-flex;gap:2px;margin-top:30px;padding:7px;
+  background:var(--bg);border:1.5px solid var(--ink);border-radius:999px;
+}
+.pill-icon{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:999px;color:var(--ink);
+  transition:background .2s ease,color .2s ease;
+}
+.pill-icon svg{width:19px;height:19px;fill:currentColor;}
+.pill-icon:hover{background:var(--ink);color:var(--bg);}
 
 /* ============ SECTION HEADERS ============ */
 .section-head{display:flex;align-items:baseline;gap:16px;padding:44px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -320,11 +328,7 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
 
 /* ============ FOOTER ============ */
 footer{
-  border-top:1px solid var(--line);padding:22px;
-  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  padding:22px;
   font-family:var(--mono);font-size:12.5px;color:var(--ink-dim);
   position:relative;z-index:1;
 }
-.foot-links{display:flex;gap:18px;}
-.foot-links a{color:var(--ink-dim);}
-.foot-links a:hover{color:var(--accent);background:none;}
