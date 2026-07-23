@@ -182,3 +182,20 @@ function revealOnce(id, className, staggerChildren){
 }
 revealOnce('infoCol', 'slide-in-left');
 revealOnce('skillsCol', 'slide-in-right', '.skill-btn');
+
+/* ---------- scroll reveal: project cards, experience rows/sections, contact ---------- */
+const revealEls = document.querySelectorAll('.reveal, .exp-section');
+if(revealEls.length){
+  if('IntersectionObserver' in window){
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => revealObserver.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+}

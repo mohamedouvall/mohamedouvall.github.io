@@ -102,20 +102,6 @@
         <a href="assets/resume.pdf" class="btn-simple" download>Download Resume</a>
       </div>
     </div>
-
-    <div class="home-social">
-      <div class="fade home-social-inner">
-        <a class="pill-icon" href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-        </a>
-        <a class="pill-icon" href="https://github.com/mohamedouvall" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-        </a>
-        <a class="pill-icon" href="mailto:mohamedou.mvall@gmail.com" aria-label="Email">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm16 4.24-7.4 5.55a1 1 0 0 1-1.2 0L4 8.24V18h16V8.24zM4.51 6 12 11.5 19.49 6H4.51z"/></svg>
-        </a>
-      </div>
-    </div>
   </div>
 
   <!-- ============ ABOUT ============ -->
@@ -223,7 +209,7 @@
       <h2 class="section-title">Projects</h2>
     </div>
 
-    <div class="proj-card fade">
+    <div class="proj-card reveal">
       <a class="proj-image-link" href="https://github.com/maliyildirim/ai-search-and-rescue-drone-system" target="_blank" rel="noopener">
         <img class="proj-image" src="assets/detection-sample.png" alt="YOLOv11n human detection output from a field test, showing bounding boxes and confidence scores over aerial footage" loading="lazy" decoding="async">
       </a>
@@ -248,7 +234,7 @@
       </div>
     </div>
 
-    <div class="proj-card proj-card--pending fade">
+    <div class="proj-card proj-card--pending reveal">
       <div class="proj-head">
         <div class="proj-name">Femtosecond Laser Process Optimization</div>
       </div>
@@ -272,8 +258,8 @@
         <h2 class="section-title">Experience</h2>
       </div>
 
-      <div class="fade exp-list">
-        <button type="button" class="exp-row" data-exp="z-sistem">
+      <div class="exp-list">
+        <button type="button" class="exp-row reveal" data-exp="z-sistem">
           <span class="exp-row-meta">
             <span class="timeline-date">Feb 2026 – May 2026</span>
             <span class="timeline-role">Computer Vision Engineer Intern</span>
@@ -282,7 +268,7 @@
           <span class="exp-chevron" aria-hidden="true">›</span>
         </button>
 
-        <button type="button" class="exp-row" data-exp="aselsan">
+        <button type="button" class="exp-row reveal" data-exp="aselsan">
           <span class="exp-row-meta">
             <span class="timeline-date">Aug 2025 – Sep 2025</span>
             <span class="timeline-role">Communications &amp; Hardware Test Intern</span>
@@ -291,7 +277,7 @@
           <span class="exp-chevron" aria-hidden="true">›</span>
         </button>
 
-        <button type="button" class="exp-row" data-exp="infinitus">
+        <button type="button" class="exp-row reveal" data-exp="infinitus">
           <span class="exp-row-meta">
             <span class="timeline-date">Jul 2025 – Aug 2025</span>
             <span class="timeline-role">Flight Control Systems Intern — PX4 Sensor Integration</span>
@@ -508,7 +494,35 @@
     </article>
   </div>
 
+  <!-- ============ CONTACT (hidden on Home) ============ -->
+  <section class="contact-section reveal" id="contactSection">
+    <h2 class="contact-heading">LET'S WORK TOGETHER</h2>
+    <p class="contact-quote">"You're not just hiring an engineer. You're investing in someone who's committed to growing, solving problems, and creating value for years to come."</p>
+    <div class="contact-cta">
+      <a class="btn-primary" href="mailto:mohamedou.mvall@gmail.com">Get In Touch via Email</a>
+    </div>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="dot" aria-hidden="true">•</span>
+      <a href="https://github.com/mohamedouvall" target="_blank" rel="noopener">GitHub</a>
+      <span class="dot" aria-hidden="true">•</span>
+      <a href="mailto:mohamedou.mvall@gmail.com">mohamedou.mvall@gmail.com</a>
+    </div>
+  </section>
+
 </main>
+
+<div class="social-dock">
+  <a class="pill-icon" href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+  </a>
+  <a class="pill-icon" href="https://github.com/mohamedouvall" target="_blank" rel="noopener" aria-label="GitHub">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
+  </a>
+  <a class="pill-icon" href="mailto:mohamedou.mvall@gmail.com" aria-label="Email">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm16 4.24-7.4 5.55a1 1 0 0 1-1.2 0L4 8.24V18h16V8.24zM4.51 6 12 11.5 19.49 6H4.51z"/></svg>
+  </a>
+</div>
 
 <footer>
   <div>Last updated: Jul 22nd</div>
