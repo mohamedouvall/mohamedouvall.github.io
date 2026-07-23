@@ -1,41 +1,28 @@
-/* ---------- routing (tab pages) ---------- */
-const tabs = Array.from(document.querySelectorAll('.tab'));
-const pages = document.querySelectorAll('.page');
+/* ---------- nav scroll-spy (highlights the tab for the section in view) ---------- */
+const navTabs = Array.from(document.querySelectorAll('.tab[data-scroll]'));
+const spySections = navTabs
+  .map(t => document.getElementById(t.dataset.scroll))
+  .filter(Boolean);
 
-function show(page, focusPanel){
-  pages.forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
-  tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.page === page)));
-  window.scrollTo({top:0});
-  if(location.hash !== '#/' + page) history.replaceState(null,'','#/' + page);
-  if(focusPanel){
-    const panel = document.getElementById('page-' + page);
-    if(panel) panel.focus({preventScroll:true});
-  }
+function setActiveTab(id){
+  navTabs.forEach(t => t.classList.toggle('is-active', t.dataset.scroll === id));
 }
 
-tabs.forEach((t, i) => {
-  t.addEventListener('click', () => show(t.dataset.page, true));
-  t.addEventListener('keydown', e => {
-    if(e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-    e.preventDefault();
-    const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
-    next.focus();
-    show(next.dataset.page, false);
-  });
-});
+if(spySections.length && 'IntersectionObserver' in window){
+  const spyObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) setActiveTab(entry.target.id);
+    });
+  }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+  spySections.forEach(s => spyObserver.observe(s));
+}
+setActiveTab('home');
 
-document.querySelectorAll('[data-goto]').forEach(a =>
-  a.addEventListener('click', e => { e.preventDefault(); show(a.dataset.goto, true); })
-);
-
-const initialMatch = location.hash.match(/^#\/(about|projects|work)(?:\/([a-z-]+))?/);
-const initial = initialMatch ? initialMatch[1] : 'home';
-show(initial, false);
-
-/* ---------- experience: list <-> detail sub-view ---------- */
-const expListView = document.getElementById('expListView');
+/* ---------- experience: list -> full-screen overlay detail ---------- */
+const expOverlay = document.getElementById('expOverlay');
 const expDetails = Array.from(document.querySelectorAll('.exp-detail'));
 let tocObserver = null;
+let lastFocusedRow = null;
 
 function setupToc(detailEl){
   if(tocObserver) tocObserver.disconnect();
@@ -52,43 +39,48 @@ function setupToc(detailEl){
       if(!entry.isIntersecting) return;
       links.forEach(l => l.classList.toggle('is-active', l.getAttribute('href') === '#' + entry.target.id));
     });
-  }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+  }, { root: document.querySelector('.exp-overlay-panel'), rootMargin: '-15% 0px -70% 0px', threshold: 0 });
   sections.forEach(s => tocObserver.observe(s));
 }
 
-function showExpDetail(slug, focusIt){
+function openExpDetail(slug, triggerEl){
   const detail = document.getElementById('exp-' + slug);
-  if(!detail || !expListView) return;
-  expListView.hidden = true;
+  if(!detail || !expOverlay) return;
+  lastFocusedRow = triggerEl || document.activeElement;
   expDetails.forEach(d => { d.hidden = (d !== detail); });
-  if(location.hash !== '#/work/' + slug) history.pushState(null,'','#/work/' + slug);
-  window.scrollTo({top:0});
+  expOverlay.hidden = false;
+  document.body.classList.add('exp-overlay-open');
+  const panel = document.querySelector('.exp-overlay-panel');
+  if(panel) panel.scrollTop = 0;
+  if(location.hash !== '#exp-' + slug) history.pushState(null,'','#exp-' + slug);
   setupToc(detail);
-  if(focusIt) detail.focus({preventScroll:true});
+  detail.focus({preventScroll:true});
+  document.addEventListener('keydown', onExpOverlayKeydown);
 }
 
-function hideExpDetail(focusIt){
-  if(!expListView) return;
-  expDetails.forEach(d => { d.hidden = true; });
-  expListView.hidden = false;
-  if(location.hash !== '#/work') history.replaceState(null,'','#/work');
-  window.scrollTo({top:0});
-  if(focusIt){
-    const panel = document.getElementById('page-work');
-    if(panel) panel.focus({preventScroll:true});
-  }
+function closeExpDetail(){
+  if(!expOverlay || expOverlay.hidden) return;
+  expOverlay.hidden = true;
+  document.body.classList.remove('exp-overlay-open');
+  if(tocObserver) tocObserver.disconnect();
+  if(location.hash.startsWith('#exp-')) history.pushState(null,'','#work');
+  document.removeEventListener('keydown', onExpOverlayKeydown);
+  if(lastFocusedRow) lastFocusedRow.focus({preventScroll:true});
+}
+
+function onExpOverlayKeydown(e){
+  if(e.key === 'Escape') closeExpDetail();
 }
 
 document.querySelectorAll('.exp-row').forEach(row =>
-  row.addEventListener('click', () => showExpDetail(row.dataset.exp, true))
+  row.addEventListener('click', () => openExpDetail(row.dataset.exp, row))
 );
-document.querySelectorAll('[data-back]').forEach(btn =>
-  btn.addEventListener('click', () => hideExpDetail(true))
+document.querySelectorAll('[data-back]').forEach(el =>
+  el.addEventListener('click', closeExpDetail)
 );
 
-if(initialMatch && initialMatch[1] === 'work' && initialMatch[2]){
-  showExpDetail(initialMatch[2], false);
-}
+const expHashMatch = location.hash.match(/^#exp-([a-z-]+)/);
+if(expHashMatch) openExpDetail(expHashMatch[1], null);
 
 /* ---------- multilingual typewriter (TR / AR / EN / FR) ---------- */
 const words = ['Merhaba','مرحبا','Hello','Bonjour','Selam','Hi there','Salut'];

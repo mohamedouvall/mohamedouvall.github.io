@@ -74,23 +74,23 @@
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
-<nav class="nav-enter" role="tablist" aria-label="Site sections">
+<nav class="nav-enter" aria-label="Site sections">
   <div class="nav-left">
-    <button class="tab tab-brand" role="tab" data-page="home" id="tab-home" aria-controls="page-home" aria-selected="false">
+    <a class="tab tab-brand" href="#home" data-scroll="home" aria-label="Home">
       <img class="brand-signature" src="assets/signature.png" alt="Mohamedou Vall">
-    </button>
+    </a>
   </div>
   <div class="nav-right">
-    <button class="tab" role="tab" data-page="about" id="tab-about" aria-controls="page-about" aria-selected="false">About<span class="underline"></span></button>
-    <button class="tab" role="tab" data-page="projects" id="tab-projects" aria-controls="page-projects" aria-selected="false">Projects<span class="underline"></span></button>
-    <button class="tab" role="tab" data-page="work" id="tab-work" aria-controls="page-work" aria-selected="false">Experience<span class="underline"></span></button>
+    <a class="tab" href="#about" data-scroll="about">About<span class="underline"></span></a>
+    <a class="tab" href="#projects" data-scroll="projects">Projects<span class="underline"></span></a>
+    <a class="tab" href="#work" data-scroll="work">Experience<span class="underline"></span></a>
   </div>
 </nav>
 
 <main id="main-content">
 
   <!-- ============ HOME ============ -->
-  <div class="page" id="page-home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
+  <section id="home" class="site-section">
     <div class="home-hero">
       <p class="fade home-line home-line--greet">
         <span id="typed"></span><span class="type-cursor" aria-hidden="true"></span>
@@ -102,12 +102,12 @@
         <a href="assets/resume.pdf" class="btn-simple" download>Download Resume</a>
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- ============ ABOUT ============ -->
-  <div class="page" id="page-about" role="tabpanel" aria-labelledby="tab-about" tabindex="-1">
+  <section id="about" class="site-section">
 
-    <div class="about-hero fade">
+    <div class="about-hero reveal">
       <div class="about-photo-wrap">
         <span class="about-shape shape-a" aria-hidden="true"></span>
         <span class="about-shape shape-b" aria-hidden="true"></span>
@@ -200,11 +200,11 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- ============ PROJECTS ============ -->
-  <div class="page" id="page-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="-1">
-    <div class="section-head fade">
+  <section id="projects" class="site-section">
+    <div class="section-head reveal">
       <span class="section-index">02</span>
       <h2 class="section-title">Projects</h2>
     </div>
@@ -247,50 +247,64 @@
         <span class="ptag">OpenCV</span><span class="ptag">TÜBİTAK</span>
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- ============ WORK ============ -->
-  <div class="page" id="page-work" role="tabpanel" aria-labelledby="tab-work" tabindex="-1">
-
-    <div class="exp-list-view" id="expListView">
-      <div class="section-head fade">
-        <span class="section-index">03</span>
-        <h2 class="section-title">Experience</h2>
-      </div>
-
-      <div class="exp-list">
-        <button type="button" class="exp-row reveal" data-exp="z-sistem">
-          <span class="exp-row-meta">
-            <span class="timeline-date">Feb 2026 – May 2026</span>
-            <span class="timeline-role">Computer Vision Engineer Intern</span>
-            <span class="timeline-org">Z-Sistem Aviation &amp; Informatics Industry · Ankara, Türkiye</span>
-          </span>
-          <span class="exp-chevron" aria-hidden="true">›</span>
-        </button>
-
-        <button type="button" class="exp-row reveal" data-exp="aselsan">
-          <span class="exp-row-meta">
-            <span class="timeline-date">Aug 2025 – Sep 2025</span>
-            <span class="timeline-role">Communications &amp; Hardware Test Intern</span>
-            <span class="timeline-org">ASELSAN — HBT Group · Ankara, Türkiye</span>
-          </span>
-          <span class="exp-chevron" aria-hidden="true">›</span>
-        </button>
-
-        <button type="button" class="exp-row reveal" data-exp="infinitus">
-          <span class="exp-row-meta">
-            <span class="timeline-date">Jul 2025 – Aug 2025</span>
-            <span class="timeline-role">Flight Control Systems Intern — PX4 Sensor Integration</span>
-            <span class="timeline-org">Infinitus Engineering and Software Inc.</span>
-          </span>
-          <span class="exp-chevron" aria-hidden="true">›</span>
-        </button>
-      </div>
+  <section id="work" class="site-section">
+    <div class="section-head reveal">
+      <span class="section-index">03</span>
+      <h2 class="section-title">Experience</h2>
     </div>
+
+    <div class="exp-list">
+      <button type="button" class="exp-row reveal" data-exp="z-sistem">
+        <span class="exp-row-meta">
+          <span class="timeline-date">Feb 2026 – May 2026</span>
+          <span class="timeline-role">Computer Vision Engineer Intern</span>
+          <span class="timeline-org">Z-Sistem Aviation &amp; Informatics Industry · Ankara, Türkiye</span>
+        </span>
+        <span class="exp-chevron" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="exp-row reveal" data-exp="aselsan">
+        <span class="exp-row-meta">
+          <span class="timeline-date">Aug 2025 – Sep 2025</span>
+          <span class="timeline-role">Communications &amp; Hardware Test Intern</span>
+          <span class="timeline-org">ASELSAN — HBT Group · Ankara, Türkiye</span>
+        </span>
+        <span class="exp-chevron" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="exp-row reveal" data-exp="infinitus">
+        <span class="exp-row-meta">
+          <span class="timeline-date">Jul 2025 – Aug 2025</span>
+          <span class="timeline-role">Flight Control Systems Intern — PX4 Sensor Integration</span>
+          <span class="timeline-org">Infinitus Engineering and Software Inc.</span>
+        </span>
+        <span class="exp-chevron" aria-hidden="true">›</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact-section reveal" id="contact">
+    <h2 class="contact-heading">LET'S WORK TOGETHER</h2>
+    <p class="contact-quote">"You're not just hiring an engineer. You're investing in someone who's committed to growing, solving problems, and creating value for years to come."</p>
+    <div class="contact-cta">
+      <a class="btn-primary" href="mailto:mohamedou.mvall@gmail.com">Get In Touch via Email</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ EXPERIENCE DETAIL OVERLAY ============ -->
+<div class="exp-overlay" id="expOverlay" hidden>
+  <div class="exp-overlay-backdrop" data-back></div>
+  <div class="exp-overlay-panel">
+    <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
 
     <!-- ---- Z-Sistem detail ---- -->
     <article class="exp-detail" id="exp-z-sistem" data-exp="z-sistem" tabindex="-1" hidden>
-      <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
       <div class="exp-detail-head">
         <div class="timeline-date">Feb 2026 – May 2026</div>
         <h2 class="exp-detail-title">Computer Vision Engineer Intern</h2>
@@ -357,7 +371,6 @@
 
     <!-- ---- Aselsan detail ---- -->
     <article class="exp-detail" id="exp-aselsan" data-exp="aselsan" tabindex="-1" hidden>
-      <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
       <div class="exp-detail-head">
         <div class="timeline-date">Aug 2025 – Sep 2025</div>
         <h2 class="exp-detail-title">Communications &amp; Hardware Test Intern</h2>
@@ -424,7 +437,6 @@
 
     <!-- ---- Infinitus detail ---- -->
     <article class="exp-detail" id="exp-infinitus" data-exp="infinitus" tabindex="-1" hidden>
-      <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
       <div class="exp-detail-head">
         <div class="timeline-date">Jul 2025 – Aug 2025</div>
         <h2 class="exp-detail-title">Flight Control Systems Intern — PX4 Sensor Integration</h2>
@@ -493,24 +505,7 @@
       </div>
     </article>
   </div>
-
-  <!-- ============ CONTACT (hidden on Home) ============ -->
-  <section class="contact-section reveal" id="contactSection">
-    <h2 class="contact-heading">LET'S WORK TOGETHER</h2>
-    <p class="contact-quote">"You're not just hiring an engineer. You're investing in someone who's committed to growing, solving problems, and creating value for years to come."</p>
-    <div class="contact-cta">
-      <a class="btn-primary" href="mailto:mohamedou.mvall@gmail.com">Get In Touch via Email</a>
-    </div>
-    <div class="contact-links">
-      <a href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener">LinkedIn</a>
-      <span class="dot" aria-hidden="true">•</span>
-      <a href="https://github.com/mohamedouvall" target="_blank" rel="noopener">GitHub</a>
-      <span class="dot" aria-hidden="true">•</span>
-      <a href="mailto:mohamedou.mvall@gmail.com">mohamedou.mvall@gmail.com</a>
-    </div>
-  </section>
-
-</main>
+</div>
 
 <div class="social-dock">
   <a class="pill-icon" href="https://www.linkedin.com/in/mohamedou-m-vall-110789283/" target="_blank" rel="noopener" aria-label="LinkedIn">
