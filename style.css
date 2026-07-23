@@ -88,6 +88,7 @@ html:not(.light) .brand-signature{filter:brightness(0) invert(1);}
 html{scroll-behavior:smooth;}
 main{flex:1;width:100%;max-width:880px;margin:0 auto;padding:0 24px;position:relative;}
 .site-section{scroll-margin-top:76px;}
+#projects,#work{min-height:100vh;display:flex;flex-direction:column;justify-content:center;}
 #about,#projects,#work{border-top:1px solid var(--line);}
 
 /* Home's entrance stagger plays once on load (not scroll-gated - it's the first thing seen) */
@@ -374,7 +375,8 @@ body.exp-overlay-open{overflow:hidden;}
 
 /* ============ CONTACT ============ */
 .contact-section{
-  padding:90px 0 90px;border-top:1px solid var(--line);
+  min-height:100vh;padding:90px 0;border-top:1px solid var(--line);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
   text-align:center;
 }
 .contact-heading{
