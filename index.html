@@ -119,54 +119,97 @@
         <h2 class="about-heading">About <span>Me</span>.</h2>
         <p>Hi, welcome to my page! I'm an <b>Electrical &amp; Electronics Engineer</b> based in Ankara, Türkiye, with hands-on experience in embedded systems, flight control, and real-time communication technologies. I've worked with <b>PX4 Autopilot</b>, <b>MAVLink</b>, sensor integration, and EMI/EMC testing, along with hardware validation and communication interface development for UAV systems.</p>
         <p>I enjoy building systems where hardware and software work seamlessly together, especially in autonomous and connected platforms.</p>
-        <div class="chips">
-          <span class="chip">Turkish</span><span class="chip">Arabic</span>
-          <span class="chip">English</span><span class="chip">French</span>
-        </div>
       </div>
     </div>
 
     <div class="stats-section" id="statsSection">
       <div class="stats-col info-col" id="infoCol">
-        <div class="info-card">
+
+        <div class="info-card edu-card">
           <span class="poster-label">EDUCATION</span>
-          <div class="poster-degree">B.Sc. Electrical &amp; Electronics Engineering</div>
+          <div class="poster-degree">B.Sc. in Electrical and Electronics Engineering</div>
           <div class="poster-block">
             <p>GAZI UNIVERSITY</p>
-            <p class="poster-sub">Sept 2022 – June 2026</p>
+            <p class="poster-sub">Ankara, Türkiye</p>
           </div>
-          <ul class="edu-sub">
-            <li>GPA 3.65 / 4.00 — ranked 3rd in graduating class</li>
-            <li>IsDB–YTB full merit scholarship</li>
-            <li>Ranked 50th nationally, Mauritanian Baccalauréat 2021 (Math &amp; Physics)</li>
-          </ul>
-          <div class="edu-item">
-            <div class="edu-name">Turkish Language Program · 2021 – 2022</div>
+          <div class="edu-gpa"><span class="edu-gpa-num">3.65</span><span class="edu-gpa-den">/ 4.00 GPA</span></div>
+        </div>
+
+        <div class="honors-card">
+          <span class="poster-label">HONORS &amp; MERIT</span>
+          <div class="honors-grid">
+            <div class="honor-tile">
+              <span class="honor-mark">3rd</span>
+              <span class="honor-desc">EEE graduating class</span>
+            </div>
+            <div class="honor-tile">
+              <span class="honor-mark">IsDB–YTB</span>
+              <span class="honor-desc">Full merit scholarship</span>
+            </div>
+            <div class="honor-tile">
+              <span class="honor-mark">50th</span>
+              <span class="honor-desc">Nationally — Mauritanian Baccalauréat 2021</span>
+            </div>
+            <div class="honor-tile">
+              <span class="honor-mark">4</span>
+              <span class="honor-desc">Languages — Arabic, Turkish, English, French</span>
+            </div>
           </div>
         </div>
 
-        <div class="age-card">
-          <span class="poster-label">CURRENT AGE</span>
-          <div class="age-value" id="ageValue" data-birth="2002-12-31T00:00:00">—</div>
-        </div>
       </div>
 
       <div class="stats-col skills-col" id="skillsCol">
-        <p class="skills-eyebrow">COMPUTER</p>
-        <p class="skills-title">SKILLS</p>
+        <p class="skills-eyebrow">TECH</p>
+        <p class="skills-title">STACK</p>
         <hr class="skills-rule">
 
-        <div class="skill-body">
-          <div class="skill-list" role="list">
-            <button type="button" class="skill-btn is-active" data-level="Advanced" data-arc="90">PX4 Autopilot</button>
-            <button type="button" class="skill-btn" data-level="Advanced" data-arc="90">MAVLink</button>
-            <button type="button" class="skill-btn" data-level="Advanced" data-arc="90">Sensor Integration</button>
-            <button type="button" class="skill-btn" data-level="Advanced" data-arc="90">YOLO / TensorRT / DeepStream</button>
-            <button type="button" class="skill-btn" data-level="Proficient" data-arc="62">Pixhawk / QGroundControl</button>
-            <button type="button" class="skill-btn" data-level="Proficient" data-arc="62">Jetson Nano / Orin Nano</button>
-            <button type="button" class="skill-btn" data-level="Proficient" data-arc="62">RF / EMI-EMC Testing</button>
+        <div class="tech-groups">
+          <div class="tech-group">
+            <h4 class="group-title">Languages</h4>
+            <div class="skill-pills">
+              <button type="button" class="skill-pill" data-skill="C" data-level="Proficient" data-arc="62">C</button>
+              <button type="button" class="skill-pill" data-skill="C++" data-level="Proficient" data-arc="62">C++</button>
+              <button type="button" class="skill-pill" data-skill="Python" data-level="Advanced" data-arc="90">Python</button>
+              <button type="button" class="skill-pill" data-skill="MATLAB" data-level="Proficient" data-arc="62">MATLAB</button>
+            </div>
           </div>
 
+          <div class="tech-group">
+            <h4 class="group-title">Computer Vision &amp; ML</h4>
+            <div class="skill-pills">
+              <button type="button" class="skill-pill is-active" data-skill="YOLO" data-level="Advanced" data-arc="90">YOLO</button>
+              <button type="button" class="skill-pill" data-skill="TensorRT" data-level="Advanced" data-arc="90">TensorRT</button>
+              <button type="button" class="skill-pill" data-skill="DeepStream" data-level="Advanced" data-arc="90">DeepStream</button>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <h4 class="group-title">Embedded &amp; Hardware</h4>
+            <div class="skill-pills">
+              <button type="button" class="skill-pill" data-skill="PX4 Autopilot" data-level="Advanced" data-arc="90">PX4 Autopilot</button>
+              <button type="button" class="skill-pill" data-skill="MAVLink" data-level="Advanced" data-arc="90">MAVLink</button>
+              <button type="button" class="skill-pill" data-skill="Sensor Integration" data-level="Advanced" data-arc="90">Sensor Integration</button>
+              <button type="button" class="skill-pill" data-skill="Pixhawk / QGroundControl" data-level="Proficient" data-arc="62">Pixhawk / QGroundControl</button>
+              <button type="button" class="skill-pill" data-skill="Jetson Nano / Orin Nano" data-level="Proficient" data-arc="62">Jetson Nano / Orin Nano</button>
+              <button type="button" class="skill-pill" data-skill="RF / EMI-EMC Testing" data-level="Proficient" data-arc="62">RF / EMI-EMC Testing</button>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <h4 class="group-title">Tools &amp; Simulation</h4>
+            <div class="skill-pills">
+              <button type="button" class="skill-pill" data-skill="Git" data-level="Proficient" data-arc="62">Git</button>
+              <button type="button" class="skill-pill" data-skill="Linux / WSL2" data-level="Proficient" data-arc="62">Linux / WSL2</button>
+              <button type="button" class="skill-pill" data-skill="Proteus" data-level="Familiar" data-arc="35">Proteus</button>
+              <button type="button" class="skill-pill" data-skill="Simulink" data-level="Familiar" data-arc="35">Simulink</button>
+              <button type="button" class="skill-pill" data-skill="AutoCAD" data-level="Familiar" data-arc="35">AutoCAD</button>
+              <button type="button" class="skill-pill" data-skill="Technical Documentation" data-level="Advanced" data-arc="90">Technical Documentation</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-detail-card" id="skillDetailCard">
           <div class="skill-ring-wrap">
             <svg class="skill-ring" viewBox="0 0 260 260" aria-hidden="true">
               <circle class="ring-track" cx="130" cy="130" r="110"/>
@@ -174,22 +217,10 @@
             </svg>
             <div class="skill-ring-label"><span id="skillLevel">Advanced</span></div>
           </div>
+          <div class="skill-detail-name" id="skillDetailName">YOLO</div>
         </div>
 
         <div class="skills-extra">
-          <h4 class="group-title">Programming</h4>
-          <div class="chips">
-            <span class="chip">C</span><span class="chip">C++</span>
-            <span class="chip">Python</span><span class="chip">MATLAB</span>
-          </div>
-
-          <h4 class="group-title">Tools</h4>
-          <div class="chips">
-            <span class="chip">Git</span><span class="chip">Linux / WSL2</span>
-            <span class="chip">Proteus</span><span class="chip">Simulink</span>
-            <span class="chip">AutoCAD</span><span class="chip">Technical Documentation</span>
-          </div>
-
           <h4 class="group-title">Certifications</h4>
           <ul class="cert-list">
             <li>Photonics and Defense Technologies — ASISGUARD</li>

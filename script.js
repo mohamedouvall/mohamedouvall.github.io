@@ -116,32 +116,30 @@ function setTheme(light, persist){
 if(toggle) toggle.addEventListener('click', () => setTheme(!document.documentElement.classList.contains('light'), true));
 setTheme(document.documentElement.classList.contains('light'), false);
 
-/* ---------- live age counter ---------- */
-const ageEl = document.getElementById('ageValue');
-if(ageEl){
-  const birth = new Date(ageEl.dataset.birth).getTime();
-  const msPerYear = 1000 * 60 * 60 * 24 * 365.2421897;
-  setInterval(() => {
-    ageEl.textContent = ((Date.now() - birth) / msPerYear).toFixed(11);
-  }, 25);
-}
-
-/* ---------- skill list -> SVG proficiency ring ---------- */
-const skillBtns = Array.from(document.querySelectorAll('.skill-btn'));
+/* ---------- skill pills -> detail card (SVG ring + level, fade+scale on change) ---------- */
+const skillPills = Array.from(document.querySelectorAll('.skill-pill'));
+const skillDetailCard = document.getElementById('skillDetailCard');
+const skillDetailName = document.getElementById('skillDetailName');
 const ringArc = document.getElementById('ringArc');
 const skillLevel = document.getElementById('skillLevel');
-if(skillBtns.length && ringArc){
+if(skillPills.length && ringArc){
   const R = 110;
   const circumference = 2 * Math.PI * R;
   ringArc.style.strokeDasharray = String(circumference);
-  const applySkill = btn => {
-    skillBtns.forEach(b => b.classList.toggle('is-active', b === btn));
-    const arc = Number(btn.dataset.arc) / 100;
+  const applySkill = pill => {
+    skillPills.forEach(p => p.classList.toggle('is-active', p === pill));
+    const arc = Number(pill.dataset.arc) / 100;
     ringArc.style.strokeDashoffset = String(circumference - arc * circumference);
-    skillLevel.textContent = btn.dataset.level;
+    skillLevel.textContent = pill.dataset.level;
+    if(skillDetailName) skillDetailName.textContent = pill.dataset.skill;
+    if(skillDetailCard){
+      skillDetailCard.classList.remove('is-visible');
+      void skillDetailCard.offsetWidth; /* restart the animation on each click */
+      skillDetailCard.classList.add('is-visible');
+    }
   };
-  skillBtns.forEach(btn => btn.addEventListener('click', () => applySkill(btn)));
-  applySkill(skillBtns.find(b => b.classList.contains('is-active')) || skillBtns[0]);
+  skillPills.forEach(pill => pill.addEventListener('click', () => applySkill(pill)));
+  applySkill(skillPills.find(p => p.classList.contains('is-active')) || skillPills[0]);
 }
 
 /* ---------- scroll-triggered: bg mood-shift + slide-in reveals ---------- */
@@ -173,7 +171,7 @@ function revealOnce(id, className, staggerChildren){
   observer.observe(el);
 }
 revealOnce('infoCol', 'slide-in-left');
-revealOnce('skillsCol', 'slide-in-right', '.skill-btn');
+revealOnce('skillsCol', 'slide-in-right', '.skill-pill');
 
 /* ---------- scroll reveal: project cards, experience rows/sections, contact ---------- */
 const revealEls = document.querySelectorAll('.reveal, .exp-section');
