@@ -20,6 +20,9 @@ if(document.fonts && document.fonts.ready){
 const pageOrder = ['home', 'about', 'projects', 'work', 'contact'];
 const pagesTrack = document.getElementById('pagesTrack');
 const navTabs = Array.from(document.querySelectorAll('.tab[data-scroll]'));
+const navMobileLinks = Array.from(document.querySelectorAll('.nav-mobile-link[data-scroll]'));
+const navBurger = document.getElementById('navBurger');
+const navMobileMenu = document.getElementById('navMobileMenu');
 const navPillIndicator = document.getElementById('navPillIndicator');
 const navRight = document.querySelector('.nav-right');
 let currentPageIndex = 0;
@@ -41,6 +44,7 @@ function moveNavPillIndicator(activeTab){
 function setActiveTab(id){
   navTabs.forEach(t => t.classList.toggle('is-active', t.dataset.scroll === id));
   moveNavPillIndicator(navTabs.find(t => t.dataset.scroll === id && navRight.contains(t)));
+  navMobileLinks.forEach(l => l.classList.toggle('is-active', l.dataset.scroll === id));
 }
 window.addEventListener('resize', () => {
   const active = navTabs.find(t => t.classList.contains('is-active') && navRight && navRight.contains(t));
@@ -109,6 +113,24 @@ function runContactTypewriter(){
 navTabs.forEach(t => t.addEventListener('click', e => {
   e.preventDefault();
   goToPage(t.dataset.scroll);
+}));
+
+/* mobile hamburger: toggles a full-screen overlay menu; picking a link there
+   navigates exactly like a desktop tab click, then closes the overlay */
+function setMobileMenuOpen(open){
+  if(!navBurger || !navMobileMenu) return;
+  navBurger.setAttribute('aria-expanded', String(open));
+  navMobileMenu.hidden = !open;
+}
+if(navBurger){
+  navBurger.addEventListener('click', () => {
+    setMobileMenuOpen(navBurger.getAttribute('aria-expanded') !== 'true');
+  });
+}
+navMobileLinks.forEach(link => link.addEventListener('click', e => {
+  e.preventDefault();
+  goToPage(link.dataset.scroll);
+  setMobileMenuOpen(false);
 }));
 
 let initialPageId = 'home';

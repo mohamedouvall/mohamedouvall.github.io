@@ -124,17 +124,49 @@ html:not(.light) .brand-signature{filter:brightness(0) invert(1);}
    the sliding pill fill above; the span stays in markup (harmless) but renders nothing. */
 .tab .underline{display:none;}
 
-@media (max-width:480px){
-  .tab{padding:6px 12px;font-size:14px;}
-  /* four tabs at this width can still be tighter than the pill's available space
-     once the brand mark also claims some -- scroll horizontally inside the pill
-     itself instead of wrapping to a second (visually broken) row */
-  .nav-right{
-    gap:0;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;
-    scrollbar-width:none;-ms-overflow-style:none;
-  }
-  .nav-right::-webkit-scrollbar{display:none;}
-  .tab{white-space:nowrap;flex:0 0 auto;}
+/* hamburger button: hidden on desktop, shown in its place of .nav-right at
+   the mobile breakpoint below. Three bars morph into an X via aria-expanded. */
+.nav-burger{
+  display:none;flex-direction:column;justify-content:center;gap:5px;
+  width:38px;height:38px;background:none;border:none;cursor:pointer;padding:0;
+}
+.nav-burger span{
+  width:100%;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s ease,opacity .25s ease;
+}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* full-screen overlay menu the burger opens -- sits just under nav's own
+   z-index so the burger button (inside nav) stays clickable/visible to close it */
+.nav-mobile-menu{
+  position:fixed;inset:0;z-index:49;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  background:var(--bg);
+}
+.nav-mobile-menu[hidden]{display:none;}
+.nav-mobile-link{font-family:var(--sans);font-weight:600;font-size:22px;color:var(--ink);}
+.nav-mobile-link.is-active{color:var(--accent);}
+
+@media (max-width:768px){
+  /* the desktop pill (About/Projects/Experience/Contact all inline) is what was
+     overlapping/overflowing -- replace it with the hamburger + full-screen menu */
+  .nav-right{display:none;}
+  .nav-burger{display:flex;}
+
+  /* floating location widget overlaps the hero text at this width -- just drop it */
+  .hero-location-pill{display:none;}
+
+  /* Experience detail sidebar (Introduction/Company/Role/...) squeezes the actual
+     content into an unreadably narrow column at this width -- hide it and let the
+     content column take the full row instead of sharing it with the sidebar track */
+  .exp-toc{display:none;}
+  .exp-detail-body{grid-template-columns:1fr;}
+
+  /* the circular skill-level ring is fiddly on touch and doesn't have a natural
+     hover state on mobile anyway -- fall back to the plain skill name */
+  .skill-ring-wrap{display:none;}
 }
 
 /* ============ PAGE APP: viewport / track / pages ============ */
