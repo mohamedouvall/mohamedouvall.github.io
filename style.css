@@ -155,15 +155,6 @@ html:not(.light) .brand-signature{filter:brightness(0) invert(1);}
   .nav-right{display:none;}
   .nav-burger{display:flex;}
 
-  /* floating location widget overlaps the hero text at this width -- just drop it */
-  .hero-location-pill{display:none;}
-
-  /* Experience detail sidebar (Introduction/Company/Role/...) squeezes the actual
-     content into an unreadably narrow column at this width -- hide it and let the
-     content column take the full row instead of sharing it with the sidebar track */
-  .exp-toc{display:none;}
-  .exp-detail-body{grid-template-columns:1fr;}
-
   /* the circular skill-level ring is fiddly on touch and doesn't have a natural
      hover state on mobile anyway -- fall back to the plain skill name */
   .skill-ring-wrap{display:none;}
@@ -195,6 +186,14 @@ html:not(.light) .brand-signature{filter:brightness(0) invert(1);}
 }
 #home .app-page-inner,#contact .app-page-inner{justify-content:center;padding-bottom:0;}
 #projects .app-page-inner{max-width:1100px;}
+@media (max-width:768px){
+  /* the fixed social dock (LinkedIn/GitHub/Email/CV) floats over the bottom ~60px
+     of every page -- give scrollable pages enough bottom clearance that their
+     last line of content doesn't end up hidden behind it. #home keeps 0: the
+     avatar is deliberately meant to sit behind/near the dock there already. */
+  .app-page-inner{padding-bottom:100px;}
+  #contact .app-page-inner{padding-bottom:100px;}
+}
 
 /* Home's entrance stagger plays once on load (not scroll-gated - it's the first thing seen) */
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
@@ -348,6 +347,12 @@ nav.nav-enter{animation:fadeUp .6s ease both;}
   .hero-role-block{max-width:56vw;}
   .hero-avatar{width:52vw;}
 }
+@media (max-width:768px){
+  /* floating location widget overlaps the hero text at this width -- just drop it.
+     NOTE: must come after the base .hero-location-pill rule above (which also sets
+     display:flex) -- same specificity, so source order decides the winner. */
+  .hero-location-pill{display:none;}
+}
 @media (prefers-reduced-motion:reduce){
   .hero-marquee-track{animation:none;}
   .hero-location-pill,.hero-role-block{transition:none;opacity:1;transform:translateY(-50%);}
@@ -396,6 +401,13 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
   padding:40px 0;
 }
 .about-hero-row{display:flex;align-items:stretch;gap:60px;flex-wrap:wrap;width:100%;}
+@media (max-width:768px){
+  /* that min-height was sized for the desktop side-by-side photo/text layout;
+     once .about-hero-row wraps to a stacked column (photo above text) here, the
+     same forced height reserves a huge empty box above the actual content since
+     the stacked column is much shorter than two side-by-side columns would be */
+  .about-hero{min-height:auto;padding:24px 0;}
+}
 .about-photo-wrap{position:relative;flex:0 0 auto;width:min(300px,70vw);}
 /* transparent placeholder -- no image, no fill, no border. It exists purely so JS can
    read its live on-screen bounding box every frame: that's "state A" for the
@@ -700,6 +712,15 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
 }
 .exp-inline-img img{width:100%;height:100%;object-fit:cover;border-radius:inherit;}
 @media (max-width:640px){.exp-inline-img{width:100%;height:200px;}}
+@media (max-width:768px){
+  /* Experience detail sidebar (Introduction/Company/Role/...) squeezes the actual
+     content into an unreadably narrow column at this width -- hide it and let the
+     content column take the full row. NOTE: must come after the base .exp-toc/
+     .exp-detail-body rules above -- same specificity as those, so source order
+     decides the winner for the shared display/grid-template-columns properties. */
+  .exp-toc{display:none;}
+  .exp-detail-body{grid-template-columns:1fr;}
+}
 
 /* ---- full-width carousel: container-wide, circular nav arrows, muted italic caption ---- */
 .exp-carousel{width:100%;}

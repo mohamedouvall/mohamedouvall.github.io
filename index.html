@@ -105,13 +105,19 @@
   <button type="button" class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navMobileMenu">
     <span></span><span></span><span></span>
   </button>
-  <div class="nav-mobile-menu" id="navMobileMenu" hidden>
-    <a class="nav-mobile-link" href="#about" data-scroll="about">About</a>
-    <a class="nav-mobile-link" href="#projects" data-scroll="projects">Projects</a>
-    <a class="nav-mobile-link" href="#work" data-scroll="work">Experience</a>
-    <a class="nav-mobile-link" href="#contact" data-scroll="contact">Contact</a>
-  </div>
 </nav>
+<!-- sibling of <nav>, not a child of it: a z-index only competes against elements
+     within the SAME stacking context. Nested inside <nav>, this menu's z-index:49
+     would only be compared against nav-left/nav-burger (both z-index:auto), so it
+     would paint over them regardless of nav's own z-index:50 -- as a sibling, it's
+     correctly compared against nav itself in the root stacking context, so nav
+     (and the burger button that closes this menu) stays on top as intended. -->
+<div class="nav-mobile-menu" id="navMobileMenu" hidden>
+  <a class="nav-mobile-link" href="#about" data-scroll="about">About</a>
+  <a class="nav-mobile-link" href="#projects" data-scroll="projects">Projects</a>
+  <a class="nav-mobile-link" href="#work" data-scroll="work">Experience</a>
+  <a class="nav-mobile-link" href="#contact" data-scroll="contact">Contact</a>
+</div>
 
 <main id="main-content" class="pages-viewport">
   <div class="pages-track" id="pagesTrack">
