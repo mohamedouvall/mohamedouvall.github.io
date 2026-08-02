@@ -1,0 +1,24 @@
+.claude/
+CLAUDE.md
+graphify-out/
+
+# not referenced anywhere on the live site -- internal reports and old
+# design-iteration leftovers, not meant for a public portfolio repo
+ASELSAN/STAJ_RAPORU.pdf
+Z-Sistem/Endustriyel_Proje_Raporu.pdf
+3-project/
+assets/signature.png
+assets/imza-.png
+assets/me.jpeg
+assets/me3.png
+assets/me3-nobg1.png
+assets/Experience2.png
+assets/ExperienceGraph.png
+assets/detection-sample.png
+assets/projectBackgrond.png
+assets/counter-drone-technology.jpg
+assets/boost-behind-the-scenes.png
+assets/boost-pid-block-diagram.png
+assets/boost-pid-response.png
+assets/boost-schematic.png
+assets/boost-simulink.png
