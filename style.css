@@ -695,6 +695,12 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
     border:1px solid var(--line);border-radius:9999px;
     box-shadow:0 10px 24px -12px var(--shadow);
   }
+  /* author CSS always overrides the browser's own [hidden]{display:none} default
+     (author rules beat UA rules regardless of specificity) -- since the rule above
+     sets display:inline-flex unconditionally, it was silently keeping the button
+     visible on every page even while [hidden] was correctly set/unset by the
+     openExpDetail/closeExpDetail JS. This restores the actual hide behavior. */
+  .exp-back[hidden]{display:none;}
   /* iOS: the base rule above already matches the platform's own back-button
      convention (chevron + label, top-left, plain text weight) -- nothing extra
      needed. Android: Material's convention is an icon-only circular button, so
