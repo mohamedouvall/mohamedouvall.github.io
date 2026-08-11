@@ -1,3 +1,10 @@
+/* ---------- platform detection, for the mobile "back" button's iOS/Android styling ---------- */
+(function(){
+  const ua = navigator.userAgent || '';
+  if(/iPhone|iPad|iPod/.test(ua)) document.documentElement.classList.add('is-ios');
+  else if(/Android/.test(ua)) document.documentElement.classList.add('is-android');
+})();
+
 /* ---------- keep --nav-h in sync with the real (possibly wrapped) nav height ---------- */
 const navEl = document.querySelector('nav.nav-enter');
 function syncNavHeight(){
