@@ -839,12 +839,12 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
 .exp-carousel-dot.is-active{width:20px;background:var(--accent);}
 
 @media (max-width:768px){
-  /* the fixed 440px desktop height crops a lot off phone-width landscape photos and
-     doesn't feel "full" on a small screen -- break the gallery out edge-to-edge
-     (ignoring the page's normal side padding, classic full-bleed technique) and let
-     its height follow a phone-friendly 4:3 ratio instead of a fixed desktop px value */
-  .exp-carousel{width:100vw;position:relative;left:50%;transform:translateX(-50%);}
-  .exp-carousel-frame{height:auto;aspect-ratio:4/3;border-radius:0;}
+  /* the fixed 440px desktop height crops a lot off phone-width landscape photos --
+     let it follow a phone-friendly 4:3 ratio instead of a fixed desktop px value.
+     Kept aligned with the rest of the page's text content (same as the paragraphs
+     and inline image around it), not full-bleed -- so the gallery reads as part of
+     the article's column rather than breaking out of it. */
+  .exp-carousel-frame{height:auto;aspect-ratio:4/3;border-radius:16px;}
 }
 
 /* ============ EXPERIENCE — DETAIL (full page, in-flow within the Experience app-page) ============ */
