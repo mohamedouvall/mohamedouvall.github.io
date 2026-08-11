@@ -252,46 +252,57 @@ if(expHashMatch) openExpDetail(expHashMatch[1], null);
    project links now go straight to GitHub/external (or show a pending note), so
    there's no grid<->detail view-switching or gallery carousel left to wire up here. */
 
-/* ---------- ASELSAN experience detail: gallery carousel (← →) ---------- */
-const aselsanGalleryImages = [
-  { src: 'ASELSAN/1.jpeg', alt: 'Standing beside the ASELSAN campus sign', caption: 'At the ASELSAN campus entrance sign' },
-  { src: 'ASELSAN/3.jpeg', alt: 'With teammates in the HBT office', caption: 'With the HBT team' },
-  { src: 'ASELSAN/4.jpeg', alt: 'Outside the Communications and Information Technologies Sector Presidency building sign', caption: 'Outside the HBT Sector Presidency building' },
-  { src: 'ASELSAN/5.jpeg', alt: 'With fellow interns at a campus landmark', caption: 'With fellow interns' },
-  { src: 'ASELSAN/6.jpeg', alt: 'Group photo with the wider HBT team', caption: 'Group photo with the HBT team' },
+/* ---------- ASELSAN experience detail: touch-swipe gallery (CSS scroll-snap) ----------
+   all slides sit in one flex row (.exp-carousel-track) and the browser's native
+   scroll-snap does the sliding on touch; arrows (desktop-only, hidden on mobile in
+   CSS) and dots just scroll the track by one slide via scrollIntoView. A scroll
+   listener keeps the dots/caption in sync with wherever the user actually swiped to. */
+const aselsanGalleryCaptions = [
+  'At the ASELSAN campus entrance sign',
+  'With the HBT team',
+  'Outside the HBT Sector Presidency building',
+  'With fellow interns',
+  'Group photo with the wider HBT team',
 ];
-const aselsanGalleryImg = document.getElementById('aselsanGalleryImage');
+const aselsanGalleryTrack = document.getElementById('aselsanGalleryTrack');
 const aselsanGalleryCaption = document.getElementById('aselsanGalleryCaption');
 const aselsanGalleryPrev = document.getElementById('aselsanGalleryPrev');
 const aselsanGalleryNext = document.getElementById('aselsanGalleryNext');
 const aselsanGalleryDots = document.getElementById('aselsanGalleryDots');
+const aselsanSlides = aselsanGalleryTrack ? Array.from(aselsanGalleryTrack.children) : [];
 let aselsanGalleryIndex = 0;
 
 if(aselsanGalleryDots){
-  aselsanGalleryDots.innerHTML = aselsanGalleryImages.map((_, i) =>
+  aselsanGalleryDots.innerHTML = aselsanSlides.map((_, i) =>
     `<button type="button" class="exp-carousel-dot${i === 0 ? ' is-active' : ''}" aria-label="Go to image ${i + 1}"></button>`
   ).join('');
 }
 const aselsanGalleryDotEls = aselsanGalleryDots ? Array.from(aselsanGalleryDots.children) : [];
 
-function setAselsanGalleryImage(i){
-  if(!aselsanGalleryImg) return;
-  aselsanGalleryIndex = (i + aselsanGalleryImages.length) % aselsanGalleryImages.length;
-  const item = aselsanGalleryImages[aselsanGalleryIndex];
-  aselsanGalleryImg.classList.add('is-fading');
-  setTimeout(() => {
-    aselsanGalleryImg.src = item.src;
-    aselsanGalleryImg.alt = item.alt;
-    if(aselsanGalleryCaption) aselsanGalleryCaption.textContent = item.caption;
-    aselsanGalleryDotEls.forEach((d, i) => d.classList.toggle('is-active', i === aselsanGalleryIndex));
-    aselsanGalleryImg.classList.remove('is-fading');
-  }, 220);
+function goToAselsanSlide(i){
+  if(!aselsanSlides.length) return;
+  const idx = (i + aselsanSlides.length) % aselsanSlides.length;
+  aselsanSlides[idx].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
 }
-if(aselsanGalleryImg && aselsanGalleryPrev && aselsanGalleryNext){
-  aselsanGalleryPrev.addEventListener('click', e => { e.stopPropagation(); setAselsanGalleryImage(aselsanGalleryIndex - 1); });
-  aselsanGalleryNext.addEventListener('click', e => { e.stopPropagation(); setAselsanGalleryImage(aselsanGalleryIndex + 1); });
-  aselsanGalleryDotEls.forEach((dot, i) => dot.addEventListener('click', e => { e.stopPropagation(); setAselsanGalleryImage(i); }));
+function setAselsanActiveIndex(idx){
+  if(idx === aselsanGalleryIndex) return;
+  aselsanGalleryIndex = idx;
+  if(aselsanGalleryCaption) aselsanGalleryCaption.textContent = aselsanGalleryCaptions[idx];
+  aselsanGalleryDotEls.forEach((d, i) => d.classList.toggle('is-active', i === idx));
 }
+if(aselsanGalleryTrack && aselsanSlides.length){
+  let aselsanScrollTimer;
+  aselsanGalleryTrack.addEventListener('scroll', () => {
+    clearTimeout(aselsanScrollTimer);
+    aselsanScrollTimer = setTimeout(() => {
+      const idx = Math.round(aselsanGalleryTrack.scrollLeft / aselsanGalleryTrack.clientWidth);
+      setAselsanActiveIndex(Math.max(0, Math.min(aselsanSlides.length - 1, idx)));
+    }, 100);
+  }, { passive: true });
+}
+if(aselsanGalleryPrev) aselsanGalleryPrev.addEventListener('click', e => { e.stopPropagation(); goToAselsanSlide(aselsanGalleryIndex - 1); });
+if(aselsanGalleryNext) aselsanGalleryNext.addEventListener('click', e => { e.stopPropagation(); goToAselsanSlide(aselsanGalleryIndex + 1); });
+aselsanGalleryDotEls.forEach((dot, i) => dot.addEventListener('click', e => { e.stopPropagation(); goToAselsanSlide(i); }));
 
 /* ---------- intro overlay: black opening screen flashing through four languages
    (see About's honors list), then an SVG <path> morphs -- via requestAnimationFrame

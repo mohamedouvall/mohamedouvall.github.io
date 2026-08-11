@@ -158,6 +158,13 @@ html:not(.light) .brand-signature{filter:brightness(0) invert(1);}
   /* the circular skill-level ring is fiddly on touch and doesn't have a natural
      hover state on mobile anyway -- fall back to the plain skill name */
   .skill-ring-wrap{display:none;}
+
+  /* logo pill + hamburger were sized for a desktop-width nav bar -- scale both
+     down so their proportions read correctly against a phone-width screen */
+  .nav-left{padding:4px 12px;gap:2px;}
+  .brand-signature{height:30px;}
+  .nav-burger{width:30px;height:30px;gap:4px;}
+  .nav-burger span{height:1.5px;}
 }
 
 /* ============ PAGE APP: viewport / track / pages ============ */
@@ -231,8 +238,7 @@ nav.nav-enter{animation:fadeUp .6s ease both;}
   .reveal,.exp-section{transition:none;opacity:1;transform:none;}
   .pill-icon{transition:color .2s ease,background .2s ease;}
   .exp-list-view,.exp-detail-view{animation:none;}
-  .exp-carousel-frame img{transition:none;}
-  .exp-carousel-frame img.is-fading{opacity:1;transform:none;}
+  .exp-carousel-track{scroll-behavior:auto;}
 }
 
 /* ============ INTRO OVERLAY ============ */
@@ -416,6 +422,15 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
    individually routed to one of the two "<"/">" bracket shapes at the screen
    edges instead (see the dot-field script's per-dot viewport-threshold logic). */
 .about-photo-placeholder{width:100%;aspect-ratio:3/4;min-height:280px;}
+@media (max-width:768px){
+  /* .about-hero-row wraps to a stacked column here, but flex-wrap alone leaves each
+     wrapped line's items flush to the start (left) edge -- center the dot-portrait's
+     placeholder explicitly so the canvas dots (which track this element's live
+     bounding box) land in the middle of the screen instead of hugging the left edge.
+     NOTE: placed after the base .about-photo-wrap rule above so it actually wins --
+     same specificity, so source order decides. */
+  .about-photo-wrap{margin:0 auto;}
+}
 
 .about-intro{flex:1;min-width:280px;display:flex;flex-direction:column;justify-content:center;}
 .about-intro p{color:var(--ink-dim);font-size:15.5px;margin-bottom:14px;max-width:52ch;text-align:justify;text-justify:inter-word;hyphens:auto;}
@@ -634,10 +649,13 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
 @media (max-width:768px){
   /* the 190px date column reserves too much width once the viewport itself is only
      ~2-4x that, squeezing the actual content into a narrow strip -- move the date
-     above the row instead, same idea as the About/Contact stacked layouts */
-  .timeline-item{grid-template-columns:32px 1fr;}
-  .timeline-date{grid-row:1;grid-column:1 / -1;text-align:left;padding:0 0 6px;}
-  .timeline-marker{grid-row:2;grid-column:1;}
+     above the row instead, same idea as the About/Contact stacked layouts. Date
+     sits directly above the company/role column (not spanning the marker too), and
+     the dot/line marker spans both rows so it still runs the full height alongside
+     both the date and the content beneath it. */
+  .timeline-item{grid-template-columns:32px 1fr;grid-template-rows:auto auto;}
+  .timeline-date{grid-row:1;grid-column:2;text-align:left;padding:0 0 4px;}
+  .timeline-marker{grid-row:1 / 3;grid-column:1;}
   .timeline-content{grid-row:2;grid-column:2;}
 }
 
@@ -730,12 +748,19 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
   box-shadow:0 30px 70px -35px var(--shadow);
   position:relative;
 }
-.exp-carousel-frame img{
-  width:100%;height:100%;object-fit:cover;display:block;
-  opacity:1;transform:translateX(0);
-  transition:opacity .22s ease,transform .22s ease;
+/* native touch-swipe slider: all images sit in one flex row and scroll-snap does the
+   sliding -- no JS-driven fade/src-swap needed. Arrows still work everywhere (they
+   scroll the track by one slide) but are hidden on mobile in favor of direct swipe. */
+.exp-carousel-track{
+  display:flex;width:100%;height:100%;
+  overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
 }
-.exp-carousel-frame img.is-fading{opacity:0;transform:translateX(10px);}
+.exp-carousel-track::-webkit-scrollbar{display:none;}
+.exp-carousel-slide{
+  flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;
+  scroll-snap-align:center;
+}
 .exp-carousel-arrow{
   position:absolute;top:50%;transform:translateY(-50%);z-index:2;
   width:46px;height:46px;border-radius:999px;
@@ -749,6 +774,11 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
 .exp-carousel-arrow:first-of-type{left:16px;}
 .exp-carousel-arrow:last-of-type{right:16px;}
 .exp-carousel-arrow:hover{background:var(--accent);color:var(--bg);transform:translateY(-50%) scale(1.08);}
+@media (max-width:768px){
+  /* NOTE: must come after the base .exp-carousel-arrow rule above (which also sets
+     display:flex) -- same specificity, so source order decides the winner */
+  .exp-carousel-arrow{display:none;}
+}
 .exp-carousel-footer{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:10px;}
 .exp-carousel-caption{text-align:center;font-style:italic;color:var(--ink-dim);font-size:13.5px;}
 .exp-carousel-dots{display:flex;align-items:center;gap:8px;}
