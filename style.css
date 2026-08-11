@@ -676,16 +676,23 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
 .exp-back:hover{color:var(--accent);}
 @media (max-width:768px){
   /* the detail articles are long -- a plain top-of-page text link means scrolling
-     all the way back up just to leave. Make it sticky so it's reachable from
-     anywhere in the article, and give it enough of a tap target/visual weight to
-     read as a real button, not a stray line of text. */
+     all the way back up just to leave. position:fixed keeps it reachable from
+     anywhere in the article at all times (position:sticky was tried here first,
+     but .exp-detail-view has a CSS animation that touches `transform` --
+     projViewIn -- and an ancestor with any non-none transform value breaks
+     sticky's relationship to the actual scroll container in some browsers; fixed
+     sidesteps that entirely and is honestly the more correct tool for "always
+     visible" anyway, sticky is for "visible until it would scroll past").
+     Background is solid (not glass/blurred) since a floating fixed element can
+     end up over arbitrary text as the user scrolls -- a solid pill reads as an
+     intentional button sitting on top of the page, where a translucent one
+     reads as a rendering glitch cutting into whatever's behind it. */
   .exp-back{
-    position:sticky;top:calc(var(--nav-h) + 8px);z-index:10;
+    position:fixed;top:calc(var(--nav-h) + 8px);left:16px;z-index:20;
     display:inline-flex;align-items:center;gap:4px;
-    padding:8px 14px;margin-bottom:16px;
-    background:var(--glass-bg);
-    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    border:1px solid var(--glass-border);border-radius:9999px;
+    padding:8px 14px;margin-bottom:0;
+    background:var(--bg-elevate);color:var(--ink);
+    border:1px solid var(--line);border-radius:9999px;
     box-shadow:0 10px 24px -12px var(--shadow);
   }
   /* iOS: the base rule above already matches the platform's own back-button
@@ -696,6 +703,12 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
     width:40px;height:40px;padding:0;justify-content:center;font-size:0;
   }
   .is-android .exp-back::before{content:'←';font-size:18px;color:inherit;}
+
+  /* .exp-back used to be in-flow, so its own height+margin naturally pushed the
+     title down clear of the nav; now that it's fixed (removed from flow), that
+     space needs to be added back explicitly or the title renders right under
+     the floating button instead of below it */
+  .exp-detail{padding-top:100px;}
 }
 
 /* ---- hero: title/location, date, centered logo, divider ---- */
@@ -760,7 +773,12 @@ h4.group-title{font-size:14.5px;font-weight:600;color:var(--accent);margin:20px 
   color:var(--ink-dim);font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;
 }
 .exp-inline-img img{width:100%;height:100%;object-fit:cover;border-radius:inherit;}
-@media (max-width:640px){.exp-inline-img{width:100%;height:200px;}}
+@media (max-width:640px){
+  /* the source photo is portrait-oriented (taller than wide); a short 200px-tall
+     landscape box forced object-fit:cover to crop away a lot of it. A taller,
+     portrait-leaning ratio lets much more of the actual photo show through. */
+  .exp-inline-img{width:100%;height:auto;aspect-ratio:4/5;}
+}
 @media (max-width:768px){
   /* Experience detail sidebar (Introduction/Company/Role/...) squeezes the actual
      content into an unreadably narrow column at this width -- hide it and let the

@@ -410,7 +410,14 @@
         </div>
 
         <div class="exp-detail-view" id="expDetailView" hidden>
-          <button type="button" class="exp-back" data-back>‹ Back to Experience</button>
+          <!-- on mobile, script.js reparents this button to the body root instead of
+             leaving it here: .pages-track (the whole site's page-switcher) carries a
+             `transform` at all times, and ANY ancestor with a non-none transform
+             becomes the containing block for position:fixed descendants (breaks
+             position:sticky the same way) -- so a fixed/sticky button anywhere inside
+             the page track ends up pinned to the track's own huge, shifting box
+             instead of the viewport. Desktop leaves it right here, in-flow, unchanged. -->
+          <button type="button" class="exp-back" id="expBackBtn" data-back hidden>‹ Back to Experience</button>
           <article class="exp-detail exp-detail--text-only" id="exp-z-sistem" data-exp="z-sistem" tabindex="-1" hidden>
       <div class="exp-detail-head">
         <h2 class="exp-detail-title">Computer Vision Engineer Intern</h2>

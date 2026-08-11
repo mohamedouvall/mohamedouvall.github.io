@@ -155,7 +155,28 @@ if(pagesTrack) requestAnimationFrame(() => requestAnimationFrame(() => { pagesTr
 /* ---------- experience: list <-> full-page detail view (same page, in place) ---------- */
 const expListView = document.getElementById('expListView');
 const expDetailView = document.getElementById('expDetailView');
+const expBackBtn = document.getElementById('expBackBtn');
 const workPage = document.getElementById('work');
+
+/* on mobile only, keep #expBackBtn's DOM position moving with the viewport crossing
+   768px: .pages-track is a transformed ancestor of everything on every page, which
+   breaks position:fixed/sticky for anything left inside it (see the comment beside
+   the button in index.html) -- moving the same node out to the body root, only when
+   the mobile CSS that makes it position:fixed is actually in effect, sidesteps that
+   entirely while leaving desktop's in-flow layout completely untouched. */
+const expBackBtnHomeParent = expBackBtn ? expBackBtn.parentElement : null;
+const expBackBtnHomeNext = expBackBtn ? expBackBtn.nextSibling : null;
+const mobileBackBtnQuery = window.matchMedia('(max-width:768px)');
+function placeExpBackBtn(){
+  if(!expBackBtn) return;
+  if(mobileBackBtnQuery.matches){
+    if(expBackBtn.parentElement !== document.body) document.body.appendChild(expBackBtn);
+  } else if(expBackBtnHomeParent && expBackBtn.parentElement !== expBackBtnHomeParent){
+    expBackBtnHomeParent.insertBefore(expBackBtn, expBackBtnHomeNext);
+  }
+}
+placeExpBackBtn();
+mobileBackBtnQuery.addEventListener('change', placeExpBackBtn);
 const expDetails = Array.from(document.querySelectorAll('.exp-detail'));
 let tocScrollHandler = null;
 let lastFocusedRow = null;
@@ -221,6 +242,7 @@ function openExpDetail(slug, triggerEl){
   expDetails.forEach(d => { d.hidden = (d !== detail); });
   expListView.hidden = true;
   expDetailView.hidden = false;
+  if(expBackBtn) expBackBtn.hidden = false;
   if(workPage) workPage.scrollTop = 0;
   if(location.hash !== '#exp-' + slug) history.pushState(null,'','#exp-' + slug);
   setupToc(detail);
@@ -232,6 +254,7 @@ function closeExpDetail(){
   if(!expDetailView || expDetailView.hidden) return;
   expDetailView.hidden = true;
   expListView.hidden = false;
+  if(expBackBtn) expBackBtn.hidden = true;
   if(workPage) workPage.scrollTop = 0;
   if(tocScrollHandler){ workPage.removeEventListener('scroll', tocScrollHandler); tocScrollHandler = null; }
   if(location.hash.startsWith('#exp-')) history.pushState(null,'','#work');
