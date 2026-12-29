@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-import { preview, site } from "./metadata.mjs";
+import { preview, site } from "../src/layouts/metadata.mjs";
 const root = "dist";
 const files = fs
   .readdirSync(root, { recursive: true })

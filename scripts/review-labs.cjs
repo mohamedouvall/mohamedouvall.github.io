@@ -10,8 +10,8 @@ const slugs = [
 ];
 const errors = [];
 async function verify(b, host) {
-  const { analyze } = await import("../public/spectrum.mjs");
-  const { compensate } = await import("../public/sensor.mjs");
+  const { analyze } = await import("../src/scripts/spectrum.mjs");
+  const { compensate } = await import("../src/scripts/sensor.mjs");
   const original = analyze("Square", 10, 3, 45);
   assert.deepEqual(
     original.bins.flatMap((bin, k) => (bin.mag > 0.1 ? [k] : [])),

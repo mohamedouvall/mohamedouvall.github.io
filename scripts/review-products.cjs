@@ -21,7 +21,7 @@ function watch(page) {
 }
 async function unit() {
   const { estimate, parseField, startOrder, moveOrder } = await import(
-    "../public/product-models.mjs"
+    "../src/scripts/product-models.mjs"
   );
   const defaults = Object.fromEntries(
     read("sellerlens").fields.map((f) => [f.key, String(f.value)]),

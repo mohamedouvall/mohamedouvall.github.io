@@ -1,10 +1,12 @@
 {
+  "name": "mohamedouvall.github.io",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs",
-    "lint": "eslint scripts src public",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "lint": "eslint scripts src",
     "typecheck": "tsc --noEmit",
     "check:release": "node scripts/check-release.mjs",
     "check:browser": "node scripts/check.cjs && node scripts/check-uav.cjs"

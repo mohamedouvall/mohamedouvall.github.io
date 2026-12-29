@@ -1,5 +1,8 @@
-import { viewControls } from "./view-controls.mjs";
-import { study, dotTargets } from "./studies.mjs";
+import { introduction } from "../components/introduction.mjs";
+import { editorial } from "../components/editorial.mjs";
+import { mountainArt } from "../components/illustrations.mjs";
+import { viewControls } from "../components/view-controls.mjs";
+import { study, dotTargets } from "../components/studies.mjs";
 
 function projectFigure(p, tr, href, media) {
   const { study: kind, points, text } = p.home;
@@ -41,7 +44,7 @@ function projectFigure(p, tr, href, media) {
 }
 
 // One featured project opens the story. The remaining projects share the archive's media and links.
-export function homeStory({
+function homeStory({
   tr,
   url,
   featured,
@@ -90,4 +93,20 @@ export function homeStory({
     </details>
   </section>
   <div class="personal">${about}${aspire}</div>`;
+}
+
+export function homePage({ data, tr, url, t, detail, opening, featured, media, jobs, about, aspire, contact }) {
+  const { profile } = data;
+  const { publication, skillRows } = editorial(data, tr);
+  const hero = introduction(data, tr, url, url(detail(opening)));
+  const signal = '<figure class="instrument"><figcaption><span aria-hidden="true">∿</span> ' +
+    t("Signal explorer", "Sinyal gezgini") + '<span class="phase-hint">'+profile.home.signalHint[tr]+'</span>' +
+    '</figcaption><div id="plot" aria-hidden="true"><canvas width="1040" height="600"></canvas><noscript><img src="/signal.svg" width="520" height="300" alt=""></noscript></div>' +
+    '<div class="signal-tools"><label>φ <input id="phase" type="range" min="0" max="360" value="0" aria-label="' +
+    t("Wave phase", "Dalga fazı") +
+    '"><output>0°</output></label><button id="drift" type="button" data-play="'+t("Play","Oynat")+'" data-pause="'+t("Pause","Duraklat")+'"></button></div></figure>';
+  return hero + homeStory({
+    tr, url, featured, media, copy: profile.home, research: data.research,
+    publication, signal, skillRows, jobs, about, aspire,
+  }) + `<section class="section philosophy">${mountainArt({...data.philosophy, ...data.philosophy.home}, tr, true)}</section>` + contact;
 }

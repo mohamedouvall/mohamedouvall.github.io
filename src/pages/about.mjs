@@ -1,4 +1,4 @@
-import { viewControls } from "./view-controls.mjs";
+import { viewControls } from "../components/view-controls.mjs";
 export function aboutViews({ biography: bio, profile }, lang, url, aspire) {
   const t = (en, tr) => (lang ? tr : en);
   const heading = (chapter) => `<h2>${chapter.title[lang]}</h2>`;

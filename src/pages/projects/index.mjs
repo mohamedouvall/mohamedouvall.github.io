@@ -1,4 +1,4 @@
-import { universityWork } from "./university-work.mjs";
+import { universityWork } from "../../components/university-work.mjs";
 
 // Use the same collection and destinations as the case studies. The full titles
 // stay searchable even when a shorter title fits the index better.

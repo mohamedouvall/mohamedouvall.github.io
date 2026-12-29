@@ -1,4 +1,4 @@
-import { sketch } from "./experience-art.mjs";
+import { sketch } from "../components/experience-art.mjs";
 
 export function experienceViews(data, lang, { path, researchPath, aspirePath }) {
   const { experience: entries, profile, research, leadership } = data;
