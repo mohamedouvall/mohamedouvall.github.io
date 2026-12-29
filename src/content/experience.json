@@ -1,0 +1,185 @@
+[
+  {
+    "id": "z-sistem",
+    "name": "Z-SISTEM",
+    "suffix": "Aviation & Informatics Industry",
+    "start": "2026-02",
+    "end": "2026-05",
+    "cv": [
+      "Trained YOLO26s on 29,642 images and measured 58–60 fps on Jetson Orin Nano with TensorRT and DeepStream. In a separate four-class YOLO11s test, class balancing and augmentation raised mAP@50 from {before} to {after}. Helped integrate SPI and I²C devices with Jetson and contributed to an internal project and software documentation.",
+      "YOLO26s’i 29.642 görüntüyle eğittim. Jetson Orin Nano’da TensorRT ve DeepStream ile saniyede 58–60 kare işledim. Dört sınıflı ayrı bir YOLO11s deneyinde sınıf dengeleme ve veri artırmayla mAP@50 değerini {before}’den {after}’e yükselttim. SPI ve I²C entegrasyonuna, şirket içi bir projeye ve yazılım dokümantasyonuna katkıda bulundum."
+    ],
+    "art": "vision",
+    "role": [
+      "Computer Vision Engineer Intern",
+      "Bilgisayarlı Görü Mühendisi Stajyeri"
+    ],
+    "summary": [
+      "Many objects in the aerial images were only a few pixels wide. To capture a wider range of sizes, I included lower-altitude photos in my 29,642-image dataset. I trained YOLO26s and measured 58–60 frames per second on a Jetson Orin Nano using TensorRT and DeepStream.",
+      "Hava görüntülerinde nesnelerin çoğu yalnızca birkaç piksel genişliğindeydi. Farklı ölçeklerde örnekler elde etmek için alçak irtifadan çekilen fotoğrafları da ekledim. 29.642 görüntüyle eğittiğim YOLO26s modelini Jetson Orin Nano’da TensorRT ve DeepStream ile çalıştırdım. Saniyede 58–60 kare işleme hızı ölçtüm."
+    ],
+    "notes": [
+      {
+        "title": [
+          "Four-class baseline",
+          "Dört sınıflı ilk deney"
+        ],
+        "body": [
+          "I compared YOLO11s with a vision-language model similar to Grounding DINO for use on embedded hardware. In a separate four-class experiment with YOLO11s, I rebalanced the classes and augmented the training images to measure the effect on detection accuracy.",
+          "Gömülü donanımda kullanım açısından YOLO11s’i Grounding DINO benzeri bir görsel dil modeliyle karşılaştırdım. YOLO11s ile yaptığım ayrı bir deneyde dört sınıfın dağılımını dengeleyip veri artırma uyguladım ve bu değişikliklerin nesne tespit başarısına etkisini ölçtüm."
+        ],
+        "result": {
+          "label": [
+            "YOLO11s · 4 classes",
+            "YOLO11s · 4 sınıf"
+          ],
+          "metric": "mAP@50",
+          "before": 0.792,
+          "after": 0.914
+        }
+      },
+      {
+        "title": [
+          "Two-class training set",
+          "İki sınıflı eğitim kümesi"
+        ],
+        "body": [
+          "For YOLO26s, I combined three public datasets from Roboflow and Kaggle. After the first training run at 1280 × 1280 with MuSGD, the model struggled with changes in object size. The classification loss also showed signs of overfitting.",
+          "YOLO26s için Roboflow ve Kaggle’dan aldığım üç açık veri kümesini birleştirdim. MuSGD ile 1280 × 1280 çözünürlükte yaptığım ilk eğitimde modelin farklı boyutlardaki nesneleri tanımakta zorlandığını gördüm. Sınıflandırma kaybı da aşırı öğrenmeye işaret ediyordu."
+        ],
+        "more": [
+          "I designed a second training pass using multi-scale training, copy-paste augmentation and MixUp to address both problems.",
+          "Bu iki sorunu ele almak için çok ölçekli eğitim, kopyala-yapıştır yöntemi ve MixUp içeren ikinci bir eğitim aşaması tasarladım."
+        ]
+      },
+      {
+        "title": [
+          "Running YOLO26s on the Jetson",
+          "YOLO26s’i Jetson’da çalıştırma"
+        ],
+        "body": [
+          "I exported the model to ONNX, used TensorRT to run inference at FP16 precision and integrated it into an NVIDIA DeepStream 7.1 video pipeline.",
+          "Modeli ONNX biçimine dönüştürdüm. TensorRT ile FP16 hassasiyetinde çıkarım yapacak şekilde optimize edip NVIDIA DeepStream 7.1 video işleme hattına entegre ettim."
+        ],
+        "more": [
+          "I also compared edge AI platforms and video pipelines, reviewed YOLO architectures and contributed to the team’s software documentation.",
+          "Ayrıca uç yapay zekâ platformlarını ve video işleme hatlarını karşılaştırdım, YOLO mimarilerini inceledim ve ekibin yazılım dokümantasyonuna katkıda bulundum."
+        ]
+      }
+    ],
+    "lesson": [
+      "I trained a detector, then timed it on a Jetson Orin Nano. It processed 58–60 frames per second.",
+      "Eğittiğim nesne tespit modelinin hızını Jetson Orin Nano’da ölçtüm. Model saniyede 58–60 kare işledi."
+    ],
+    "practice": [
+      "I also worked on integrating SPI and I²C devices with the Jetson, contributed to an internal project and wrote software documentation for the team.",
+      "Jetson’a SPI ve I²C üzerinden cihaz bağlama çalışmalarında yer aldım. Ayrıca şirket içi bir projeye katkıda bulundum ve ekip için yazılım dokümantasyonu hazırladım."
+    ]
+  },
+  {
+    "id": "aselsan",
+    "name": "ASELSAN",
+    "start": "2025-08",
+    "end": "2025-09",
+    "cv": [
+      "Assisted with RF and antenna measurements using spectrum and network analysers. Observed PCB assembly, X-ray inspection and tests for electromagnetic interference and lightning effects.",
+      "Spektrum ve ağ analizörleriyle yapılan RF ve anten ölçümlerine destek verdim. PCB dizgisini, X ışınıyla muayeneyi, elektromanyetik girişim ve yıldırım etkisi testlerini gözlemledim."
+    ],
+    "art": "radio",
+    "role": [
+      "Engineering Intern",
+      "Mühendislik Stajyeri"
+    ],
+    "department": [
+      "Communications & Information Technologies (HBT)",
+      "Haberleşme ve Bilgi Teknolojileri (HBT)"
+    ],
+    "summary": [
+      "I helped the RF team measure how antenna performance varied with direction and polarisation. We used spectrum and network analysers for the tests, which included measuring voltage standing wave ratio (VSWR).",
+      "RF ekibiyle birlikte anten performansının yöne ve polarizasyona göre nasıl değiştiğini inceledim. Spektrum ve ağ analizörleriyle yapılan testlere ve gerilim duran dalga oranı (VSWR) ölçümlerine destek verdim."
+    ],
+    "post": "https://www.linkedin.com/feed/update/urn:li:activity:7375955329655681024/",
+    "notes": [
+      {
+        "title": [
+          "Antenna measurements",
+          "Anten ölçümleri"
+        ],
+        "body": [
+          "I assisted with measurements of azimuth, elevation, polarisation and voltage standing wave ratio (VSWR). The team used spectrum and network analysers and signal generators to check how well the equipment transmitted and received signals.",
+          "Azimut, yükseliş açısı, polarizasyon ve gerilim duran dalga oranı (VSWR) ölçümlerine destek verdim. Ekip, cihazların alıcı ve verici performansını kontrol etmek için spektrum ve ağ analizörleri ile sinyal üreteçleri kullandı."
+        ]
+      },
+      {
+        "title": [
+          "From assembly to inspection",
+          "Dizgiden muayeneye"
+        ],
+        "body": [
+          "I followed the production of a circuit board from solder paste and component placement through reflow soldering and X-ray inspection. I studied how engineers use flying probes and in-circuit tests to find faults.",
+          "Bir elektronik kartın üretim sürecini lehim pastası uygulamasından bileşen dizgisine, yeniden akışlı lehimlemeden X ışınıyla muayeneye kadar inceledim. Mühendislerin uçan prob ve devre içi testlerle arızaları nasıl tespit ettiğini öğrendim."
+        ],
+        "more": [
+          "On power supply boards, I looked at how engineers check protection against reversed polarity and excessive voltage, and how they test noise suppression.",
+          "Güç kaynağı kartlarında ters polarite ve aşırı gerilim korumasının yanı sıra gürültü bastırma devrelerinin nasıl test edildiğini inceledim."
+        ]
+      },
+      {
+        "title": [
+          "Radio and satellite links",
+          "Telsiz ve uydu bağlantıları"
+        ],
+        "body": [
+          "I studied how handheld radios generate, filter and stabilise a signal. For satellite links, I looked at how the antenna controller, modem and frequency converter work together.",
+          "El telsizlerinde sinyalin nasıl üretildiğini, filtrelendiğini ve kararlı tutulduğunu araştırdım. Uydu bağlantılarında anten kontrol birimi, modem ve frekans dönüştürücünün birlikte nasıl çalıştığını inceledim."
+        ]
+      },
+      {
+        "title": [
+          "Discussing test standards",
+          "Test standartları"
+        ],
+        "body": [
+          "I discussed modulation and multiplexing methods with the systems engineering and project management teams. We also looked at TIA and ETSI standards and the environmental test methods in MIL-STD-810G.",
+          "Sistem mühendisliği ve proje yönetimi ekipleriyle modülasyon ve çoklama yöntemlerini karşılaştırdım. TIA ve ETSI standartlarını ve MIL-STD-810G kapsamındaki çevresel test yöntemlerini de ele aldık."
+        ]
+      }
+    ],
+    "lesson": [
+      "I helped measure antennas and observed how the team tested equipment under changing environmental conditions.",
+      "Anten ölçümlerine destek verdim ve ekibin cihazları farklı çevre koşullarında nasıl test ettiğini gözlemledim."
+    ],
+    "practice": [
+      "I followed PCB production from component placement to reflow soldering and X-ray inspection. I also saw how engineers tested equipment for electromagnetic interference and lightning effects before delivery.",
+      "Kart üretimini bileşen dizgisinden yeniden akışlı lehimlemeye ve X ışınıyla muayeneye kadar takip ettim. Teslimat öncesinde cihazların elektromanyetik girişime ve yıldırım etkilerine karşı nasıl test edildiğini gözlemledim."
+    ]
+  },
+  {
+    "id": "infinitus",
+    "name": "Infinitus",
+    "suffix": "Engineering and Software Inc.",
+    "start": "2025-07",
+    "end": "2025-08",
+    "cv": [
+      "Integrated an attitude and heading sensor (AHRS) with PX4 over UART. Traced the data in simulation and verified real-time readings on a Pixhawk flight controller.",
+      "Bir yönelim ve baş açısı sensörünü (AHRS) UART üzerinden PX4’e entegre ettim. Veri akışını simülasyonda izledim ve Pixhawk üzerinde gerçek zamanlı okumaları doğruladım."
+    ],
+    "art": "inertial",
+    "role": [
+      "Flight Control Systems Intern",
+      "Uçuş Kontrol Sistemleri Stajyeri"
+    ],
+    "focus": [
+      "PX4 sensor integration",
+      "PX4 sensör entegrasyonu"
+    ],
+    "summary": [
+      "I integrated an attitude and heading reference system (AHRS) with PX4 over UART. After tracing the data in simulation, I verified that the Pixhawk flight controller received the readings in real time.",
+      "Bir yönelim ve baş açısı referans sistemini (AHRS) UART üzerinden PX4’e entegre ettim. Sensör verilerinin yazılım içinde izlediği yolu önce simülasyonda takip ettim. Ardından Pixhawk uçuş kontrolcüsünün verileri gerçek zamanlı aldığını doğruladım."
+    ],
+    "lesson": [
+      "I traced sensor readings through PX4, first in simulation and then on a Pixhawk flight controller.",
+      "Sensör verilerini PX4 üzerinde önce simülasyonda, ardından Pixhawk uçuş kontrolcüsünde takip ettim."
+    ]
+  }
+]

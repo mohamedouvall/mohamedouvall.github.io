@@ -1,0 +1,39 @@
+{
+  "id": 8,
+  "slug": "rc522-jetson-spi",
+  "title": "RC522 RFID Reader Integration",
+  "category": [
+    "Embedded Systems",
+    "SPI"
+  ],
+  "template": "compact",
+  "featured": false,
+  "contentStatus": "ready",
+  "repository": "https://github.com/mohamedouvall/rc522-jetson-spi",
+  "summary": "Follow a virtual tag from UID detection to a 48-byte message on the Jetson Orin Nano.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "translations": {
+    "tr": {
+      "title": "RC522 RFID Okuyucu Entegrasyonu",
+      "category": [
+        "Gömülü Sistemler",
+        "SPI"
+      ],
+      "summary": "Jetson Orin Nano’da sanal etiketin UID okumasından 48 baytlık mesaja kadar tüm adımları izleyin."
+    }
+  },
+  "cover": "/images/projects/rc522-jetson-spi.svg",
+  "technologies": [
+    "Jetson Orin Nano",
+    "C++17",
+    "SPI"
+  ],
+  "listing": {
+    "title": [
+      "RC522 RFID reader",
+      "RC522 RFID okuyucu"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "name": [
+      "Embedded systems",
+      "Gömülü sistemler"
+    ],
+    "value": "Jetson Nano, Jetson Orin Nano, Arduino, PIC, ESP32, I²C, SPI"
+  },
+  {
+    "name": [
+      "Computer vision",
+      "Bilgisayarlı görü"
+    ],
+    "value": "YOLO, OpenCV, PyTorch, TensorRT, DeepStream, GStreamer"
+  },
+  {
+    "name": [
+      "Machine learning",
+      "Makine öğrenmesi"
+    ],
+    "value": "kNN, Decision Tree, Bagging, Random Forest, Gradient Boosting, PCA",
+    "valueTr": "kNN, karar ağacı, torbalama, rastgele orman, gradyan artırma, PCA"
+  },
+  {
+    "name": [
+      "Programming",
+      "Programlama"
+    ],
+    "value": "Python, C, C++, C#, MATLAB"
+  },
+  {
+    "name": [
+      "Software",
+      "Yazılım"
+    ],
+    "value": "React, TypeScript, FastAPI, SQLite, Git"
+  },
+  {
+    "name": [
+      "Electronics",
+      "Elektronik"
+    ],
+    "value": "Proteus, Altium Designer, PCB design, power electronics",
+    "valueTr": "Proteus, Altium Designer, baskı devre tasarımı, güç elektroniği"
+  },
+  {
+    "name": [
+      "Control & signals",
+      "Kontrol ve sinyaller"
+    ],
+    "value": "MATLAB, Simulink, PID, FFT"
+  },
+  {
+    "name": [
+      "Verification",
+      "Doğrulama"
+    ],
+    "value": "Oscilloscope, spectrum analyzer, network analyzer, ICT, flying probe, EMI/EMC",
+    "valueTr": "Osiloskop, spektrum analizörü, ağ analizörü, ICT, uçan prob, EMI/EMC"
+  }
+]

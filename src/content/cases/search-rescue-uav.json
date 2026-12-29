@@ -1,0 +1,790 @@
+{
+  "thesis": "Arama Kurtarmada Hızlı Keşif ve Doğrulama İçin Yapay Zeka Destekli Drone Sistemi",
+  "institution": [
+    "Gazi University · Faculty of Technology",
+    "Gazi Üniversitesi · Teknoloji Fakültesi"
+  ],
+  "department": [
+    "Electrical & Electronics Engineering",
+    "Elektrik Elektronik Mühendisliği"
+  ],
+  "advisor": [
+    "Assoc. Prof. Dr. Ayşe Demirhan",
+    "Doç. Dr. Ayşe Demirhan"
+  ],
+  "support": [
+    "Gazi University Scientific Research Projects Unit (BAP)",
+    "Gazi Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimi"
+  ],
+  "date": [
+    "January 2026",
+    "Ocak 2026"
+  ],
+  "team": [
+    "Mohamedou Mohamedhen Vall",
+    "Muhammed Ali Yıldırım"
+  ],
+  "pdf": "",
+  "video": [
+    "flight-av1.mp4",
+    "flight-h264.mp4"
+  ],
+  "poster": "flight-poster.jpg",
+  "hero": {
+    "file": "drone-on-field.webp",
+    "width": 1600,
+    "height": 1503,
+    "caption": [
+      "The Holybro X500 V2 we flew at Gazi University.",
+      "Gazi Üniversitesi’nde uçurduğumuz Holybro X500 V2."
+    ]
+  },
+  "hardware": [
+    {
+      "file": "component-layout.webp",
+      "width": 1600,
+      "height": 1200,
+      "caption": [
+        "Before assembly. The radio transmitter, boxed electronics and airframe components are laid out on the bench.",
+        "Montaj öncesi. Kumanda, kutulu elektronik bileşenler ve gövde parçaları çalışma masasında."
+      ],
+      "title": [
+        "Components on the bench",
+        "Masadaki bileşenler"
+      ],
+      "context": [
+        "The radio transmitter belongs to the pilot’s flight-control path.",
+        "Kumanda, pilotun uçuş kontrol hattının parçasıdır."
+      ]
+    },
+    {
+      "file": "power-distribution.webp",
+      "width": 562,
+      "height": 585,
+      "caption": [
+        "The centre plate carries the power distribution board. Its yellow connectors and paired leads remain visible between the four arms.",
+        "Merkez plakadaki güç dağıtım kartının sarı konnektörleri ve kablo çiftleri dört kolun arasında görülüyor."
+      ],
+      "title": [
+        "Power distribution",
+        "Güç dağıtımı"
+      ],
+      "context": [
+        "The board brings the power connections together between the aircraft’s four arms.",
+        "Kart, güç bağlantılarını aracın dört kolu arasında bir araya getirir."
+      ]
+    },
+    {
+      "file": "receiver-on-frame.webp",
+      "width": 628,
+      "height": 707,
+      "caption": [
+        "A small electronics module sits on the carbon-fibre plate, with its cable harness routed to the edge.",
+        "Karbon fiber plakaya yerleştirilen elektronik modülün kabloları plakanın kenarına uzanıyor."
+      ],
+      "title": [
+        "Electronics mounting plate",
+        "Elektronik montaj plakası"
+      ],
+      "context": [
+        "This view is useful for seeing the mounting surface and cable route. The module’s identity is unclear in the photograph.",
+        "Bu açı montaj yüzeyini ve kablo güzergâhını gösteriyor. Modülün kimliği fotoğraftan kesin olarak belirlenemiyor."
+      ]
+    },
+    {
+      "file": "flight-controller.webp",
+      "width": 1363,
+      "height": 1600,
+      "caption": [
+        "Top view of the Pixhawk 6C on the X500 V2 plate, with its connectors accessible.",
+        "X500 V2 plakası üzerindeki Pixhawk 6C ve bağlantı noktalarının üstten görünümü."
+      ],
+      "title": [
+        "Flight controller",
+        "Uçuş denetleyicisi"
+      ],
+      "context": [
+        "PX4 runs here. The Jetson processes camera images separately.",
+        "PX4 bu kartta çalışır. Kamera görüntülerini ayrı olarak Jetson işler."
+      ]
+    },
+    {
+      "file": "camera-mount.webp",
+      "width": 1200,
+      "height": 1600,
+      "caption": [
+        "Side view of the mounted electronics, wiring and lower payload beneath the frame.",
+        "Gövdeye yerleştirilmiş elektronik kartlar, kablolar ve alt bölümdeki yükün yandan görünümü."
+      ],
+      "title": [
+        "Side profile",
+        "Yandan görünüm"
+      ],
+      "context": [
+        "Seen from the side, the gap between the electronics and the lower payload is visible.",
+        "Yan açı, elektronik birimler ile alt yük arasındaki boşluğu görünür kılıyor."
+      ]
+    }
+  ],
+  "field": [
+    {
+      "file": "real-test-1.jpg",
+      "width": 1307,
+      "height": 735,
+      "caption": [
+        "Both people are visible in the open. The nearer figure occupies a taller box.",
+        "İki kişi de açık alanda. Kameraya daha yakın olan kişinin kutusu daha uzun."
+      ],
+      "title": [
+        "Two people",
+        "İki kişi"
+      ]
+    },
+    {
+      "file": "real-test-2.jpg",
+      "width": 1307,
+      "height": 735,
+      "caption": [
+        "Follow the halfway line up from the centre circle. The box is just beyond it.",
+        "Orta yuvarlaktan başlayıp orta çizgiyi yukarı doğru takip edin. Kutu çemberin hemen dışında."
+      ],
+      "title": [
+        "Midfield",
+        "Orta saha"
+      ]
+    },
+    {
+      "file": "real-test-3.jpg",
+      "width": 1307,
+      "height": 735,
+      "caption": [
+        "The lower box meets the frame edge. The operator can only check the part the camera captured.",
+        "Alttaki kutu karenin kenarına dayanıyor. Operatör yalnızca kameranın yakaladığı bölümü inceleyebiliyor."
+      ],
+      "title": [
+        "Frame edge",
+        "Kare kenarı"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "file": "dataset-grassland.jpg",
+      "width": 735,
+      "height": 735,
+      "caption": [
+        "Grassland and vehicles",
+        "Çayır ve araçlar"
+      ]
+    },
+    {
+      "file": "dataset-dry-terrain.jpg",
+      "width": 1208,
+      "height": 693,
+      "caption": [
+        "Dry terrain",
+        "Kurak arazi"
+      ]
+    },
+    {
+      "file": "dataset-tree-cover.jpg",
+      "width": 1307,
+      "height": 750,
+      "caption": [
+        "Dense tree cover",
+        "Sık ağaç örtüsü"
+      ]
+    }
+  ],
+  "counts": [
+    13856,
+    3959,
+    1979
+  ],
+  "metrics": [
+    "Precision",
+    "Recall",
+    "mAP@0.5",
+    "mAP@0.5:0.95"
+  ],
+  "models": [
+    {
+      "name": "YOLOv8",
+      "values": [
+        0.8997,
+        0.7953,
+        0.8433,
+        0.4013
+      ]
+    },
+    {
+      "name": "YOLOv11",
+      "values": [
+        0.9109,
+        0.8065,
+        0.8694,
+        0.4481
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Holybro X500 V2",
+      "Pixhawk 6C · PX4",
+      "M10 GPS"
+    ],
+    [
+      "NVIDIA Jetson Nano 4GB",
+      "IMX477 RGB",
+      "QGroundControl · VLC"
+    ]
+  ],
+  "challenge": [
+    "Can you spot both people as the camera tilts across the pitch? We built a search and rescue UAV that draws a box around each person it detects and streams the result to an operator on the ground.",
+    "Kamera sahayı tararken iki kişiyi de seçebiliyor musunuz? Arama kurtarma için geliştirdiğimiz İHA, tespit ettiği kişileri kutu içine alıyor ve görüntüyü yerdeki operatöre aktarıyor."
+  ],
+  "contribution": [
+    "My teammate and I wanted to understand the whole system, so we shared every stage of our thesis. We researched the design, sought sponsorship, selected and sourced components, assembled the UAV and configured the flight controller. Together we prepared the dataset, developed, trained and evaluated the models, deployed the software on the Jetson Nano, integrated the system and conducted flight tests.",
+    "Ekip arkadaşımla sistemin tamamını öğrenmek istediğimiz için tezimizin her aşamasında birlikte çalıştık. Tasarımı araştırdık, sponsorluk görüşmelerini yürüttük, bileşenleri seçip temin ettik, İHA’yı monte ettik ve uçuş denetleyicisini yapılandırdık. Veri kümesini birlikte hazırladık, modelleri geliştirdik, eğittik ve değerlendirdik. Yazılımı Jetson Nano’ya aktardık, sistemin tüm parçalarını bir araya getirdik ve uçuş testlerini gerçekleştirdik."
+  ],
+  "datasetText": [
+    "Grass makes a useful backdrop for a flight test. In a search, the same person might be beside a vehicle or partly hidden by trees. To train for that variety, we combined SARD with RGB images from WiSARD that matched our onboard camera.",
+    "Çim saha, uçuş testi için açık bir görüş sağlıyor. Arama sırasında ise aynı kişi bir aracın yanında ya da ağaçların arasında kısmen gizlenmiş olabilir. Bu çeşitliliği eğitim verisine yansıtmak için WiSARD’dan kameramıza uygun RGB görüntüler seçip bunları SARD ile birleştirdik."
+  ],
+  "outcome": [
+    "The ground station received annotated video while the pilot flew. That confirmed the camera, onboard detector and video link worked together in these conditions.",
+    "Pilot İHA’yı uçururken işaretlenmiş görüntü yer istasyonuna ulaştı. Böylece kamera, araçtaki model ve görüntü bağlantısının bu koşullarda birlikte çalıştığını gördük."
+  ],
+  "limits": [
+    "Low light, motion blur and tree cover can hide a person from an RGB camera. We did not measure field recall, detection range, inference speed or end-to-end delay.",
+    "Düşük ışık, hareket bulanıklığı ve ağaç örtüsü RGB görüntüde bir insanı gizleyebilir. Saha duyarlılığını, tespit menzilini, çıkarım hızını ve uçtan uca gecikmeyi ölçmedik."
+  ],
+  "future": [
+    "I would first time the path from camera to display and count missed sightings under different conditions. Further work could test newer embedded hardware, thermal and RGB fusion, small-object detection and geographic localization.",
+    "Önce kameradan ekrana kadar geçen süreyi ölçmek ve farklı koşullarda gözden kaçan kişileri saymak isterim. Ardından yeni gömülü donanımlar, termal ve RGB görüntülerin birleştirilmesi, küçük nesne tespiti ve coğrafi konumlandırma denenebilir."
+  ],
+  "lesson": [
+    "The midfield shot sums up what I learned. The validation table helped us choose a model. Following that tiny box all the way to the operator’s screen showed me why we had to test the camera, detector and video link together.",
+    "Benim için en öğretici kare orta saha görüntüsüydü. Tablo, hangi modelin kutuları daha iyi yerleştirdiğini gösterdi. O küçük kutuyu operatörün ekranına kadar takip etmek ise kamerayı, modeli ve görüntü bağlantısını neden birlikte sınamamız gerektiğini öğretti."
+  ],
+  "resources": [
+    [
+      "SARD · S. Sambolek & M. Ivašić-Kos",
+      "https://raass.uniri.hr/?p=646"
+    ],
+    [
+      "WiSARD · D. Broyles, C. Hayner & K. Leung",
+      "https://sites.google.com/uw.edu/wisard/"
+    ]
+  ],
+  "documentation": "https://github.com/mohamedouvall/ai-search-and-rescue-drone-system/blob/HEAD/docs/system_architecture.md",
+  "videoCaption": [
+    "Gazi University campus. The Jetson Nano drew the blue boxes and confidence scores during the flight.",
+    "Gazi Üniversitesi kampüsü. Mavi kutuları ve güven skorlarını uçuş sırasında Jetson Nano görüntüye ekledi."
+  ],
+  "flightExplanation": [
+    "Flight commands originate at the radio. A separate telemetry link connects the Pixhawk and QGroundControl.",
+    "Uçuş komutları kumandadan gelir. Ayrı bir telemetri bağlantısı Pixhawk ile QGroundControl arasında veri taşır."
+  ],
+  "perceptionExplanation": [
+    "The blue boxes are for the operator. The pilot flies by radio through the Pixhawk 6C, which runs PX4. The Jetson Nano processes the camera feed independently and sends no flight commands.",
+    "Mavi kutular operatöre yol gösteriyor. Pilot, İHA’yı radyo kumandasıyla, PX4 çalıştıran Pixhawk 6C üzerinden uçuruyor. Jetson Nano ise kamera görüntüsünü bağımsız olarak işliyor ve uçuş komutu göndermiyor."
+  ],
+  "modelFinding": [
+    "YOLOv11 led on all four validation metrics. Its largest absolute gain was on mAP@0.5:0.95",
+    "YOLOv11 dört doğrulama ölçütünde de daha yüksek sonuç verdi. En büyük mutlak artış mAP@0.5:0.95 ölçütündeydi"
+  ],
+  "overlapInterpretation": [
+    "Stricter overlap thresholds penalize boxes that miss the outline of a small or partly visible person.",
+    "Daha yüksek örtüşme eşikleri, küçük veya kısmen görünen kişinin sınırlarını iyi izlemeyen kutuların puanını düşürür."
+  ],
+  "metricDefinitions": [
+    "Precision asks how often a reported detection is correct. Recall asks how many labeled people were found. Average precision summarizes the precision–recall curve. mAP@0.5:0.95 averages results across overlap thresholds from 0.50 to 0.95.",
+    "Kesinlik, bildirilen tespitlerin ne kadarının doğru olduğunu gösterir. Duyarlılık ise etiketli kişilerin ne kadarının bulunduğunu gösterir. Ortalama kesinlik, kesinlik–duyarlılık eğrisini özetler. mAP@0.5:0.95, 0,50 ile 0,95 arasındaki örtüşme eşiklerinde alınan sonuçların ortalamasıdır."
+  ],
+  "hardwareIntro": [
+    "These five photographs document individual parts of the build. The top views show the controller and centre plate; the side view shows how the electronics sit above the lower payload.",
+    "Bu beş fotoğraf, yapının farklı parçalarını gösteriyor. Üstten görünümlerde uçuş denetleyicisi ve merkez plaka, yan görünümde ise elektronik birimlerin alt yükün üzerindeki yerleşimi görülüyor."
+  ],
+  "flowNotes": {
+    "flight": [
+      [
+        "The pilot supplies the flight commands.",
+        "Uçuş komutlarını pilot verir."
+      ],
+      [
+        "The receiver carries the radio input to the controller.",
+        "Alıcı, kumanda girdisini denetleyiciye iletir."
+      ],
+      [
+        "PX4 runs on the Pixhawk flight controller.",
+        "PX4, Pixhawk uçuş denetleyicisinde çalışır."
+      ],
+      [
+        "The aircraft responds to the flight-control subsystem.",
+        "İHA, uçuş kontrol sisteminden gelen komutlara yanıt verir."
+      ]
+    ],
+    "vision": [
+      [
+        "The RGB camera supplies aerial frames.",
+        "RGB kamera havadan görüntü sağlar."
+      ],
+      [
+        "The onboard computer hosts the selected detection model.",
+        "Seçilen tespit modeli araçtaki bilgisayarda çalışır."
+      ],
+      [
+        "Inference results feed the annotated video stream.",
+        "Çıkarım sonuçları işaretlenmiş görüntü akışına katılır."
+      ],
+      [
+        "Annotated frames travel to the ground station.",
+        "İşaretlenmiş kareler yer istasyonuna aktarılır."
+      ],
+      [
+        "The operator reviews candidate sightings on screen.",
+        "Operatör olası bulguları ekranda inceler."
+      ]
+    ],
+    "prepare": [
+      [
+        "Training produces the model weights.",
+        "Eğitim sonucunda model ağırlıkları elde edilir."
+      ],
+      [
+        "ONNX represents the exported model.",
+        "Model ONNX biçiminde dışa aktarılır."
+      ],
+      [
+        "The FP16 engine is the inference representation.",
+        "Çıkarım için FP16 motoru kullanılır."
+      ],
+      [
+        "The prepared model runs on the onboard computer.",
+        "Hazırlanan model, araç üzerindeki bilgisayarda çalışır."
+      ]
+    ],
+    "runtime": [
+      [
+        "The IMX477 records visible-light imagery.",
+        "IMX477 görünür ışık görüntüsü sağlar."
+      ],
+      [
+        "A camera frame enters the processing pipeline.",
+        "Kameradan gelen kare işleme hattına girer."
+      ],
+      [
+        "The model returns candidate detections.",
+        "Model olası tespitleri üretir."
+      ],
+      [
+        "Boxes and confidence scores are drawn on the frame.",
+        "Kareye tespit kutuları ve güven skorları eklenir."
+      ],
+      [
+        "Annotated frames are encoded as video.",
+        "İşaretlenmiş kareler video olarak kodlanır."
+      ],
+      [
+        "RTSP carries the video stream to the ground station.",
+        "Video akışı RTSP ile yer istasyonuna taşınır."
+      ],
+      [
+        "The operator checks the video evidence.",
+        "Operatör görüntüdeki bulguyu doğrular."
+      ]
+    ]
+  },
+  "metricNotes": [
+    [
+      "Share of reported detections that are correct.",
+      "Bildirilen tespitler içinde doğru olanların oranı."
+    ],
+    [
+      "Share of labeled people that the model finds.",
+      "Etiketli kişiler içinde modelin bulduklarının oranı."
+    ],
+    [
+      "Average precision at an overlap threshold of 0.50.",
+      "0,50 örtüşme eşiğinde ortalama kesinlik."
+    ],
+    [
+      "Average precision across overlap thresholds from 0.50 to 0.95.",
+      "0,50 ile 0,95 arasındaki örtüşme eşikleri boyunca ortalama kesinlik."
+    ]
+  ],
+  "chapters": [
+    [
+      "overview",
+      [
+        "Overview",
+        "Genel bakış"
+      ],
+      [
+        "",
+        ""
+      ]
+    ],
+    [
+      "system",
+      [
+        "System",
+        "Sistem"
+      ],
+      [
+        "Who flies the aircraft?",
+        "İHA’yı kim uçuruyor?"
+      ]
+    ],
+    [
+      "dataset",
+      [
+        "Dataset",
+        "Veri kümesi"
+      ],
+      [
+        "Beyond the open pitch",
+        "Açık sahanın ötesinde"
+      ]
+    ],
+    [
+      "models",
+      [
+        "Models",
+        "Modeller"
+      ],
+      [
+        "When a few pixels matter",
+        "Birkaç piksel neden önemli?"
+      ]
+    ],
+    [
+      "deployment",
+      [
+        "Deployment",
+        "Dağıtım"
+      ],
+      [
+        "From a trained model to live video",
+        "Eğitilmiş modelden canlı yayına"
+      ]
+    ],
+    [
+      "field",
+      [
+        "Field tests",
+        "Saha testleri"
+      ],
+      [
+        "Back on the football pitch",
+        "Yeniden futbol sahasında"
+      ]
+    ],
+    [
+      "results",
+      [
+        "Conclusion",
+        "Sonuç"
+      ],
+      [
+        "What could the operator verify?",
+        "Operatör neyi doğrulayabildi?"
+      ]
+    ]
+  ],
+  "labels": {
+    "thesis": [
+      "Joint bachelor’s thesis",
+      "Lisans tezi"
+    ],
+    "contribution": [
+      "My contribution",
+      "Katkım"
+    ],
+    "contents": [
+      "Case study contents",
+      "Vaka çalışmasının içeriği"
+    ],
+    "hardware": [
+      "Hardware examples",
+      "Donanım örnekleri"
+    ],
+    "photos": [
+      "5 photos",
+      "5 fotoğraf"
+    ],
+    "specs": [
+      "Hardware specifications",
+      "Donanım özellikleri"
+    ],
+    "flight": [
+      "Flight control",
+      "Uçuş kontrolü"
+    ],
+    "vision": [
+      "AI perception",
+      "Görsel algılama"
+    ],
+    "station": [
+      "Ground station",
+      "Yer istasyonu"
+    ],
+    "telemetry": [
+      "Telemetry",
+      "Telemetri"
+    ],
+    "prepare": [
+      "Before flight",
+      "Uçuştan önce"
+    ],
+    "runtime": [
+      "During flight",
+      "Uçuş sırasında"
+    ],
+    "total": [
+      "Total images",
+      "Toplam görüntü"
+    ],
+    "metric": [
+      "Metric",
+      "Ölçüt"
+    ],
+    "definitions": [
+      "Validation table and definitions",
+      "Doğrulama tablosu ve tanımlar"
+    ],
+    "limits": [
+      "Limitations",
+      "Sınırlılıklar"
+    ],
+    "future": [
+      "Future work",
+      "Gelecek çalışmalar"
+    ],
+    "lesson": [
+      "What I learned",
+      "Öğrendiklerim"
+    ],
+    "resources": [
+      "Thesis details and resources",
+      "Tez künyesi ve kaynaklar"
+    ],
+    "docs": [
+      "Technical documentation",
+      "Teknik belgeler"
+    ],
+    "close": [
+      "Close",
+      "Kapat"
+    ],
+    "prev": [
+      "Previous image",
+      "Önceki görüntü"
+    ],
+    "next": [
+      "Next image",
+      "Sonraki görüntü"
+    ],
+    "viewer": [
+      "Image viewer",
+      "Görsel görüntüleyici"
+    ],
+    "enlarge": [
+      "Enlarge",
+      "Büyüt"
+    ],
+    "ground": [
+      "Ground station",
+      "Yer istasyonu"
+    ],
+    "problem": [
+      "The engineering challenge",
+      "Mühendislik problemi"
+    ],
+    "split": [
+      "Dataset split",
+      "Veri kümesinin dağılımı"
+    ],
+    "original": [
+      "Full resolution",
+      "Tam çözünürlük"
+    ],
+    "play": ["Play flight video", "Uçuş videosunu oynat"],
+    "pause": ["Pause flight video", "Uçuş videosunu duraklat"],
+    "fullscreen": ["Full screen", "Tam ekran"],
+    "exitFullscreen": ["Exit full screen", "Tam ekrandan çık"],
+    "gain": [
+      "percentage points",
+      "yüzde puan"
+    ],
+    "replay": [
+      "Replay",
+      "Tekrar oynat"
+    ]
+  },
+  "paths": {
+    "flight": [
+      [
+        "Pilot",
+        "Pilot"
+      ],
+      [
+        "RC receiver",
+        "RC alıcı"
+      ],
+      [
+        "Pixhawk 6C",
+        "Pixhawk 6C"
+      ],
+      [
+        "Motors",
+        "Motorlar"
+      ]
+    ],
+    "vision": [
+      [
+        "IMX477",
+        "IMX477"
+      ],
+      [
+        "Jetson Nano",
+        "Jetson Nano"
+      ],
+      [
+        "RTSP",
+        "RTSP"
+      ],
+      [
+        "Operator",
+        "Operatör"
+      ]
+    ],
+    "prepare": [
+      [
+        "PyTorch",
+        "PyTorch"
+      ],
+      [
+        "ONNX",
+        "ONNX"
+      ],
+      [
+        "TensorRT FP16",
+        "TensorRT FP16"
+      ],
+      [
+        "Jetson Nano",
+        "Jetson Nano"
+      ]
+    ],
+    "runtime": [
+      [
+        "Camera",
+        "Kamera"
+      ],
+      [
+        "Inference",
+        "Çıkarım"
+      ],
+      [
+        "Overlay",
+        "İşaretleme"
+      ],
+      [
+        "Encoding",
+        "Kodlama"
+      ],
+      [
+        "RTSP",
+        "RTSP"
+      ]
+    ]
+  },
+  "comparison": [
+    "We evaluated both models on the same {count} validation images. YOLOv11 led on all four measures. The biggest difference was in mAP averaged over IoU thresholds from 0.50 to 0.95, where box placement matters most.",
+    "İki modeli de aynı {count} doğrulama görüntüsünde değerlendirdik. YOLOv11 dört ölçütte de öne çıktı. En büyük fark, kutu konumuna daha duyarlı olan ve 0,50 ile 0,95 arasındaki IoU eşiklerinin ortalamasını alan mAP ölçütündeydi."
+  ],
+  "deployText": [
+    "For the aircraft, we used YOLOv11n. To run it on the 4 GB Jetson Nano, we exported the weights from PyTorch to ONNX and built a TensorRT FP16 engine.",
+    "İHA için YOLOv11n’i seçtik. Modeli 4 GB belleğe sahip Jetson Nano’da çalıştırmak için PyTorch’tan ONNX biçimine aktardık ve TensorRT FP16 motoru oluşturduk."
+  ],
+  "splitNames": [
+    [
+      "Training",
+      "Eğitim"
+    ],
+    [
+      "Validation",
+      "Doğrulama"
+    ],
+    [
+      "Testing",
+      "Test"
+    ]
+  ],
+  "metricLabels": [
+    [
+      "Precision",
+      "Kesinlik"
+    ],
+    [
+      "Recall",
+      "Duyarlılık"
+    ],
+    [
+      "mAP@0.5",
+      "mAP@0.5"
+    ],
+    [
+      "mAP@0.5:0.95",
+      "mAP@0.5:0.95"
+    ]
+  ],
+  "preparation": [
+    "We checked the image–label pairs and kept a range of viewing heights, backgrounds and apparent sizes. The campus flight footage stayed separate from these three sets.",
+    "Görüntü ve etiket eşleşmelerini kontrol ettik. Farklı irtifalardan, farklı arka planlarda ve boyutlarda görünen kişilere yer verdik. Kampüsteki uçuş kayıtlarını bu üç grubun dışında tuttuk."
+  ],
+  "runtimeText": [
+    "DeepStream passed frames from the IMX477 camera through the detector, drew boxes and scores, then encoded the video. The operator opened the RTSP stream in VLC.",
+    "DeepStream, IMX477 kameradan gelen karelerde çıkarım yaptı, kutuları ve skorları çizdi, ardından videoyu kodladı. Operatör RTSP yayınını VLC’de açtı."
+  ],
+  "fieldText": [
+    "This is the view that reached the ground station. Start with the two people from the flight, then look near midfield and along the lower edge of the frame.",
+    "Yer istasyonuna ulaşan görüntü buydu. Önce uçuşta gördüğümüz iki kişiye, ardından orta sahaya ve karenin alt kenarına bakın."
+  ],
+  "overlap": {
+    "text": [
+      "As the camera pulls back, a person takes up less of the frame. A shift of just four pixels costs the smaller box a much larger share of its overlap.",
+      "Kamera uzaklaştıkça bir insan görüntüde daha az yer kaplar. Dört piksellik bir kayma bile küçük kutuda çok daha büyük bir örtüşme kaybına yol açar."
+    ],
+    "definition": [
+      "Intersection over Union (IoU) is the area shared by the two boxes divided by the total area they cover. A perfect match scores 1.",
+      "Kesişimin birleşime oranı (IoU), kutuların ortak alanının kapladıkları toplam alana bölünmesiyle hesaplanır. Kutular tam örtüştüğünde değer 1 olur."
+    ],
+    "reference": [
+      "Reference",
+      "Referans"
+    ],
+    "predicted": [
+      "Detection",
+      "Tespit"
+    ],
+    "offset": [
+      "Horizontal shift",
+      "Yatay kayma"
+    ],
+    "width": [
+      "px wide",
+      "px genişlik"
+    ],
+    "metricTitle": [
+      "Why we chose YOLOv11",
+      "Neden YOLOv11’i seçtik?"
+    ],
+    "example": [
+      "Illustrative boxes, equal horizontal shift",
+      "Örnek kutular, eşit yatay kayma"
+    ]
+  }
+}

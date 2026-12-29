@@ -1,0 +1,30 @@
+{
+  "id": 6,
+  "slug": "yolo26-jetson-deepstream",
+  "title": "Real-Time Object Detection with YOLO26 on Jetson Orin Nano",
+  "category": [
+    "Edge AI",
+    "Computer Vision",
+    "Embedded Linux"
+  ],
+  "template": "interactive",
+  "featured": false,
+  "contentStatus": "draft",
+  "repository": null,
+  "summary": "An object detection pipeline for the Jetson Orin Nano.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "translations": {
+    "tr": {
+      "summary": "Jetson Orin Nano üzerinde nesne algılama hattı.",
+      "title": "Jetson Orin Nano’da YOLO26 ile Gerçek Zamanlı Nesne Tespiti",
+      "category": [
+        "Uçta Yapay Zekâ",
+        "Bilgisayarlı Görü",
+        "Gömülü Linux"
+      ]
+    }
+  },
+  "locked": true
+}

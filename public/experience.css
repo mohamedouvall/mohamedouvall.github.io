@@ -1,0 +1,321 @@
+/* These three views use local entrances so fragment links work without a page snapshot. */
+@view-transition {
+  navigation: none;
+}
+.career-head {
+  margin: 24px 0 16px;
+}
+.internship-post,
+.career-beyond a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue);
+  font-weight: 570;
+}
+.internship-post:hover,
+.career-beyond a:hover,
+.cv-job a:hover {
+  color: var(--link-hover);
+}
+.career-lead {
+  font-size: clamp(18px, 1.48vw, 21px);
+  letter-spacing: -0.016em;
+  line-height: 1.55;
+  max-width: 70ch;
+  margin: 0 0 clamp(34px, 4vw, 60px);
+  text-wrap: pretty;
+}
+.placement,
+.career-beyond {
+  display: grid;
+  grid-template-columns: 24% minmax(0, 1fr) 19%;
+  column-gap: 3.5%;
+  align-items: start;
+  padding-block: clamp(32px, 3.2vw, 50px);
+  border-top: 1px solid var(--rule);
+}
+.placement:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 6px;
+}
+.placement:target h2 {
+  color: var(--blue);
+}
+.tenure {
+  display: block;
+  color: var(--muted);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.employer .tenure {
+  color: var(--blue);
+  font-weight: 550;
+}
+.employer h2 {
+  margin: 10px 0 6px;
+  font-size: clamp(28px, 2.45vw, 36px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.employer p {
+  margin: 0;
+  text-wrap: pretty;
+  line-height: 1.42;
+}
+.employer .position {
+  font-size: clamp(16px, 1.25vw, 18px);
+  font-weight: 550;
+  color: var(--ink);
+  letter-spacing: -0.012em;
+}
+.employer .division {
+  font-size: 15px;
+  margin-top: 6px;
+}
+.assignment > p,
+.career-beyond p {
+  margin: 0;
+  font-size: clamp(16px, 1.25vw, 18px);
+  line-height: 1.6;
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
+  hyphenate-limit-chars: 10 4 4;
+  text-wrap: wrap;
+}
+.assignment > p + p {
+  margin-top: 0.8em;
+}
+@media screen and (max-width: 420px) {
+  .assignment > p:lang(tr),
+  .career-beyond p:lang(tr) {
+    text-align: start;
+    text-wrap: pretty;
+  }
+}
+.internship-post {
+  font-size: 15px;
+  margin-top: 6px;
+}
+.baseline {
+  border-left: 2px solid var(--blue);
+  margin-top: 20px;
+  padding-inline-start: 16px;
+}
+.baseline > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 3px 20px;
+}
+.baseline strong,
+.baseline small {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 550;
+  line-height: 1.45;
+}
+.baseline span {
+  font-size: clamp(18px, 1.5vw, 22px);
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.baseline b {
+  color: var(--blue);
+  font-weight: 600;
+}
+.baseline small {
+  display: block;
+  color: var(--muted);
+  font-weight: 430;
+}
+.career-beyond {
+  grid-template-columns: 24% 1fr 1fr;
+}
+.career-beyond h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.15vw, 32px);
+  text-wrap: balance;
+}
+.career-beyond h3 {
+  margin: -7px 0 4px;
+  font-size: clamp(19px, 1.5vw, 22px);
+  letter-spacing: -0.02em;
+}
+.career-beyond p {
+  font-size: clamp(16px, 1.15vw, 17px);
+}
+.career-art {
+  --wash: color-mix(in srgb, var(--blue) 12%, var(--bg));
+  color: var(--muted);
+  width: 100%;
+  max-width: 290px;
+  justify-self: end;
+  align-self: center;
+}
+.career-art .paper {
+  fill: var(--bg);
+}
+.career-art .shade {
+  fill: var(--soft);
+}
+.career-art .glass {
+  fill: var(--wash);
+  stroke: var(--blue);
+}
+.career-art .guide {
+  stroke: var(--muted);
+  opacity: 0.48;
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+.career-art .accent,
+.career-art .ray {
+  color: var(--blue);
+  stroke: var(--blue);
+  stroke-width: 2;
+}
+.career-art .ray {
+  stroke-dasharray: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .resume > h1,
+  .career-head {
+    animation: enter 0.36s ease both;
+  }
+  .placement:target .ray {
+    animation: draw 0.75s ease both;
+  }
+}
+.cv-job + .cv-job {
+  border-top: 1px solid var(--rule);
+  padding-top: 18px;
+  margin-top: 18px;
+}
+.cv-job > div {
+  display: flex;
+  align-items: baseline;
+  gap: 4px 18px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.cv-job h3 {
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+.cv-job strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+.cv-job .specialty {
+  margin: 1px 0;
+  font-size: 15px;
+}
+.resume .cv-job p {
+  font-size: 15px;
+  margin-top: 6px;
+}
+@media screen and (max-width: 1000px) {
+  .cv-job > div {
+    flex-direction: column;
+  }
+  .placement {
+    grid-template-columns: 32% minmax(0, 1fr);
+    gap: 12px 5%;
+    grid-template-rows: auto 1fr;
+  }
+  .assignment {
+    grid-area: 1/2/3/3;
+  }
+  .career-beyond {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 24px;
+  }
+  .career-beyond h2 {
+    grid-column: 1/-1;
+  }
+  .placement .career-art {
+    align-self: start;
+    justify-self: start;
+    max-width: 175px;
+  }
+}
+@media screen and (max-width: 700px) {
+  .career-head {
+    margin: 8px 0 14px;
+    font-size: clamp(32px, 9vw, 40px);
+  }
+  .career-lead {
+    font-size: 17px;
+    margin-bottom: 30px;
+  }
+  .placement {
+    grid-template-columns: minmax(0, 1fr) 32%;
+    grid-template-rows: auto auto;
+    gap: 20px 12px;
+    padding: 30px 0;
+  }
+  .employer h2 {
+    margin: 7px 0 5px;
+    font-size: 27px;
+  }
+  .tenure, .employer .division {
+    font-size: 14px;
+  }
+  .placement .career-art {
+    grid-area: 1/2;
+    align-self: center;
+    justify-self: end;
+    stroke-width: 1.9;
+  }
+  .career-art .guide {
+    display: none;
+  }
+  .assignment {
+    grid-area: 2/1/3/-1;
+  }
+  .assignment > p { font-size: 16px; }
+  .career-beyond {
+    grid-template-columns: 1fr;
+    row-gap: 22px;
+  }
+  .baseline small {
+    font-size: 14px;
+  }
+}
+@media print {
+  .cv-job {
+    break-inside: avoid;
+  }
+  .cv-job + .cv-job {
+    padding-top: 6pt;
+    margin-top: 6pt;
+  }
+  .cv-job h3 {
+    font-size: 11pt;
+  }
+  .cv-job strong,
+  .cv-job .specialty,
+  .resume .cv-job p,
+  .cv-job .tenure {
+    font-size: 10pt;
+    line-height: 1.35;
+    margin: 2pt 0 0;
+  }
+  .career-art {
+    display: none;
+  }
+  .placement {
+    display: block;
+    break-inside: avoid;
+    padding: 12pt 0;
+  }
+  .assignment {
+    margin-top: 10pt;
+  }
+}

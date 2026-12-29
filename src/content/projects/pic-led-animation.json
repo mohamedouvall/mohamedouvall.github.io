@@ -1,0 +1,30 @@
+{
+  "id": 10,
+  "slug": "pic-led-animation",
+  "title": "Microcontroller-Based LED Animation and POV Display",
+  "category": [
+    "Embedded Systems",
+    "Electronics",
+    "PCB Design"
+  ],
+  "template": "compact",
+  "featured": false,
+  "contentStatus": "draft",
+  "repository": null,
+  "summary": "Eight-LED sequences driven by a PIC16F877A.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "translations": {
+    "tr": {
+      "summary": "PIC16F877A ile sekiz LED kontrolü.",
+      "title": "Mikrodenetleyici Tabanlı LED Animasyonu ve POV Ekranı",
+      "category": [
+        "Gömülü Sistemler",
+        "Elektronik",
+        "Baskı Devre Tasarımı"
+      ]
+    }
+  },
+  "locked": true
+}

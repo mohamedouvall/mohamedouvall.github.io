@@ -1,0 +1,99 @@
+{
+  "id": 3,
+  "slug": "pid-boost-converter",
+  "title": "PID-Controlled DC-DC Boost Converter",
+  "category": [
+    "Power Electronics",
+    "Control Systems",
+    "PCB Design",
+    "Embedded Systems"
+  ],
+  "template": "case",
+  "featured": true,
+  "contentStatus": "ready",
+  "repository": null,
+  "cover": "/images/projects/pid-boost-converter/board.jpg",
+  "summary": "An etched PCB and an Arduino feedback loop turn a fixed DC supply into a regulated output. See how the circuit responds to a heavier load.",
+  "technologies": [
+    "MATLAB",
+    "Simulink",
+    "Altium Designer",
+    "Arduino",
+    "PID Control",
+    "PWM",
+    "PCB Manufacturing",
+    "Serial Communication"
+  ],
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "translations": {
+    "tr": {
+      "title": "PID Kontrollü DA-DA Yükseltici Dönüştürücü",
+      "category": [
+        "Güç Elektroniği",
+        "Kontrol Sistemleri",
+        "Baskı Devre Tasarımı",
+        "Gömülü Sistemler"
+      ],
+      "summary": "Baskı devre üzerindeki yükseltici, Arduino ile çıkış gerilimini düzenliyor. Yük arttığında geri beslemenin etkisini inceleyin.",
+      "technologies": [
+        "MATLAB",
+        "Simulink",
+        "Altium Designer",
+        "Arduino",
+        "PID Kontrolü",
+        "PWM",
+        "Baskı Devre Üretimi",
+        "Seri Haberleşme"
+      ]
+    }
+  },
+  "cardCover": "/images/projects/pid-boost-converter/assembly.png",
+  "home": {
+    "group": "lab",
+    "study": "converter",
+    "title": [
+      "Holding the voltage steady",
+      "Gerilimi sabit tutmak"
+    ],
+    "text": [
+      "On the bench, I had a different question about a circuit board. Could my boost converter hold the output steady as I changed the load? I tested the Arduino feedback loop on the prototype.",
+      "Tezgâhtaki devre kartıyla ilgili sorum farklıydı. Tasarladığım yükseltici dönüştürücü, yükü değiştirdiğimde çıkış gerilimini sabit tutabilecek miydi? Arduino ile kurduğum geri besleme döngüsünü prototipte denedim."
+    ],
+    "points": [
+      {
+        "label": [
+          "Capacitor",
+          "Kondansatör"
+        ],
+        "section": "switching",
+        "text": [
+          "While the switch is on, the inductor stores energy. The output capacitor supplies the load until the switch turns off.",
+          "Anahtar iletimdeyken bobin enerji depolar. Anahtar kesime gidene kadar yükü çıkış kondansatörü besler."
+        ]
+      },
+      {
+        "label": [
+          "Output",
+          "Çıkış"
+        ],
+        "section": "results",
+        "text": [
+          "With a 12 V input and a 24 V target, I measured an average of 23.75 V on the prototype. It took about 2.5 seconds to settle.",
+          "Prototipte 12 V giriş ve 24 V hedefle ortalama 23,75 V ölçtüm. Çıkış yaklaşık 2,5 saniyede kararlı hâle geldi."
+        ]
+      }
+    ]
+  },
+  "listing": {
+    "title": [
+      "PID-controlled boost converter",
+      "PID kontrollü yükseltici dönüştürücü"
+    ],
+    "text": [
+      "I built a DC-DC converter and tested how well its Arduino feedback loop held the output voltage steady as the load changed.",
+      "Baskı devreyi ürettim ve yük değiştiğinde Arduino ile kurduğum geri besleme döngüsünün çıkış gerilimini ne kadar sabit tutabildiğini ölçtüm."
+    ]
+  }
+}

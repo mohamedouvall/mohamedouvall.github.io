@@ -1,0 +1,511 @@
+{
+  "vin": 12,
+  "frequency": 80,
+  "inductance": 100,
+  "capacitance": 470,
+  "duty": {
+    "min": 10,
+    "max": 60,
+    "limit": 55
+  },
+  "tests": [
+    {
+      "target": 20,
+      "mean": 19.72,
+      "seconds": 1.5,
+      "duty": [
+        40
+      ],
+      "trace": "trace-a",
+      "supply": "supply-a",
+      "fig": 13
+    },
+    {
+      "target": 24,
+      "mean": 23.75,
+      "seconds": 2.5,
+      "duty": [
+        48,
+        55
+      ],
+      "trace": "trace-b",
+      "supply": "supply-b",
+      "fig": 15
+    }
+  ],
+  "loads": [
+    {
+      "ohms": 17.6,
+      "volts": 23.72,
+      "meter": "meter-a"
+    },
+    {
+      "ohms": 13.8,
+      "volts": 23.55,
+      "meter": "meter-b"
+    }
+  ],
+  "recovery": [
+    1,
+    2
+  ],
+  "media": {
+    "board": {
+      "file": "board.jpg",
+      "width": 665,
+      "height": 865,
+      "alt": [
+        "Assembled converter with a copper inductor and two capacitors",
+        "Bakır bobin ve iki kondansatörün bulunduğu kart"
+      ]
+    },
+    "solder": {
+      "file": "solder.jpg",
+      "width": 859,
+      "height": 612,
+      "alt": [
+        "Solder-reinforced tracks and gate driver on the underside",
+        "Kartın alt yüzündeki lehimle güçlendirilmiş yollar ve kapı sürücüsü"
+      ]
+    },
+    "simulink": {
+      "file": "simulink.png",
+      "width": 1476,
+      "height": 632,
+      "alt": [
+        "Open-loop boost converter and PWM generator in Simulink",
+        "Simulink’te açık çevrim yükseltici ve PWM üreteci"
+      ]
+    },
+    "scope": {
+      "file": "scope.png",
+      "width": 1309,
+      "height": 606,
+      "alt": [
+        "Simulated PWM, output voltage, input voltage and triangular inductor current",
+        "Benzetimde PWM, çıkış gerilimi, giriş gerilimi ve üçgen bobin akımı"
+      ]
+    },
+    "schematic": {
+      "file": "schematic.png",
+      "width": 1344,
+      "height": 471,
+      "alt": [
+        "Altium schematic with TLP250 driver, MOSFET, Schottky diode and divider",
+        "TLP250 sürücü, MOSFET, Schottky diyot ve gerilim bölücünün Altium şeması"
+      ]
+    },
+    "layout": {
+      "file": "layout.png",
+      "width": 427,
+      "height": 691,
+      "alt": [
+        "PCB routing in Altium",
+        "Altium’da baskı devre yolları"
+      ]
+    },
+    "assembly": {
+      "file": "assembly.png",
+      "width": 415,
+      "height": 662,
+      "alt": [
+        "3D view of component placement",
+        "Bileşen yerleşiminin üç boyutlu görünümü"
+      ]
+    },
+    "bench": {
+      "file": "bench.jpg",
+      "width": 815,
+      "height": 875,
+      "alt": [
+        "Converter connected to the Arduino and bench supply",
+        "Arduino ve laboratuvar güç kaynağına bağlı dönüştürücü"
+      ]
+    },
+    "resistor": {
+      "file": "resistor.jpg",
+      "width": 1070,
+      "height": 802,
+      "alt": [
+        "Measuring the load resistance with a multimeter",
+        "Multimetre ile yük direncinin ölçümü"
+      ]
+    },
+    "meter-a": {
+      "file": "meter-a.jpg",
+      "width": 443,
+      "height": 591,
+      "alt": [
+        "Output voltage on the multimeter",
+        "Multimetrede çıkış gerilimi"
+      ]
+    },
+    "meter-b": {
+      "file": "meter-b.jpg",
+      "width": 441,
+      "height": 592,
+      "alt": [
+        "Output voltage on the multimeter",
+        "Multimetrede çıkış gerilimi"
+      ]
+    },
+    "supply-a": {
+      "file": "supply-a.jpg",
+      "width": 675,
+      "height": 817,
+      "alt": [
+        "Input current and power on the bench supply",
+        "Güç kaynağında giriş akımı ve gücü"
+      ]
+    },
+    "trace-a": {
+      "file": "trace-a.png",
+      "width": 1649,
+      "height": 885,
+      "alt": [
+        "Output voltage over time with input and target lines",
+        "Giriş ve hedef gerilimiyle birlikte çıkış geriliminin zamana göre değişimi"
+      ]
+    },
+    "supply-b": {
+      "file": "supply-b.jpg",
+      "width": 698,
+      "height": 835,
+      "alt": [
+        "Input current and power on the bench supply",
+        "Güç kaynağında giriş akımı ve gücü"
+      ]
+    },
+    "trace-b": {
+      "file": "trace-b.png",
+      "width": 1671,
+      "height": 873,
+      "alt": [
+        "Output voltage over time with input and target lines",
+        "Giriş ve hedef gerilimiyle birlikte çıkış geriliminin zamana göre değişimi"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "name": [
+        "Simulation",
+        "Benzetim"
+      ],
+      "body": [
+        "Simulink holds the duty cycle at {duty}. The open-loop model gives a first estimate of output voltage before feedback is introduced.",
+        "Simulink modelinde görev oranı {duty} değerinde sabit. Açık çevrim benzetimi, geri besleme olmadan çıkış gerilimini tahmin etmeyi sağlıyor."
+      ],
+      "images": [
+        "simulink"
+      ],
+      "fig": "2"
+    },
+    {
+      "name": [
+        "Scope traces",
+        "Dalga şekilleri"
+      ],
+      "body": [
+        "Follow a pulse from the top left to the lower right. Inductor current rises while the MOSFET conducts and falls when it turns off.",
+        "Sol üstteki darbe ile sağ alttaki bobin akımını karşılaştırın. MOSFET iletimdeyken akım artıyor, kesimdeyken azalıyor."
+      ],
+      "images": [
+        "scope"
+      ],
+      "fig": "2"
+    },
+    {
+      "name": [
+        "Schematic",
+        "Devre şeması"
+      ],
+      "body": [
+        "The Altium Designer schematic adds the TLP250 gate driver and a voltage divider for feedback to the switching stage.",
+        "Altium Designer şemasında anahtarlama katının yanında TLP250 kapı sürücüsü ve geri besleme için bir gerilim bölücü yer alıyor."
+      ],
+      "images": [
+        "schematic"
+      ],
+      "fig": "3"
+    },
+    {
+      "name": [
+        "PCB layout",
+        "Kart yerleşimi"
+      ],
+      "body": [
+        "Wide copper tracks carry the power current. The 3D view shows how the components fit on the single-layer board.",
+        "Güç akımı geniş bakır yollardan geçiyor. Üç boyutlu görünüm, elemanların tek katmanlı karta nasıl yerleştiğini gösteriyor."
+      ],
+      "images": [
+        "layout",
+        "assembly"
+      ],
+      "fig": "4"
+    },
+    {
+      "name": [
+        "Fabrication",
+        "Üretim"
+      ],
+      "body": [
+        "The copper board was etched in the lab, drilled and soldered. Extra solder reinforces the current-carrying tracks on the reverse.",
+        "Bakır plaket laboratuvarda aşındırıldı, delindi ve bileşenler lehimlendi. Arka yüzdeki güç yolları ek lehimle güçlendirildi."
+      ],
+      "images": [
+        "solder"
+      ],
+      "fig": "5"
+    },
+    {
+      "name": [
+        "Test bench",
+        "Deney düzeneği"
+      ],
+      "body": [
+        "An Arduino closes the loop on the physical board. A variable resistor lets the load change while the supply stays at {vin}.",
+        "Gerçek devrede çevrimi Arduino kapatıyor. Ayarlı direnç, giriş {vin} değerinde sabitken yükü değiştirmeyi sağlıyor."
+      ],
+      "images": [
+        "bench",
+        "resistor"
+      ],
+      "fig": "9–10"
+    }
+  ],
+  "copy": {
+    "intro": [
+      "How do you hold the output steady when the load changes? This converter boosts a {vin} supply to two targets. An Arduino reads the output and adjusts the width of each switching pulse.",
+      "Yük değiştiğinde çıkış gerilimi nasıl sabit tutulur? Bu devre {vin} giriş gerilimini iki farklı hedefe yükseltiyor. Arduino çıkışı ölçerek anahtarlama darbelerinin genişliğini ayarlıyor."
+    ],
+    "input": [
+      "Input",
+      "Giriş"
+    ],
+    "targets": [
+      "Targets",
+      "Hedefler"
+    ],
+    "switching": [
+      "Switching",
+      "Anahtarlama"
+    ],
+    "board": [
+      "Prototype · component side",
+      "Prototip · bileşen yüzü"
+    ],
+    "back": [
+      "Prototype · solder side",
+      "Prototip · lehim yüzü"
+    ],
+    "flip": [
+      "Flip board",
+      "Kartı çevir"
+    ],
+    "fig": [
+      "Fig.",
+      "Şekil"
+    ],
+    "see": [
+      "See the measurements",
+      "Ölçümlere git"
+    ],
+    "circuit": [
+      "How one pulse raises the voltage",
+      "Bir darbe gerilimi nasıl yükseltir?"
+    ],
+    "on": [
+      "MOSFET on",
+      "İletimde"
+    ],
+    "off": [
+      "MOSFET off",
+      "Kesimde"
+    ],
+    "play": [
+      "Play cycle",
+      "Çevrimi oynat"
+    ],
+    "pause": [
+      "Pause",
+      "Duraklat"
+    ],
+    "state": [
+      "Switching state",
+      "Anahtarlama durumu"
+    ],
+    "store": [
+      "The MOSFET conducts. Current rises in the inductor, storing energy in its magnetic field. The diode is reverse-biased, so the capacitor alone feeds the load.",
+      "MOSFET iletimde. Bobin akımı arttıkça manyetik alanda enerji depolanır. Diyot ters polarmada olduğundan yükü yalnızca kondansatör besler."
+    ],
+    "release": [
+      "The MOSFET turns off. Inductor current keeps flowing through the diode. The source and inductor now supply the load and replenish the capacitor.",
+      "MOSFET kesimde. Bobin akımı diyot üzerinden akmaya devam eder. Kaynak ve bobin birlikte yükü besler ve kondansatörü yeniden şarj eder."
+    ],
+    "slow": [
+      "Slow motion · Arrows show conventional current. One real period lasts {period}.",
+      "Yavaş gösterim · Oklar akım yönünü gösterir. Gerçek periyot {period}."
+    ],
+    "diagram": [
+      "Boost circuit with a series inductor and diode, a low-side MOSFET and a capacitor in parallel with the load.",
+      "Seri bobin ve diyot, alt kolda MOSFET ve yüke paralel kondansatörden oluşan yükseltici devre."
+    ],
+    "load": [
+      "Load",
+      "Yük"
+    ],
+    "output": [
+      "Ideal output",
+      "İdeal çıkış"
+    ],
+    "duty": [
+      "Duty cycle",
+      "Görev oranı"
+    ],
+    "high": [
+      "On time",
+      "İletim süresi"
+    ],
+    "prototypeLimit": [
+      "Prototype limit",
+      "Prototip sınırı"
+    ],
+    "simulationOnly": [
+      "Simulation only",
+      "Yalnızca benzetim"
+    ],
+    "ideal": [
+      "Ideal continuous conduction (CCM). The calculation ignores losses. The prototype’s PWM was limited to {range}.",
+      "İdeal sürekli iletim modu (CCM). Hesapta kayıplar ihmal edilir. Prototipte PWM görev oranı {range} ile sınırlandırıldı."
+    ],
+    "calc": [
+      "Design calculations",
+      "Tasarım hesapları"
+    ],
+    "assume": [
+      "At the {first} design point, a {resistance} load draws {amps}. The chosen inductor keeps the minimum current above zero. The capacitor limits the voltage drop while the diode blocks.",
+      "{first} tasarım noktasında {resistance} yük {amps} çeker. Seçilen bobin, en düşük akımın sıfırın üzerinde kalmasını sağlar. Kondansatör, diyot kesimdeyken gerilim düşüşünü sınırlar."
+    ],
+    "ripple": [
+      "Inductor ripple",
+      "Bobin akımı dalgalanması"
+    ],
+    "peak": [
+      "Peak current",
+      "Tepe akımı"
+    ],
+    "drop": [
+      "Output ripple",
+      "Çıkış gerilimi dalgalanması"
+    ],
+    "development": [
+      "From Simulink to the bench",
+      "Simulink’ten deney masasına"
+    ],
+    "stages": [
+      "Development stages",
+      "Geliştirme aşamaları"
+    ],
+    "zoom": [
+      "Enlarge",
+      "Büyüt"
+    ],
+    "close": [
+      "Close",
+      "Kapat"
+    ],
+    "actual": [
+      "Full size",
+      "Gerçek boyut"
+    ],
+    "fit": [
+      "Fit image",
+      "Görseli sığdır"
+    ],
+    "loop": [
+      "Closing the loop",
+      "Kapalı çevrim kontrolü"
+    ],
+    "feedback": [
+      "A voltage divider scales the output for the Arduino. The controller subtracts the measured voltage from the target. It uses this error (e) to adjust Timer1’s PWM duty cycle. MATLAB records the response over a serial connection.",
+      "Gerilim bölücü, çıkış gerilimini Arduino’nun ölçüm aralığına indirir. Denetleyici, ölçülen gerilimi hedeften çıkarır. Bu hataya (e) göre Timer1’in PWM görev oranını ayarlar. MATLAB, seri bağlantı üzerinden sistemin yanıtını kaydeder."
+    ],
+    "target": [
+      "Target",
+      "Hedef"
+    ],
+    "error": [
+      "Error",
+      "Hata"
+    ],
+    "plant": [
+      "Boost",
+      "Yükseltici"
+    ],
+    "sense": [
+      "Measured output",
+      "Ölçülen çıkış"
+    ],
+    "p": [
+      "Responds to the present error.",
+      "Anlık hataya tepki verir."
+    ],
+    "i": [
+      "Accumulates error to correct a persistent offset.",
+      "Kalıcı sapmayı azaltmak için hatayı biriktirir."
+    ],
+    "d": [
+      "Responds to how fast the error changes.",
+      "Hatanın değişim hızına tepki verir."
+    ],
+    "results": [
+      "Two targets on the same board",
+      "Aynı kartta iki hedef gerilim"
+    ],
+    "mean": [
+      "Average output",
+      "Ortalama çıkış"
+    ],
+    "time": [
+      "Time to stabilize",
+      "Kararlı hâle geçiş"
+    ],
+    "reported": [
+      "Reported duty cycle",
+      "Bildirilen görev oranı"
+    ],
+    "relative": [
+      "Relative voltage error",
+      "Bağıl gerilim hatası"
+    ],
+    "formula": [
+      "Absolute difference between target and reported mean, divided by the target.",
+      "Hedef ile bildirilen ortalama arasındaki mutlak farkın hedefe oranı."
+    ],
+    "trace": [
+      "MATLAB · Recorded output at {target}",
+      "MATLAB · {target} hedefinde kaydedilen çıkış"
+    ],
+    "supply": [
+      "Bench supply reading",
+      "Güç kaynağı göstergesi"
+    ],
+    "change": [
+      "What happens under a heavier load?",
+      "Yük arttığında ne oluyor?"
+    ],
+    "test": [
+      "With the target at {second}, reducing resistance increased the current demand. The controller increased the duty cycle and the output recovered in about {recovery}.",
+      "Hedef {second} iken direnç azalınca yükün çektiği akım arttı. Denetleyici görev oranını artırdı ve çıkış yaklaşık {recovery} içinde yeniden dengelendi."
+    ],
+    "meters": [
+      "View multimeter readings",
+      "Multimetre ölçümlerini göster"
+    ],
+    "conclusion": [
+      "At {first}, the output settled in about {firstTime}. At {second}, it took about {secondTime}, but the relative voltage error fell from {firstError} to {secondError}.",
+      "Çıkış gerilimi {first} hedefinde yaklaşık {firstTime}, {second} hedefinde ise yaklaşık {secondTime} içinde dengelendi. Bağıl gerilim hatası ilk deneyde {firstError}, ikinci deneyde ise {secondError} oldu."
+    ]
+  }
+}

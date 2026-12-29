@@ -1,0 +1,244 @@
+{
+  "story": [
+    "I’m an electrical and electronics engineer from Mauritania, trained in Türkiye. I work on embedded systems and computer vision, with a particular interest in running AI models on devices in the field.",
+    "Moritanya’da büyüdüm, Türkiye’de elektrik-elektronik mühendisliği okudum. Gömülü sistemler ve bilgisayarlı görü üzerine çalışıyorum. Özellikle yapay zekâ modellerinin sahadaki cihazlarda çalıştırılmasıyla ilgileniyorum."
+  ],
+  "home": [
+    "Sometimes I catch a mistake halfway through explaining a test to a friend. I hear myself describe something I assumed and realise I never checked it. Other times, they ask the question I missed.",
+    "Bazen bir testi arkadaşıma anlatırken daha cümlemi bitirmeden hatamı fark ediyorum. Doğru kabul ettiğim bir şeyi aslında hiç kontrol etmemişim. Bazen de benim aklıma gelmeyen soruyu arkadaşım soruyor."
+  ],
+  "education": [
+    "Gazi University",
+    "Gazi Üniversitesi"
+  ],
+  "degree": [
+    "Bachelor’s degree in Electrical and Electronics Engineering",
+    "Elektrik-Elektronik Mühendisliği Lisans Programı"
+  ],
+  "graduation": [
+    "June 2026",
+    "Haziran 2026"
+  ],
+  "award": [
+    "IsDB–YTB Full Scholarship",
+    "IsDB–YTB Tam Bursu"
+  ],
+  "rank": [
+    "3rd in my department",
+    "Bölüm üçüncülüğü"
+  ],
+  "languages": [
+    "Türkçe",
+    "English",
+    "العربية",
+    "Français"
+  ],
+  "journey": [
+    [
+      "Mauritania",
+      "Moritanya"
+    ],
+    [
+      "Türkiye",
+      "Türkiye"
+    ]
+  ],
+  "intro": {
+    "title": [
+      "Hi, I’m Mohamedou.",
+      "Merhaba, ben Mohamedou."
+    ],
+    "text": [
+      [
+        "As a kid in Mauritania, I was always taking things apart to see how they worked. Sometimes I could put them back together. Sometimes I couldn’t. I always learned something.",
+        "Moritanya’da çocukken eşyaların nasıl çalıştığını merak eder, onları söküp dururdum. Bazen yeniden birleştirebilir, bazen de elimde parçalarla kalırdım. Her seferinde bir şey öğrenirdim."
+      ],
+      [
+        "Years later, on Gazi University’s football pitch in Ankara, my teammate and I had a different question. Could the aircraft we’d built spot a person on the ground?",
+        "Yıllar sonra Ankara’da, Gazi Üniversitesi’nin futbol sahasında, ekip arkadaşımla bu kez başka bir sorunun peşindeydik. Yaptığımız hava aracı yerdeki bir insanı görebilecek miydi?"
+      ]
+    ]
+  },
+  "move": {
+    "title": [
+      "From Mauritania to Türkiye",
+      "Moritanya’dan Türkiye’ye"
+    ],
+    "text": [
+      [
+        "I wanted to study engineering abroad and find out what the world looked like beyond the place I knew best. An IsDB–YTB full scholarship took me to Gazi University.",
+        "Yurt dışında mühendislik okumak, bir yandan da alıştığım çevrenin dışına çıkıp dünyaya başka bir gözle bakmak istiyordum. IsDB–YTB tam bursuyla Gazi Üniversitesi’ne geldim."
+      ],
+      [
+        "I arrived without speaking Turkish. By the end of my first year, I’d reached C1. If you ask me how I settled in so easily, though, I’d tell you about the friends I made.",
+        "Geldiğimde Türkçe bilmiyordum. İlk yılımın sonunda C1 seviyesine ulaştım. Ama bana Türkiye’ye nasıl bu kadar kolay alıştığımı sorarsanız size edindiğim arkadaşları anlatırım."
+      ],
+      [
+        "Getting to know their culture taught me to listen longer before forming an opinion. That habit came in handy when we started building things together.",
+        "Arkadaşlarımın kültürünü tanıdıkça bir konuda yargıya varmadan önce daha çok dinlemeyi öğrendim. Birlikte proje yapmaya başladığımızda da bu alışkanlığın çok faydasını gördüm."
+      ]
+    ]
+  },
+  "scholarship": {
+    "title": [
+      "How I earned the scholarship",
+      "Bursu nasıl kazandım?"
+    ],
+    "text": [
+      [
+        "Maths and physics came naturally to me. In Mauritania, I placed fourth nationally in the high school entrance exam and 50th in the Baccalauréat série C (Bac C).",
+        "Matematik ve fiziğe küçük yaştan beri yatkındım. Moritanya’da lise giriş sınavında ülke dördüncüsü, Baccalauréat série C (Bac C) sınavında ise ülke ellincisi oldum."
+      ],
+      [
+        "After I applied, I was invited to an interview. It gave me a chance to show how I communicate with people and what I hoped to do with the opportunity. I was awarded a full scholarship.",
+        "Başvurumun ardından mülakata çağrıldım. İnsanlarla nasıl iletişim kurduğumu ve bu fırsatı nasıl değerlendirmek istediğimi anlatma şansı buldum. Mülakatın ardından tam burs kazandım."
+      ]
+    ],
+    "note": [
+      "In many French-speaking countries, Bac C is a maths and science track with an emphasis on physics and chemistry. In Mauritania, its final exam also serves as the university entrance exam.",
+      "Bac C, Fransızca eğitim veren birçok ülkede matematik, fizik ve kimya ağırlıklı bir lise programıdır. Moritanya’da bitirme sınavı aynı zamanda üniversiteye giriş sınavıdır."
+    ]
+  },
+  "work": {
+    "title": [
+      "Back on the pitch",
+      "Yeniden sahada"
+    ],
+    "text": [
+      [
+        "At Gazi, the second year was heavy on theory. In the third, we started putting more of it to work. By our final year, my teammate and I were back on the university pitch, testing the search and rescue UAV we’d built for our thesis.",
+        "Gazi’de ikinci yıl teori ağırlıklıydı. Üçüncü yılda öğrendiklerimizi daha çok uygulamaya başladık. Son sınıfta ekip arkadaşımla yeniden üniversitenin futbol sahasındaydık. Bitirme projemiz için geliştirdiğimiz arama kurtarma İHA’sını test ediyorduk."
+      ],
+      [
+        "On the ground station screen, two blue boxes appeared, one around my teammate and one around me. That’s the moment I love in engineering, when the hardware, software and model finally work together.",
+        "Yer istasyonunun ekranında iki mavi kutu belirdi. Biri ekip arkadaşımı, diğeri beni gösteriyordu. Mühendislikte en sevdiğim an tam da bu. Donanım, yazılım ve model sonunda birlikte çalışıyor."
+      ]
+    ]
+  },
+  "graduationStory": {
+    "title": [
+      "Two places in one photograph",
+      "Bir fotoğrafta iki ülke"
+    ],
+    "text": [
+      [
+        "In this photo, I’m standing in Türkiye with the Mauritanian flag in my hands. The same curiosity that had me taking things apart back home had brought me to Gazi University to study electrical and electronics engineering.",
+        "Bu fotoğrafta Türkiye’deyim, elimde Moritanya bayrağı var. Beni çocukken evdeki eşyaları sökmeye iten merak, yıllar sonra Gazi Üniversitesi’ne elektrik-elektronik mühendisliği okumaya getirmişti."
+      ],
+      [
+        "I graduated third in my department in June 2026. I’m proud of that. What I want to carry with me is the habit of learning from the people around me.",
+        "Haziran 2026’da bölüm üçüncüsü olarak mezun oldum. Bununla gurur duyuyorum. O yıllardan bugüne taşımak istediğim şey ise çevremdeki insanlardan öğrenme alışkanlığı."
+      ]
+    ]
+  },
+  "photos": {
+    "project": {
+      "file": "project",
+      "alt": [
+        "Smiling beside our UAV, its remote controller and our project poster.",
+        "İHA’mızın, kumandasının ve proje posterimizin yanında gülümsüyorum."
+      ],
+      "caption": [
+        "Our search and rescue UAV project",
+        "Arama kurtarma İHA projemiz"
+      ]
+    },
+    "forum": {
+      "file": "forum",
+      "alt": [
+        "Standing in front of the blue forum backdrop.",
+        "Forumun mavi panosu önünde."
+      ],
+      "caption": [
+        "Artificial Intelligence and Communication Forum",
+        "Yapay Zekâ ve İletişim Forumu"
+      ]
+    },
+    "gazi": {
+      "file": "gazi",
+      "alt": [
+        "In my graduation gown at Gazi University.",
+        "Gazi Üniversitesi’nde mezuniyet cübbemle."
+      ],
+      "caption": [
+        "Graduation at Gazi University",
+        "Gazi Üniversitesi’nde mezuniyet"
+      ]
+    },
+    "field": {
+      "file": "field",
+      "alt": [
+        "The two of us outdoors with the UAV and its radio controller.",
+        "İHA ve kumandasıyla sahada ikimiz."
+      ],
+      "caption": [
+        "With my teammate and our UAV at Gazi University",
+        "Gazi Üniversitesi’nde ekip arkadaşımla ve İHA’mızla"
+      ]
+    },
+    "aselsan": {
+      "file": "aselsan",
+      "alt": [
+        "Standing beside the ASELSAN sign on campus.",
+        "Yerleşkedeki ASELSAN tabelasının yanında."
+      ],
+      "caption": [
+        "At ASELSAN during my engineering internship",
+        "Mühendislik stajım sırasında ASELSAN’da"
+      ]
+    },
+    "flag": {
+      "file": "flag",
+      "alt": [
+        "Holding the Mauritanian flag in my graduation cap and gown.",
+        "Mezuniyet kepim ve cübbemle Moritanya bayrağını tutuyorum."
+      ],
+      "caption": [
+        "The international student graduation ceremony",
+        "Uluslararası öğrenci mezuniyet töreni"
+      ]
+    },
+    "view": {
+      "file": "field-two-people",
+      "project": "search-rescue-uav",
+      "caption": [
+        "Our university pitch, seen from the UAV",
+        "Üniversitemizin futbol sahası, İHA’mızın gözünden"
+      ],
+      "alt": [
+        "My teammate and me on Gazi University’s football pitch, each outlined in blue by the onboard detector.",
+        "Gazi Üniversitesi’nin futbol sahasında ekip arkadaşımla ben. İHA’daki model ikimizi de mavi kutularla işaretlemiş."
+      ]
+    }
+  },
+  "album": [
+    "project",
+    "forum",
+    "gazi"
+  ],
+  "practice": {
+    "title": [
+      "How I learned to get unstuck",
+      "Takıldığımda ne yapıyorum?"
+    ],
+    "text": [
+      [
+        "Some of my best lessons at university came from trying to explain a problem to a friend. Sometimes, halfway through the explanation, I’d see it differently.",
+        "Üniversitede en çok şey öğrendiğim anlardan bazıları, takıldığım bir konuyu arkadaşıma anlatmaya çalıştığım anlardı. Bazen daha sözümü bitirmeden soruna başka bir gözle bakmaya başlardım."
+      ],
+      [
+        "The UAV project and my internship at Infinitus gave me a way to approach unfamiliar problems. I break them into smaller questions, work out what I still need to learn, then research and test one idea at a time.",
+        "İHA projesi ve Infinitus’taki stajım sayesinde yeni bir sorunla karşılaştığımda nereden başlayacağımı öğrendim. Sorunu küçük sorulara ayırıyor, neleri öğrenmem gerektiğini belirliyor, sonra araştırıp fikirlerimi tek tek deniyorum."
+      ],
+      [
+        "At ASELSAN, I watched engineers test communications equipment and began to picture the engineer I wanted to become. At Z-SISTEM, I took a computer vision model from training data to a Jetson Orin Nano.",
+        "ASELSAN’da mühendislerin haberleşme cihazlarını nasıl test ettiğini izlerken nasıl bir mühendis olmak istediğim netleşti. Z-SISTEM’de ise bir bilgisayarlı görü modelinin eğitim verisini hazırlamaktan modeli Jetson Orin Nano’da çalıştırmaya kadar tüm süreci deneyimledim."
+      ]
+    ]
+  },
+  "homeAlbum": [
+    "project",
+    "forum",
+    "flag"
+  ]
+}

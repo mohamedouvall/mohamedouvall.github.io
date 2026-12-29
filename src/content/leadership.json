@@ -1,0 +1,87 @@
+{
+  "program": "Aspire Leaders Program",
+  "cohort": [
+    "Cohort 4",
+    "4. dönem"
+  ],
+  "completion": [
+    "Completed in December 2026",
+    "Aralık 2026’da tamamladım"
+  ],
+  "duration": [
+    "40 hours of coursework over six weeks",
+    "Altı haftada 40 saatlik eğitim"
+  ],
+  "title": [
+    "Before I open the demo",
+    "Demoyu açmadan önce"
+  ],
+  "preview": [
+    "In the Aspire Leaders Program, I learned to ask people what they want to achieve before suggesting a solution. If a shop owner asked for a sales dashboard, I’d ask, “What decision would it help you make?” They might just need to know how much of a discount they can afford.",
+    "Aspire Leaders Program’da farklı görüşleri dinleyip ortak bir hedef belirlemeyi öğrendim. Bugün bir mağaza sahibi benden satışlarını takip edebileceği bir ekran istese önce hangi kararı vermekte zorlandığını sorardım. Belki de tek ihtiyacı, zarar etmeden ne kadar indirim yapabileceğini bilmek."
+  ],
+  "action": [
+    "What I learned at Aspire",
+    "Aspire’da neler öğrendim?"
+  ],
+  "intro": [
+    "I joined Aspire to learn how to lead a team. We explored how to build trust, listen to different points of view and turn a shared goal into a plan. I started to wonder how I could apply those lessons in a conversation with a customer.",
+    "Aspire’a katılırken bir ekibe nasıl daha iyi liderlik edebileceğimi merak ediyordum. Farklı görüşleri dinlemeyi, ekip içinde güven kurmayı ve birlikte belirlediğimiz bir hedefi somut adımlara ayırmayı öğrendim. Peki, bunları bir müşteri görüşmesinde nasıl kullanabilirdim?"
+  ],
+  "takeaway": [
+    "Take SellerLens, the pricing tool I built for online sellers. Before opening it, I’d ask a shop owner about the last order that earned less than expected. A marketplace fee might mean we should try a different price. If returns were eating into the profit, I’d ask how the shop handles them.",
+    "Örneğin, internetten satış yapanlar için geliştirdiğim fiyatlandırma aracı SellerLens’i bir mağaza sahibine tanıtacak olsam önce beklediğinden daha az kazandığı son siparişi sorardım. Kârı azaltan komisyonsa birlikte farklı bir fiyat deneyebiliriz. Asıl masraf iadelerden kaynaklanıyorsa önce iade sürecini anlamam gerekir."
+  ],
+  "lessons": [
+    {
+      "title": [
+        "Listening across languages",
+        "Farklı dillerde birbirini anlamak"
+      ],
+      "reflection": [
+        "I grew up in Mauritania and studied engineering in Turkish. I remember having a clear idea in my head and needing a moment to find the words. My friends gave me that time.",
+        "Moritanya’da büyüdüm ve mühendisliği Türkçe okudum. Ne söyleyeceğimi bildiğim hâlde doğru kelimeleri bulmak için zamana ihtiyaç duyduğum anları hatırlıyorum. Arkadaşlarım bana o zamanı tanıdı."
+      ],
+      "practice": [
+        "A conversation with a customer in the Middle East or North Africa might start in Arabic, French or English and continue with engineers in Turkish. Before I take an idea back to the team, I’d explain the customer’s problem in my own words and ask them what I missed.",
+        "Orta Doğu ya da Kuzey Afrika’daki bir müşteriyle Arapça, Fransızca veya İngilizce başlayan bir görüşme mühendislerle Türkçe devam edebilir. Konuyu ekibe taşımadan önce müşteriye anladıklarımı kendi sözlerimle anlatıp gözden kaçırdığım bir şey olup olmadığını sorardım."
+      ]
+    },
+    {
+      "title": [
+        "Explaining what a number means",
+        "Bir ölçümün ne anlama geldiğini anlatmak"
+      ],
+      "reflection": [
+        "At Z-SISTEM, the detector I trained processed 58–60 frames per second on a Jetson Orin Nano. An engineer might want to know which model I used and how I ran it.",
+        "Z-SISTEM’de eğittiğim nesne tespit modeli Jetson Orin Nano üzerinde saniyede 58–60 kare işledi. Bir mühendis hangi modeli kullandığımı ve nasıl çalıştırdığımı merak edebilir."
+      ],
+      "practice": [
+        "A customer might ask whether it could keep up with their cameras. I’d want to know the resolution, the number of streams and how much delay they can tolerate before I promise a result.",
+        "Müşteriyse kendi kameralarından gelen görüntülere yetişip yetişemeyeceğini sorabilir. Bir performans sözü vermeden önce çözünürlüğü, kaç kameranın aynı anda çalışacağını ve kabul edilebilir gecikmeyi öğrenmek isterim."
+      ]
+    },
+    {
+      "title": [
+        "Following through with a team",
+        "Ekip olarak sözümüzü tutmak"
+      ],
+      "reflection": [
+        "For a goal-setting exercise at Aspire, I chose something close to home. I wanted my project team to meet regularly and be clearer about what we expected from each other.",
+        "Aspire’daki hedef belirleme çalışmasında kendi proje ekibimi düşündüm. Düzenli olarak bir araya gelmeyi ve birbirimizden ne beklediğimizi açıkça konuşmayı hedefledim."
+      ],
+      "practice": [
+        "I’d carry that habit into a customer meeting. Before we leave, I want us to agree on what we’ll test, who will do it and when the customer will hear from us again.",
+        "Bir müşteri görüşmesini de aynı anlayışla bitirmek isterim. Neyi deneyeceğimiz, kimin sorumluluk alacağı ve müşteriye ne zaman döneceğimiz konusunda anlaşmış olalım."
+      ]
+    }
+  ],
+  "direction": [
+    "That’s what draws me to international technical sales and business development. I want to understand the decision a customer faces, then work with engineers to test a solution and explain what it would change for that business.",
+    "Uluslararası teknik satış ve iş geliştirmeye ilgim de buradan geliyor. Müşterinin nasıl bir karar vermeye çalıştığını anlayıp mühendislerle birlikte bir çözüm denemek ve bunun işletmeye ne kazandıracağını göstermek istiyorum."
+  ],
+  "homeTitle": [
+    "What does the customer need?",
+    "Müşterinin neye ihtiyacı var?"
+  ]
+}

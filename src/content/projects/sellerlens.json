@@ -1,0 +1,66 @@
+{
+  "id": 4,
+  "slug": "sellerlens",
+  "title": "SellerLens",
+  "category": [
+    "Software Development"
+  ],
+  "template": "compact",
+  "featured": true,
+  "contentStatus": "ready",
+  "repository": "https://github.com/mohamedouvall/SellerLens",
+  "summary": "Calculate what remains from one sale after fees and costs. Test a discount before changing the list price.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "translations": {
+    "tr": {
+      "summary": "Bir satıştan komisyon ve giderler sonrası kalan kârı hesaplayın. Liste fiyatını değiştirmeden indirimin etkisini deneyin.",
+      "category": [
+        "Yazılım Geliştirme"
+      ],
+      "cover": "/images/projects/sellerlens/home-tr.webp"
+    }
+  },
+  "cover": "/images/projects/sellerlens/home-en.webp",
+  "technologies": [
+    "React",
+    "TypeScript",
+    "FastAPI",
+    "SQLite"
+  ],
+  "home": {
+    "group": "shop",
+    "study": "pricing",
+    "text": [
+      "Before I offer a discount, will I still make a profit after fees and shipping?",
+      "İndirim yaparsam komisyon ve kargodan sonra kâr eder miyim?"
+    ],
+    "points": [
+      {
+        "label": [
+          "Discount",
+          "İndirim"
+        ],
+        "section": "demo",
+        "text": [
+          "Try a lower price. Commission falls with it, but shipping stays the same.",
+          "Fiyatı düşürmeyi deneyin. Komisyon azalır, kargo ücreti aynı kalır."
+        ],
+        "scenario": "discount"
+      },
+      {
+        "label": [
+          "Break-even",
+          "Başabaş"
+        ],
+        "section": "demo",
+        "text": [
+          "SellerLens finds the lowest list price that covers all costs after the discount.",
+          "SellerLens, indirim sonrası tüm masrafları karşılayan en düşük liste fiyatını bulur."
+        ],
+        "scenario": "break-even"
+      }
+    ]
+  }
+}

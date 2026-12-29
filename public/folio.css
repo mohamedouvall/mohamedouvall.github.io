@@ -1,0 +1,1158 @@
+/* Screen typography and navigation. Project details and the print CV use the original sheet. */
+:root {
+  --ink: #101f35;
+  --muted: #4c5e73;
+  --blue: #174fdb;
+  --bg: #fafbfc;
+  --paper: #edf2f9;
+  --rule: #d2dae4;
+  --soft: #e8eff6;
+  --mono: Consolas, "Courier New", monospace;
+}
+html.dark {
+  --bg: #101927;
+  --ink: #edf3ff;
+  --muted: #b0c1d6;
+  --rule: #32455c;
+  --blue: #91baff;
+  --paper: #192638;
+  --soft: #20304a;
+}
+body,
+.identity,
+.bio-story figcaption,
+.specialty {
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+}
+body {
+  font-weight: 430;
+}
+h1,
+h2,
+h3,
+.resume h2,
+.resume h3 {
+  font-weight: 650;
+  letter-spacing: -0.045em;
+}
+h2 {
+  font-size: clamp(33px, 3.35vw, 49px);
+}
+.hero {
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+  gap: 1%;
+  padding-block: clamp(48px, 4vw, 66px) clamp(52px, 4.2vw, 68px);
+}
+.hello .available {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.available:hover {
+  color: var(--blue);
+}
+.available:before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #13815e;
+  box-shadow: 0 0 0 4px #15aa7220;
+  border-radius: 50%;
+  margin-left: 4px;
+}
+.dark .available:before {
+  background: #59ddac;
+}
+.available i {
+  border-right: 1px solid var(--rule);
+  height: 15px;
+  margin: 0 2px;
+}
+.hero h1 {
+  font-size: clamp(48px, 6.78vw, 104px);
+  line-height: 0.96;
+  font-weight: 675;
+  letter-spacing: -0.075em;
+  margin: 26px 0;
+}
+.hero h1 span {
+  color: var(--blue);
+}
+.hero strong {
+  font-size: clamp(18px, 1.65vw, 24px);
+  font-weight: 610;
+  letter-spacing: -0.033em;
+  line-height: 1.22;
+}
+.hero p {
+  font-size: clamp(16px, 1.26vw, 19px);
+  max-width: 44ch;
+  line-height: 1.56;
+  text-wrap: pretty;
+  margin: 14px 0;
+}
+.actions {
+  margin-top: 30px;
+  gap: 26px;
+}
+.primary,
+.cv-files .cv-download {
+  background: var(--blue);
+  color: var(--bg);
+  border-radius: 6px;
+}
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  transition:
+    transform 0.25s,
+    background 0.25s;
+}
+.primary span {
+  font-size: 20px;
+  line-height: 1;
+}
+.primary:hover,
+.cv-files .cv-download:hover {
+  transform: translateY(-2px);
+  background: var(--ink);
+  color: var(--bg);
+}
+.schematic {
+  min-width: 0;
+  animation: enter 0.65s both;
+}
+.drawing {
+  position: relative;
+  isolation: isolate;
+}
+.drawing:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--blue) 27%, transparent) 0.9px,
+      transparent 1px
+    )
+    center/18px 18px;
+  mask-image: radial-gradient(ellipse closest-side, #000 65%, transparent 145%);
+  z-index: -1;
+}
+.airframe,
+.leaders {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+.dark .airframe {
+  filter: drop-shadow(0 0 1.5px #a4c9ff) brightness(1.22);
+}
+.leaders {
+  position: absolute;
+  inset: 0;
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 1.45;
+}
+.leaders circle {
+  fill: var(--blue);
+  stroke: white;
+  stroke-width: 2;
+}
+.callout {
+  white-space: nowrap;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 0;
+  background: var(--bg);
+  font: 600 clamp(11px, 1vw, 14px) / 1 var(--mono);
+  padding: 0 5px;
+  min-height: 40px;
+  transform: translateY(-50%);
+  color: var(--blue);
+}
+.callout span {
+  font:
+    500 19px/1 "DM Sans",
+    sans-serif;
+  border: 1px solid;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  width: 24px;
+  height: 24px;
+}
+.callout:is(:hover, [aria-pressed="true"]) span,
+.step:hover {
+  background: var(--blue);
+  color: var(--bg);
+  border-color: var(--blue);
+}
+.schematic [data-pin="1"] {
+  top: 12.82%;
+  right: min(76%, 100% - 134px);
+}
+.schematic [data-pin="2"] {
+  top: 85.9%;
+  left: min(75%, 100% - 134px);
+}
+.schematic figcaption {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font: inherit;
+  margin: 0 3%;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+.views {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+.views > div,
+.views > div[hidden] {
+  display: block !important;
+  grid-area: 1/1;
+  align-self: start;
+}
+.views > div[hidden] {
+  visibility: hidden;
+  pointer-events: none;
+}
+.views a {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.views small {
+  font: 13px var(--mono);
+  letter-spacing: 0.01em;
+  color: var(--blue);
+  white-space: nowrap;
+}
+.views p {
+  font-size: 14px;
+  line-height: 1.45;
+  max-width: 55ch;
+  margin: 6px 0 0;
+}
+.step,
+#copy-mail {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-content: center;
+  border-radius: 50%;
+  padding: 0;
+  flex: none;
+}
+.step[data-view="-1"] svg {
+  transform: rotate(180deg);
+}
+.schematic[data-mode="1"] .controller {
+  transform: translateY(-29px);
+}
+.schematic[data-mode="2"] .optics {
+  transform: translateY(36px);
+}
+.schematic[data-mode="1"] .leaders g:first-child,
+.schematic[data-mode="2"] .leaders g:last-child {
+  stroke-width: 2.8;
+}
+.schematic[data-mode="1"] .leaders g:last-child,
+.schematic[data-mode="2"] .leaders g:first-child {
+  opacity: 0.18;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .controller,
+  .optics,
+  .leaders g,
+  .blades {
+    transition:
+      transform 0.65s cubic-bezier(0.2, 0.75, 0.25, 1),
+      opacity 0.3s;
+  }
+  .schematic[data-mode="1"] .blades {
+    transform: rotate(80deg);
+  }
+  .schematic[data-mode="2"] .blades {
+    transform: rotate(155deg);
+  }
+  .views > div:not([hidden]) {
+    animation: enter 0.32s both;
+  }
+}
+@media (max-width: 960px) {
+  .views a {
+    font-size: 14px;
+    gap: 8px;
+  }
+  .schematic figcaption {
+    gap: 6px;
+  }
+  .step {
+    width: 36px;
+    height: 36px;
+  }
+  .callout {
+    font-size: 11px;
+    gap: 4px;
+  }
+  .schematic [data-pin="1"] {
+    right: auto;
+    left: 0;
+  }
+  .schematic [data-pin="2"] {
+    left: auto;
+    right: 0;
+  }
+  .hero h1 {
+    font-size: 6.65vw;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 38px 0 42px;
+    gap: 26px;
+  }
+  .hello {
+    max-width: 520px;
+  }
+  .hero h1 {
+    font-size: clamp(37px, 11.9vw, 78px);
+    margin: 19px 0;
+  }
+  .hello .available {
+    font-size: 13px;
+  }
+  .hero p {
+    margin: 10px 0 0;
+  }
+  .hero strong {
+    font-size: clamp(17px, 4.7vw, 22px);
+  }
+  .actions {
+    margin-top: 22px;
+    gap: 16px;
+  }
+  .primary {
+    padding: 11px 15px;
+    gap: 10px;
+  }
+  .schematic {
+    width: 100%;
+    max-width: 520px;
+    justify-self: center;
+  }
+  .schematic figcaption {
+    margin: 0;
+    align-items: flex-start;
+    padding-top: 12px;
+  }
+  .views small {
+    display: block;
+    font-size: 11px;
+  }
+  .views a {
+    display: block;
+    font-size: 15px;
+  }
+  .views p {
+    margin-top: 5px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 370px) {
+  .schematic [data-pin="1"] {
+    right: auto;
+    left: -4px;
+  }
+  .schematic [data-pin="2"] {
+    right: -4px;
+  }
+  .hero .actions {
+    font-size: 14px;
+    gap: 11px;
+  }
+  .primary {
+    padding: 11px;
+  }
+}
+
+/* Make the annotations follow their components as the layers separate. */
+.schematic[data-mode="1"] .leaders g:first-child circle {
+  transform: translateY(-29px);
+}
+.schematic[data-mode="2"] .leaders g:last-child circle {
+  transform: translateY(36px);
+}
+.schematic[data-mode="1"] .leaders g:first-child path {
+  d: path("M350 131L250 60H157");
+}
+.schematic[data-mode="2"] .leaders g:last-child path {
+  d: path("M414 282L530 362V402H552");
+}
+@media (prefers-reduced-motion: no-preference) {
+  .leaders :is(circle, path) {
+    transition:
+      transform 0.65s cubic-bezier(0.2, 0.75, 0.25, 1),
+      d 0.65s cubic-bezier(0.2, 0.75, 0.25, 1);
+  }
+}
+.sectionhead a {
+  font-weight: 590;
+  color: var(--blue);
+}
+#work .sectionhead {
+  margin: 0 0 30px;
+}
+#work {
+  padding-top: clamp(34px, 3.6vw, 54px);
+}
+.caption h2,
+.caption h3 {
+  letter-spacing: -0.035em;
+}
+.caption small {
+  color: var(--blue);
+}
+.project:is(:hover, :focus-visible) .caption :is(h2, h3) {
+  color: var(--blue);
+}
+/* The flight opens the story. Two experiments share a spread, then two tools share a sale. */
+#work {
+  border-top: 1px solid var(--rule);
+  padding-bottom: clamp(42px, 6vw, 92px);
+}
+#work .project {
+  display: block;
+}
+#work .caption h3 {
+  margin-top: 19px;
+  line-height: 1.18;
+}
+#work .caption h3 span,
+.job-title > span:last-child {
+  font-size: 0.74em;
+  color: var(--blue);
+  display: inline-block;
+}
+#work .caption p,
+.placements p {
+  line-height: 1.58;
+  text-wrap: pretty;
+}
+.lab-story .caption p {
+  max-width: 55ch;
+  font-size: clamp(16px, 1.24vw, 18px);
+}
+.lab-story article {
+  min-width: 0;
+}
+.lab-story .paper {
+  padding: 0;
+  border: 0;
+  margin: 6px 0 0;
+  max-width: 55ch;
+}
+.lab-story summary {
+  font-size: 15px;
+  justify-content: flex-start;
+  color: var(--blue);
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 0;
+  width: fit-content;
+}
+.paper h4 {
+  line-height: 1.45;
+  margin: 6px 0;
+}
+.paper p {
+  margin: 6px 0;
+}
+.paper a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+.sale-story,
+#experience {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 54fr);
+  column-gap: 6%;
+}
+.sale-story {
+  margin-top: clamp(40px, 5vw, 76px);
+  align-items: start;
+}
+.sale-story .gallery {
+  margin: 0;
+  gap: 24px;
+}
+.sale-story h2,
+.practice-copy h2 {
+  margin-bottom: 16px;
+}
+.sale-story h3 {
+  font-size: clamp(22px, 1.8vw, 26px);
+}
+.sale-story > div:first-child p,
+.practice-copy p {
+  font-size: clamp(16px, 1.28vw, 19px);
+  line-height: 1.6;
+  text-wrap: pretty;
+  max-width: 42ch;
+}
+#experience {
+  padding-block: clamp(44px, 5vw, 76px) 0;
+  border-color: var(--rule);
+  align-items: start;
+}
+.practice-copy .instrument {
+  margin-top: 26px;
+}
+.placements {
+  padding-left: 6px;
+}
+.job-link {
+  position: relative;
+  display: block;
+  padding: 0 0 clamp(24px, 2.4vw, 40px) 29px;
+}
+.job-link h3 {
+  font-size: clamp(22px, 1.85vw, 27px);
+  line-height: 1.2;
+}
+.job-title {
+  display: flex;
+  align-items: center;
+  gap: 6px 14px;
+  flex-wrap: wrap;
+}
+.job-title .tenure {
+  margin-left: auto;
+  font-size: 14px;
+}
+.job-title > span:last-child {
+  font-size: 18px;
+}
+.job-role {
+  display: block;
+  margin-top: 5px;
+  color: var(--blue);
+  font-weight: 550;
+}
+.job-link p {
+  margin: 6px 0 0;
+  max-width: 58ch;
+}
+.job-link:hover h3,
+.job-link:focus-visible h3 {
+  color: var(--blue);
+}
+.job-link:before,
+.job-link:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+}
+.job-link:before {
+  bottom: -14px;
+  width: 1px;
+  background: var(--rule);
+}
+.job-link:after {
+  width: 9px;
+  height: 9px;
+  margin: -5px 0 0 -4px;
+  background: var(--blue);
+  border-radius: 50%;
+  outline: 4px solid var(--bg);
+}
+.job-link:last-child {
+  padding-bottom: 10px;
+}
+.job-link:last-child:before {
+  display: none;
+}
+.toolkit {
+  grid-column: 1/-1;
+  margin-top: clamp(24px, 3vw, 48px);
+}
+.toolkit summary {
+  font-size: clamp(20px, 1.76vw, 26px);
+  letter-spacing: -0.03em;
+  padding: 22px 0;
+}
+.toolkit summary:hover {
+  color: var(--blue);
+}
+.toolkit > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 5%;
+  padding-bottom: 24px;
+}
+.toolkit .skill {
+  display: block;
+  padding-block: 14px;
+}
+.toolkit .skill b {
+  display: block;
+  min-width: 0;
+  font-weight: 610;
+  margin-bottom: 4px;
+}
+.toolkit .skill span {
+  color: var(--muted);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #work h3 span,
+  .job-title > span:last-child {
+    transition: transform 0.25s;
+  }
+  #work h3 .project:is(:hover, :focus-visible) span,
+  .job-link:is(:hover, :focus-visible) .job-title > span:last-child {
+    transform: translate(2px, -2px);
+  }
+}
+@media (max-width: 1000px) {
+  .sale-story {
+    display: block;
+  }
+  .sale-story > div:first-child p {
+    max-width: 56ch;
+    margin-bottom: 24px;
+  }
+  #experience {
+    grid-template-columns: minmax(0, 42fr) minmax(0, 52fr);
+  }
+  .job-title .tenure {
+    order: 3;
+    width: 100%;
+  }
+  .job-title > span:last-child {
+    margin-left: auto;
+  }
+}
+@media (max-width: 760px) {
+  #experience,
+  .toolkit > div {
+    display: block;
+  }
+  .practice-copy .instrument {
+    margin: 20px 0 36px;
+  }
+  .job-link {
+    padding-left: 22px;
+  }
+  .toolkit summary {
+    padding-block: 18px;
+  }
+}
+@media (max-width: 620px) {
+  #work .sectionhead {
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  #work .gallery {
+    margin-top: 0;
+    gap: 30px;
+  }
+  #work .caption h3 {
+    margin-top: 14px;
+  }
+  .sale-story {
+    margin-top: 40px;
+  }
+}
+.project-index {
+  justify-content: space-between;
+  gap: 18px 32px;
+  margin-bottom: clamp(26px, 4vw, 54px);
+}
+.project-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 340px);
+  border-bottom: 1px solid var(--muted);
+  color: var(--muted);
+}
+.project-search:focus-within {
+  color: var(--blue);
+  border-color: var(--blue);
+  box-shadow: 0 1px var(--blue);
+}
+.project-search input {
+  min-width: 0;
+  flex: 1;
+  height: 46px;
+  background: none;
+  color: var(--ink);
+  border: none;
+  outline: none;
+  padding: 0;
+  font-size: 16px;
+}
+.project-search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.project-search input::-webkit-search-cancel-button {
+  display: none;
+}
+.project-search button {
+  background: none;
+  border: none;
+  padding: 0;
+  width: 40px;
+  height: 42px;
+  font-size: 24px;
+}
+.empty-projects {
+  min-height: 38vh;
+  padding-top: 24px;
+}
+@media (max-width: 675px) {
+  .project-search {
+    width: 100%;
+  }
+}
+/* Text stays upright and legible independently of the terrain's aspect ratio. */
+.mount .terrain {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 640/340;
+  min-height: 388px;
+  isolation: isolate;
+  container-type: inline-size;
+}
+.mount .terrain svg {
+  height: 100%;
+  max-width: none;
+  position: absolute;
+  inset: 0;
+}
+.terrain ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.terrain .milestone {
+  position: absolute;
+  width: 30%;
+  margin-left: -15%;
+  font-size: clamp(11.5px, 1.8cqw, 13px);
+  line-height: 1.28;
+  text-align: center;
+  text-wrap: balance;
+}
+.milestone:before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: calc(50% - 6px);
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 1.5px var(--blue);
+  background: var(--blue);
+  border-radius: 50%;
+}
+.milestone:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  height: 37px;
+  border-left: 1px solid var(--blue);
+}
+.milestone span {
+  position: absolute;
+  bottom: 48px;
+  display: block;
+  width: 100%;
+  color: var(--ink);
+  text-shadow:
+    0 0 5px var(--bg),
+    0 0 8px var(--bg);
+}
+.milestone b {
+  display: block;
+  font-size: clamp(13px, 2.15cqw, 16px);
+  letter-spacing: -0.025em;
+  margin-bottom: 3px;
+}
+.milestone button {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -50%);
+  width: clamp(24px, 5.5cqw, 44px);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.milestone span,
+.milestone:after {
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+.exploring .milestone:has([aria-expanded="false"]):after,
+.exploring .milestone [aria-expanded="false"] + span {
+  opacity: 0;
+}
+.exploring .milestone button[aria-expanded="true"] {
+  background: color-mix(in srgb, var(--blue) 13%, transparent);
+}
+.exploring .milestone {
+  animation: none;
+}
+/* The exam, scholarship and language milestones sit close together.
+   Fan their labels out while keeping each marker on the actual trail. */
+.terrain .milestone:first-child {
+  width: 24%;
+  margin-left: -12%;
+}
+.terrain .milestone:nth-child(3) {
+  width: 24%;
+  margin-left: -12%;
+}
+.terrain .milestone:nth-child(3):after {
+  height: 49px;
+}
+.terrain .milestone:nth-child(3) span {
+  bottom: 60px;
+}
+.terrain .milestone:nth-child(even) {
+  width: 25%;
+  margin-left: -12.5%;
+  --stem: clamp(24px, 4.6cqw, 34px);
+  --side: -1;
+}
+.terrain .milestone:nth-child(4) { --side: 1; }
+.milestone:nth-child(even):after {
+  bottom: auto;
+  top: 8px;
+  height: var(--stem);
+  transform: skewX(calc(45deg * var(--side)));
+  transform-origin: top;
+}
+.milestone:nth-child(even) span {
+  bottom: auto;
+  top: calc(12px + var(--stem));
+  left: calc(6.5cqw * var(--side));
+}
+.terrain .milestone:last-child {
+  width: 29%;
+  margin-left: -14.5%;
+}
+.terrain .milestone:last-child span {bottom: 55px;}
+.terrain .milestone:last-child:after { height: 44px; }
+@container (max-width: 620px) {
+  .terrain .milestone:nth-child(even) {
+    width: 30%;
+    margin-left: -15%;
+    --stem: max(33px, 7.8cqw);
+  }
+  .terrain .milestone:nth-child(2) { --side: 0; }
+  .terrain .milestone:nth-child(4):after {
+    height: 8.4cqw;
+    transform: skewX(63deg);
+  }
+  .terrain .milestone:nth-child(4) span {
+    left: 19cqw;
+    top: calc(13px + 8.4cqw);
+  }
+}
+@container (max-width: 480px) {
+  .terrain .milestone:first-child span {width:112%; bottom:38px;}
+  .terrain .milestone:first-child:after {height:26px;}
+  .terrain .milestone:nth-child(3) span {width:114%; bottom:76px; left:-4%;}
+  .terrain .milestone:nth-child(3):after {height:65px;}
+  .terrain .milestone:last-child span {width:109%;left:4%;bottom:66px;}
+  .terrain .milestone:last-child:after {height:55px;}
+}
+.terrain .ridge,
+.terrain .crease {
+  stroke: color-mix(in srgb, var(--muted) 58%, transparent);
+}
+@media (max-width: 1060px) {
+  .mount {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mountcopy p {
+    max-width: 60ch;
+  }
+  .mount .terrain {
+    max-width: 760px;
+    justify-self: center;
+  }
+}
+@media (max-width: 520px) {
+  .mount .terrain {
+    min-height: 406px;
+  }
+
+}
+.personal {
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 40fr 54fr;
+  column-gap: 6%;
+  padding-block: clamp(38px, 5vw, 76px);
+  align-items: center;
+}
+.personal .bio-preview {
+  display: contents;
+}
+.personal .bio-preview img {
+  grid-row: span 2;
+  aspect-ratio: 1;
+  max-height: 500px;
+}
+.personal .aspire-preview {
+  display: block;
+  padding: 24px 0 0;
+  margin-top: 24px;
+}
+.personal .aspire-preview h2 {
+  font-size: clamp(23px, 1.9vw, 28px);
+}
+.personal .aspire-preview p {
+  margin: 10px 0 0;
+  max-width: 54ch;
+}
+.reach {
+  border-top: 1px solid var(--blue);
+}
+.reach h2 {
+  font-size: clamp(44px, 5.8vw, 88px);
+  letter-spacing: -0.065em;
+}
+.reach h2:lang(tr) {
+  font-size: clamp(40px, 5.5vw, 76px);
+}
+.mail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  margin: 6px 0;
+}
+.mail a {
+  font-size: clamp(18px, 2.22vw, 32px);
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+.mail output {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 3px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+#copy-mail:hover {
+  background: var(--paper);
+  color: var(--blue);
+}
+@media (max-width: 960px) {
+  .personal .bio-preview img {
+    aspect-ratio: 0.78;
+  }
+}
+@media (max-width: 740px) {
+  .personal,
+  .reach {
+    display: block;
+  }
+  .personal .bio-preview img {
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 1.3;
+    margin-bottom: 30px;
+  }
+  .reach-links {
+    margin-top: 28px;
+  }
+}
+@media (max-width: 760px) {
+  .reach h2:lang(tr) {
+    font-size: clamp(36px, 11.5vw, 44px);
+  }
+  .mail a {
+    font-size: clamp(16px, 6.25vw - 4px, 26px);
+  }
+}
+.sectionhead a:hover {
+  color: var(--link-hover);
+}
+/* Photographic essay */
+.chapters {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  border-block: 1px solid var(--rule);
+  background: var(--bg);
+}
+.chapters a {
+  gap: 10px;
+  color: var(--muted);
+  font-size: 15px;
+  min-height: 58px;
+  white-space: nowrap;
+}
+.chapters small {
+  color: var(--blue);
+  font-family: var(--mono);
+}
+.chapters a:hover,
+.chapters a[aria-current] {
+  color: var(--blue);
+}
+.chapters a[aria-current] {
+  box-shadow: 0 2px var(--blue);
+}
+.bio-story #journey {
+  border-top: none;
+}
+@media (min-width: 921px) and (min-height: 610px) {
+  .chapters {
+    position: sticky;
+    top: 68px;
+    z-index: 3;
+  }
+  .bio-story > section[id],
+  .aspire-story {
+    scroll-margin-top: 52px;
+  }
+}
+@media (max-width: 920px) {
+  .chapters {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0 24px;
+    padding-block: 8px;
+  }
+  .chapters a {
+    min-height: 43px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 520px) {
+  .chapters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+  }
+  .chapters a {
+    gap: 6px;
+    white-space: normal;
+  }
+  .chapters a:first-child {
+    grid-column: 1/-1;
+  }
+}
+.bio-greeting .identity {
+  font-weight: 520;
+}
+@media (min-width: 960px) {
+  .resume {
+    max-width: 1220px;
+    display: grid;
+    grid-template-columns: minmax(0, 31fr) minmax(0, 62fr);
+    gap: 7%;
+    align-items: start;
+    margin: clamp(36px, 4vw, 64px) auto;
+  }
+  .cv-head {
+    display: block;
+  }
+  .resume .cv-head h1 {
+    font-size: clamp(40px, 3.6vw, 55px);
+    line-height: 1.03;
+    letter-spacing: -0.06em;
+    margin-bottom: 16px;
+  }
+  .cv-role {
+    font-size: clamp(17px, 1.42vw, 20px);
+    color: var(--muted);
+    text-wrap: balance;
+  }
+  .resume .cv-address {
+    display: block;
+    border-top: 1px solid var(--rule);
+    padding-top: 20px;
+  }
+  .resume .cv-address a {
+    display: inline-flex;
+    margin-right: 16px;
+  }
+  .resume .cv-address > span,
+  .resume .cv-address a:first-of-type {
+    display: flex;
+    overflow-wrap: anywhere;
+  }
+  .cv-files {
+    flex-direction: row;
+    gap: 6px 20px;
+    margin: 30px 0 22px;
+  }
+  .cv-files a {
+    font-size: 15px;
+  }
+  .resume .cv-body .section:first-child {
+    padding-top: 0;
+    border-top: none;
+  }
+}
+@media (min-height: 680px) and (min-width: 960px) {
+  .cv-sidebar {
+    position: sticky;
+    top: 106px;
+  }
+}
+.resume .cv-body .section {
+  display: block;
+  padding-block: 24px 32px;
+}
+.resume .cv-body .section h2 {
+  font-size: clamp(22px, 2.1vw, 30px);
+  margin-bottom: 16px;
+}
+.resume .cv-body a { text-decoration: none; }
+.resume .cv-body .cv-profile {
+  font-size: clamp(17px, 1.35vw, 20px);
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+@media (max-width: 620px) {
+  .resume .cv-body .section {
+    padding-block: 20px;
+  }
+}

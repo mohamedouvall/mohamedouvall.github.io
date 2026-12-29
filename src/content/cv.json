@@ -1,0 +1,126 @@
+{
+  "pdf": [
+    "/cv/Mohamedou-Vall-CV-EN.pdf",
+    "/cv/Mohamedou-Vall-CV-TR.pdf"
+  ],
+  "summary": [
+    "I’ve integrated flight sensors, assisted with RF tests and presented UAV flight results to industry representatives. I’m pursuing engineering roles in Türkiye or international technical sales and business development roles in the Middle East and North Africa (MENA).",
+    "Sensör entegrasyonu ve RF testlerinde çalıştım. İHA uçuş sonuçlarını sektör temsilcilerine sundum. Türkiye’de mühendislik veya Orta Doğu ve Kuzey Afrika (MENA) pazarlarına yönelik uluslararası teknik satış ve iş geliştirme pozisyonları arıyorum."
+  ],
+  "start": [
+    "September 2022",
+    "Eylül 2022"
+  ],
+  "gpa": [
+    "GPA 3.65/4.00",
+    "GNO 3,65/4,00"
+  ],
+  "languages": [
+    "Arabic (native), Turkish (C1), English (advanced), French (intermediate)",
+    "Arapça (ana dil), Türkçe (C1), İngilizce (ileri), Fransızca (orta)"
+  ],
+  "projects": [
+    {
+      "slug": "search-rescue-uav",
+      "title": [
+        "Search and rescue UAV",
+        "Arama kurtarma İHA’sı"
+      ],
+      "body": [
+        "Built and flight-tested a UAV with my thesis partner. Pixhawk handled flight control and Jetson Nano detected people. We demonstrated the system to industry representatives.",
+        "Tez arkadaşımla uçuş kontrolünde Pixhawk, insan tespitinde Jetson Nano kullanan bir İHA geliştirdik. Uçuş testlerinin ardından sistemi sektör temsilcilerine tanıttık."
+      ]
+    },
+    {
+      "slug": "sellerlens",
+      "title": [
+        "SellerLens",
+        "SellerLens"
+      ],
+      "body": [
+        "Built a pricing tool that lets sellers compare marketplace fees, test discounts and calculate the break-even price for each product.",
+        "Satıcıların pazaryeri komisyonlarını karşılaştırdığı, indirimleri denediği ve ürün bazında başabaş fiyatını hesapladığı bir araç geliştirdim."
+      ]
+    },
+    {
+      "slug": "pid-boost-converter",
+      "title": [
+        "PID-controlled DC-DC boost converter",
+        "PID kontrollü DC-DC yükseltici"
+      ],
+      "body": [
+        "Used Arduino for feedback control and MATLAB for testing. At 12 V input, mean outputs were 19.72 V and 23.75 V for targets of 20 V and 24 V.",
+        "Arduino ile geri besleme kontrolü uyguladım. 12 V girişte, 20 V ve 24 V hedefleri için ortalama 19,72 V ve 23,75 V ölçtüm. Yanıtı MATLAB’da inceledim."
+      ]
+    },
+    {
+      "slug": "femtosecond-laser-research",
+      "title": [
+        "TÜBİTAK 2209-A research",
+        "TÜBİTAK 2209-A araştırması"
+      ],
+      "body": [
+        "Co-authored a study on PCB materials. Prepared simulated heat maps and compared five classifiers.",
+        "PCB malzemelerini simülasyon verilerinden tanımak için beş sınıflandırıcıyı karşılaştırdım. Makalenin ortak yazarıyım."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": [
+        "Test and integration",
+        "Test ve entegrasyon"
+      ],
+      "items": [
+        "RF measurements, PCB inspection, UART, SPI, I²C, PX4, Jetson, Arduino",
+        "RF ölçümleri, PCB inceleme, UART, SPI, I²C, PX4, Jetson, Arduino"
+      ]
+    },
+    {
+      "label": [
+        "Engineering tools",
+        "Mühendislik araçları"
+      ],
+      "items": [
+        "Python, C/C++, MATLAB, Simulink, Proteus, TensorRT, Git, Microsoft Excel",
+        "Python, C/C++, MATLAB, Simulink, Proteus, TensorRT, Git, Microsoft Excel"
+      ]
+    },
+    {
+      "label": [
+        "Communication",
+        "İletişim"
+      ],
+      "items": [
+        "Product demonstrations, technical presentations, documentation, test reports",
+        "Ürün tanıtımları, teknik sunumlar, dokümantasyon, test raporları"
+      ]
+    }
+  ],
+  "targets": {
+    "MENA": {
+      "role": [
+        "Electrical & Electronics Engineer | MENA Technical Sales & Business Development",
+        "Elektrik ve Elektronik Mühendisi | MENA Teknik Satış ve İş Geliştirme"
+      ],
+      "summary": [
+        "Native Arabic speaker seeking international technical sales and business development roles in the Middle East and North Africa. I’ve presented UAV test results to industry representatives and built a pricing tool to show how fees and discounts affect margins.",
+        "Ana dilim Arapça. Orta Doğu ve Kuzey Afrika pazarlarında uluslararası teknik satış ve iş geliştirme alanında çalışmak istiyorum. İHA test sonuçlarını sektör temsilcilerine sundum. Komisyon ve indirimlerin kâr marjına etkisini gösteren bir fiyatlandırma aracı geliştirdim."
+      ]
+    },
+    "Engineering": {
+      "role": [
+        "Electrical & Electronics Engineer | Embedded Systems, Test & Integration",
+        "Elektrik ve Elektronik Mühendisi | Gömülü Sistemler, Test ve Entegrasyon"
+      ],
+      "summary": [
+        "I’ve deployed computer vision software on NVIDIA Jetson, integrated a sensor with PX4 and assisted with RF measurements. I’m seeking engineering roles in Türkiye focused on embedded software, electronics testing or systems integration.",
+        "NVIDIA Jetson üzerinde nesne tespit modeli çalıştırdım, PX4’e sensör entegre ettim ve RF ölçümlerine destek verdim. Türkiye’de gömülü yazılım, elektronik test veya sistem entegrasyonu alanlarında mühendislik pozisyonları arıyorum."
+      ]
+    }
+  },
+  "leadership": [
+    "Focused on building trust and communicating across cultures.",
+    "Kültürler arası iletişim ve güven oluşturma üzerine çalıştım."
+  ]
+}

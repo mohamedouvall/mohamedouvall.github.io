@@ -1,0 +1,56 @@
+{
+  "id": 1,
+  "slug": "search-rescue-uav",
+  "title": "AI-Powered Search & Rescue UAV",
+  "category": [
+    "Embedded Systems",
+    "Edge AI",
+    "System Integration"
+  ],
+  "template": "case",
+  "featured": true,
+  "contentStatus": "ready",
+  "repository": "https://github.com/mohamedouvall/ai-search-and-rescue-drone-system",
+  "summary": "We built a UAV that detects people in aerial footage onboard and streams the annotated view to a ground station, where an operator can check each sighting.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "cover": "/images/projects/search-rescue-uav/drone-on-field.webp",
+  "contribution": "Both thesis partners shared research, sponsorship, procurement, hardware assembly, flight configuration, dataset preparation, model training and evaluation, deployment, integration and flight testing.",
+  "translations": {
+    "tr": {
+      "category": [
+        "Gömülü Sistemler",
+        "Uçta Yapay Zekâ",
+        "Sistem Entegrasyonu"
+      ],
+      "summary": "Görüntülerdeki kişileri uçuş sırasında araç üzerinde tespit eden bir İHA geliştirdik. İşaretlenmiş görüntü yer istasyonuna aktarılıyor ve operatör her bulguyu ekranda inceleyebiliyor.",
+      "contribution": "Her iki tez ortağı araştırma, sponsorluk, tedarik, montaj, uçuş yapılandırması, veri kümesi, model eğitimi, değerlendirme, sistem entegrasyonu ve uçuş testlerinde birlikte çalıştı.",
+      "title": "Yapay Zekâ Destekli Arama Kurtarma İHA’sı"
+    }
+  },
+  "team": [
+    "Two thesis partners",
+    "İki tez ortağı"
+  ],
+  "mediaMode": "split",
+  "focalPoint": "50% 52%",
+  "technologies": [
+    "Jetson Nano 4GB",
+    "YOLOv11n",
+    "Pixhawk 6C"
+  ],
+  "home": {
+    "group": "hero"
+  },
+  "listing": {
+    "title": [
+      "Search & rescue UAV",
+      "Arama kurtarma İHA’sı"
+    ],
+    "text": [
+      "My teammate and I built a UAV to help a search team spot people from the air. A Jetson Nano marks possible sightings in the live video so an operator on the ground can check them.",
+      "Ekip arkadaşımla arama ekiplerinin insanları havadan bulmasına yardımcı olacak bir İHA geliştirdik. Jetson Nano’nun canlı görüntüde işaretlediği kişileri yerdeki operatör kontrol edebiliyor."
+    ]
+  }
+}

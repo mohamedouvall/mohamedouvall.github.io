@@ -1,0 +1,246 @@
+{
+  "intro": [
+    "How much do you keep from each sale?",
+    "Her satıştan size ne kadar kalıyor?"
+  ],
+  "description": [
+    "A discount cuts the price, but shipping still costs the same. SellerLens lets independent sellers test prices, compare marketplace fees and find the point where a sale starts making money.",
+    "İndirim fiyatı düşürürken kargo gideri aynı kalır. SellerLens ile satıcılar fiyatları deneyebilir, pazaryeri komisyonlarını karşılaştırabilir ve satışın hangi fiyatta kâra geçtiğini görebilir."
+  ],
+  "action": [
+    "Try a sale",
+    "Bir satışı hesapla"
+  ],
+  "title": [
+    "Where does the money go?",
+    "Satış tutarı nasıl dağılıyor?"
+  ],
+  "brief": [
+    "Try a 20% discount on the headphones, then raise it to 40%. At what point does the sale turn into a loss?",
+    "Kulaklığa önce %20 indirim uygulayın, ardından indirimi %40’a çıkarın. Hangi indirim oranında satıştan zarar etmeye başlıyorsunuz?"
+  ],
+  "note": [
+    "Estimates are per unit, before income tax. Amounts exclude tax. The break-even list price includes the discount and rounds up to the next kuruş.",
+    "Tahminler bir ürün için gelir vergisi öncesi kârı gösterir. Tutarlar vergi hariçtir. Başabaş liste fiyatı indirimi dikkate alır ve kuruşa yukarı yuvarlanır."
+  ],
+  "more": [
+    "Additional costs",
+    "Ek giderler"
+  ],
+  "result": [
+    "Profit per sale",
+    "Satış başına kâr"
+  ],
+  "loss": [
+    "Loss per sale",
+    "Satış başına zarar"
+  ],
+  "even": [
+    "Break-even",
+    "Başabaş noktası"
+  ],
+  "margin": [
+    "Profit margin",
+    "Kâr marjı"
+  ],
+  "breakEven": [
+    "Break-even list price",
+    "Başabaş liste fiyatı"
+  ],
+  "revenue": [
+    "After discount",
+    "İndirimli fiyat"
+  ],
+  "expenses": [
+    "Total expenses",
+    "Toplam gider"
+  ],
+  "impossible": [
+    "Not attainable",
+    "Ulaşılamaz"
+  ],
+  "undefined": [
+    "Undefined",
+    "Tanımsız"
+  ],
+  "invalid": [
+    "Use nonnegative amounts with up to two decimals and rates from 0 to 100 with up to four decimals. Fill every field.",
+    "Tüm alanları doldurun. Tutarlar negatif olamaz ve en fazla iki ondalık basamak içerebilir. Oranlar 0 ile 100 arasında ve en fazla dört ondalık basamaklı olmalıdır."
+  ],
+  "groups": [
+    [
+      "Product",
+      "Ürün"
+    ],
+    [
+      "Selling fees",
+      "Satış kesintileri"
+    ],
+    [
+      "Shipping & packaging",
+      "Kargo ve paketleme"
+    ],
+    [
+      "Ads & other costs",
+      "Reklam ve diğer giderler"
+    ],
+    [
+      "Profit",
+      "Kâr"
+    ]
+  ],
+  "fields": [
+    {
+      "key": "selling_price",
+      "value": 500,
+      "label": [
+        "List price",
+        "Liste fiyatı"
+      ]
+    },
+    {
+      "key": "product_cost",
+      "value": 200,
+      "label": [
+        "Product cost",
+        "Ürün maliyeti"
+      ]
+    },
+    {
+      "key": "commission_rate",
+      "value": 15,
+      "label": [
+        "Commission",
+        "Komisyon"
+      ]
+    },
+    {
+      "key": "shipping_cost",
+      "value": 40,
+      "label": [
+        "Shipping",
+        "Kargo"
+      ]
+    },
+    {
+      "key": "packaging_cost",
+      "value": 10,
+      "label": [
+        "Packaging",
+        "Paketleme"
+      ]
+    },
+    {
+      "key": "advertising_cost",
+      "value": 25,
+      "label": [
+        "Advertising",
+        "Reklam"
+      ]
+    },
+    {
+      "key": "discount_rate",
+      "value": 0,
+      "label": [
+        "Discount",
+        "İndirim"
+      ]
+    },
+    {
+      "key": "payment_processing_rate",
+      "value": 0,
+      "label": [
+        "Payment processing",
+        "Ödeme komisyonu"
+      ]
+    },
+    {
+      "key": "fixed_transaction_fee",
+      "value": 0,
+      "label": [
+        "Fixed transaction fee",
+        "Sabit işlem ücreti"
+      ]
+    },
+    {
+      "key": "return_cost",
+      "value": 0,
+      "label": [
+        "Expected return cost",
+        "Beklenen iade gideri"
+      ]
+    },
+    {
+      "key": "other_costs",
+      "value": 0,
+      "label": [
+        "Other expenses",
+        "Diğer giderler"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "key": "home",
+      "name": [
+        "Dashboard",
+        "Genel bakış"
+      ],
+      "caption": [
+        "Compare estimated profit per product and see which costs account for the most money.",
+        "Ürün başına tahmini kârları karşılaştırın ve en büyük gider kalemlerini görün."
+      ]
+    },
+    {
+      "key": "catalog",
+      "name": [
+        "Catalog",
+        "Katalog"
+      ],
+      "caption": [
+        "Filter by marketplace or margin status to find products that need a second look.",
+        "Fiyatı yeniden değerlendirilecek ürünleri pazaryerine veya kârlılık durumuna göre süzün."
+      ]
+    },
+    {
+      "key": "calculator",
+      "name": [
+        "Pricing",
+        "Fiyatlandırma"
+      ],
+      "caption": [
+        "Start from a saved product and see the price needed for a target margin.",
+        "Kayıtlı bir ürün için hedef kâr marjını sağlayan fiyatı görün."
+      ]
+    },
+    {
+      "key": "scenario",
+      "name": [
+        "Discounts",
+        "İndirimler"
+      ],
+      "caption": [
+        "Compare a promotion with the original price without changing the saved product.",
+        "Kayıtlı ürünü değiştirmeden kampanyayı özgün fiyatla karşılaştırın."
+      ]
+    }
+  ],
+  "tech": [
+    "A local SQLite catalog stores product costs and fee profiles. FastAPI uses Python Decimal for pricing. Each currency stays separate, and CSV or Excel imports can be checked before saving.",
+    "Ürün maliyetleri ve komisyon profilleri yerel SQLite veritabanında tutulur. FastAPI, fiyatları Python Decimal ile hesaplar. Para birimleri ayrı işlenir. CSV veya Excel dosyaları kaydedilmeden önce kontrol edilebilir."
+  ],
+  "next": [
+    "Once an order arrives, what happens to stock?",
+    "Sipariş geldiğinde stok nasıl değişir?"
+  ],
+  "scenarios": {
+    "discount": [
+      "The headphones are 20% off. Raise the discount to 40% and see which costs change as the price falls.",
+      "Kulaklıkta %20 indirim var. İndirimi %40’a çıkarın. Satış fiyatı düştüğünde hangi giderler değişiyor?"
+    ],
+    "break-even": [
+      "At 20% off, this is the lowest list price that covers all costs. Try lowering it by one kuruş.",
+      "%20 indirimle tüm giderleri karşılayan en düşük liste fiyatı bu. Fiyatı bir kuruş düşürmeyi deneyin."
+    ]
+  }
+}

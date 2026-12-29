@@ -1,0 +1,166 @@
+{
+  "screen": "/images/projects/fourier-transform-visualizer/gui.png",
+  "shapes": [
+    [
+      "Square",
+      "Square wave",
+      "Kare dalga"
+    ],
+    [
+      "Triangle",
+      "Triangle wave",
+      "Üçgen dalga"
+    ],
+    [
+      "Ramp",
+      "Ramp wave",
+      "Testere dişi dalga"
+    ],
+    [
+      "FullSin",
+      "Full-wave rectified sine",
+      "Tam dalga doğrultulmuş sinüs"
+    ],
+    [
+      "FullCos",
+      "Full-wave rectified cosine",
+      "Tam dalga doğrultulmuş kosinüs"
+    ],
+    [
+      "HalfSin",
+      "Half-wave rectified sine",
+      "Yarım dalga doğrultulmuş sinüs"
+    ],
+    [
+      "HalfCos",
+      "Half-wave rectified cosine",
+      "Yarım dalga doğrultulmuş kosinüs"
+    ]
+  ],
+  "controls": [
+    [
+      "freq",
+      "Frequency",
+      "Frekans",
+      0,
+      499,
+      1,
+      10,
+      "Hz"
+    ],
+    [
+      "amp",
+      "Amplitude",
+      "Genlik",
+      0,
+      5,
+      0.1,
+      3,
+      ""
+    ],
+    [
+      "angle",
+      "Phase shift",
+      "Faz kayması",
+      -180,
+      180,
+      1,
+      45,
+      "°"
+    ]
+  ],
+  "copy": {
+    "intro": [
+      "Why does a 10 Hz square wave have a peak at 30 Hz? The MATLAB visualizer shows how a single repeating shape contains several frequencies.",
+      "10 Hz’lik bir kare dalganın spektrumunda neden 30 Hz’de de bir tepe var? MATLAB uygulaması, tekrarlanan bir dalga biçimini oluşturan frekansları gösteriyor."
+    ],
+    "start": [
+      "Explore the spectrum",
+      "Spektrumu incele"
+    ],
+    "caption": [
+      "Original MATLAB interface · 10 Hz square wave",
+      "Özgün MATLAB arayüzü · 10 Hz kare dalga"
+    ],
+    "expand": [
+      "Enlarge",
+      "Büyüt"
+    ],
+    "close": [
+      "Close",
+      "Kapat"
+    ],
+    "zoom": [
+      "Actual size",
+      "Gerçek boyut"
+    ],
+    "fit": [
+      "Fit",
+      "Sığdır"
+    ],
+    "lab": [
+      "One signal, three views",
+      "Tek sinyal, üç görünüm"
+    ],
+    "hint": [
+      "Browser simulation · Select a peak or use the arrow keys to inspect its amplitude and phase.",
+      "Tarayıcı benzetimi · Genlik ve fazı görmek için bir tepe seçin veya ok tuşlarını kullanın."
+    ],
+    "shape": [
+      "Waveform",
+      "Dalga biçimi"
+    ],
+    "time": [
+      "Time signal",
+      "Zaman sinyali"
+    ],
+    "magnitude": [
+      "Amplitude spectrum",
+      "Genlik spektrumu"
+    ],
+    "phase": [
+      "Phase spectrum",
+      "Faz spektrumu"
+    ],
+    "selected": [
+      "Selected frequency",
+      "Seçili frekans"
+    ],
+    "angle": [
+      "Phase",
+      "Faz"
+    ],
+    "mag": [
+      "Amplitude",
+      "Genlik"
+    ],
+    "partial": [
+      "The input frequency is above the 100 Hz display limit.",
+      "Giriş frekansı, 100 Hz görüntüleme sınırının üzerinde."
+    ],
+    "reset": [
+      "Reset example",
+      "Örneği sıfırla"
+    ],
+    "try": [
+      "Try the triangle wave at 10 Hz. Its higher odd harmonics fall off faster, so the corners look less abrupt.",
+      "Üçgen dalgayı 10 Hz’de deneyin. Yüksek tek harmoniklerin genlikleri daha hızlı azaldığı için geçişler daha yumuşaktır."
+    ],
+    "guide": [
+      "What the peaks mean",
+      "Tepeler ne anlatıyor?"
+    ],
+    "take": [
+      "In the opening example the shape repeats ten times a second. The peaks at 30, 50, 70 and 90 Hz are odd multiples of that fundamental. Shift the phase and watch the timing move while the peak heights stay nearly the same.",
+      "İlk örnekte dalga saniyede on kez tekrarlanır. 30, 50, 70 ve 90 Hz’deki tepeler temel frekansın tek katlarıdır. Fazı değiştirince zaman sinyali kayar, tepelerin yüksekliği ise neredeyse aynı kalır."
+    ],
+    "method": [
+      "Sampling and scaling",
+      "Örnekleme ve ölçekleme"
+    ],
+    "math": [
+      "The MATLAB program takes 1,000 samples in one second and uses an FFT. This browser version computes the same one-sided spectrum directly for 0–100 Hz at 1 Hz intervals. Positive-frequency magnitudes are doubled. The 0 Hz component is the mean in magnitude. A dash marks undefined phase where the amplitude is effectively zero.",
+      "MATLAB programı bir saniyede 1.000 örnek alır ve FFT uygular. Tarayıcı sürümü tek taraflı spektrumu 0–100 Hz aralığında 1 Hz adımlarla doğrudan hesaplar. Pozitif frekans genlikleri ikiyle çarpılır. 0 Hz bileşeni ortalamanın mutlak değeridir. Genlik sıfıra çok yakınsa tanımsız faz çizgiyle gösterilir."
+    ]
+  }
+}

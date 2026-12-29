@@ -1,0 +1,916 @@
+{
+  "models": [
+    {
+      "name": "kNN",
+      "original": [
+        [
+          74.01,
+          0.72
+        ],
+        [
+          74.01,
+          0.72
+        ],
+        [
+          74.34,
+          0.69
+        ],
+        [
+          74.11,
+          0.71
+        ]
+      ],
+      "augmented": [
+        [
+          83.27,
+          0.9
+        ],
+        [
+          83.27,
+          0.9
+        ],
+        [
+          83.46,
+          0.85
+        ],
+        [
+          83.31,
+          0.88
+        ]
+      ],
+      "note": [
+        "kNN compares each sample with nearby examples in the feature space.",
+        "kNN, her örneği öznitelik uzayındaki en yakın komşularıyla karşılaştırır."
+      ]
+    },
+    {
+      "name": "Decision Tree",
+      "original": [
+        [
+          78.9,
+          1.29
+        ],
+        [
+          78.9,
+          1.29
+        ],
+        [
+          79.42,
+          1.21
+        ],
+        [
+          79.03,
+          1.27
+        ]
+      ],
+      "augmented": [
+        [
+          90.21,
+          1.09
+        ],
+        [
+          90.21,
+          1.09
+        ],
+        [
+          90.43,
+          1.02
+        ],
+        [
+          90.25,
+          1.07
+        ]
+      ],
+      "note": [
+        "Decision Tree learns a sequence of thresholds that separate material classes.",
+        "Karar ağacı, malzemeleri ayırmak için art arda uygulanan eşikler öğrenir."
+      ]
+    },
+    {
+      "name": "Bagging",
+      "original": [
+        [
+          82.47,
+          0.64
+        ],
+        [
+          82.47,
+          0.64
+        ],
+        [
+          82.61,
+          0.61
+        ],
+        [
+          82.49,
+          0.63
+        ]
+      ],
+      "augmented": [
+        [
+          91.73,
+          0.7
+        ],
+        [
+          91.73,
+          0.7
+        ],
+        [
+          91.84,
+          0.64
+        ],
+        [
+          91.75,
+          0.67
+        ]
+      ],
+      "note": [
+        "Bagging combines votes from trees trained on resampled data.",
+        "Bagging, yeniden örneklenmiş verilerle eğitilen ağaçların oylarını birleştirir."
+      ]
+    },
+    {
+      "name": "Random Forest",
+      "original": [
+        [
+          82.94,
+          0.72
+        ],
+        [
+          82.94,
+          0.72
+        ],
+        [
+          83.1,
+          0.68
+        ],
+        [
+          82.97,
+          0.7
+        ]
+      ],
+      "augmented": [
+        [
+          91.14,
+          0.7
+        ],
+        [
+          91.14,
+          0.7
+        ],
+        [
+          91.25,
+          0.65
+        ],
+        [
+          91.16,
+          0.68
+        ]
+      ],
+      "note": [
+        "Random Forest also varies which features each tree can consider at a split.",
+        "Rastgele orman, her bölünmede ağacın inceleyebileceği öznitelikleri de rastgele seçer."
+      ]
+    },
+    {
+      "name": "Gradient Boosting",
+      "original": [
+        [
+          84.66,
+          0.5
+        ],
+        [
+          84.66,
+          0.5
+        ],
+        [
+          84.83,
+          0.47
+        ],
+        [
+          84.69,
+          0.49
+        ]
+      ],
+      "augmented": [
+        [
+          91.47,
+          0.6
+        ],
+        [
+          91.47,
+          0.6
+        ],
+        [
+          91.58,
+          0.55
+        ],
+        [
+          91.49,
+          0.58
+        ]
+      ],
+      "note": [
+        "Gradient Boosting adds trees in sequence to correct earlier errors.",
+        "Gradyan artırma, önceki hataları düzeltmek için sırayla yeni ağaçlar ekler."
+      ]
+    },
+    {
+      "name": "ResNet",
+      "original": [
+        [
+          87.96,
+          0.41
+        ],
+        [
+          87.96,
+          0.41
+        ],
+        [
+          88.1,
+          0.39
+        ],
+        [
+          87.99,
+          0.4
+        ]
+      ],
+      "augmented": [
+        [
+          92.53,
+          0.5
+        ],
+        [
+          92.53,
+          0.5
+        ],
+        [
+          92.63,
+          0.46
+        ],
+        [
+          92.55,
+          0.48
+        ]
+      ]
+    },
+    {
+      "name": "EfficientNet",
+      "original": [
+        [
+          88.56,
+          0.5
+        ],
+        [
+          88.56,
+          0.5
+        ],
+        [
+          88.7,
+          0.46
+        ],
+        [
+          88.59,
+          0.48
+        ]
+      ],
+      "augmented": [
+        [
+          92.33,
+          0.61
+        ],
+        [
+          92.33,
+          0.61
+        ],
+        [
+          92.49,
+          0.57
+        ],
+        [
+          92.36,
+          0.59
+        ]
+      ]
+    },
+    {
+      "name": "ConvNeXt",
+      "original": [
+        [
+          89.22,
+          0.5
+        ],
+        [
+          89.22,
+          0.5
+        ],
+        [
+          89.35,
+          0.44
+        ],
+        [
+          89.24,
+          0.48
+        ]
+      ],
+      "augmented": [
+        [
+          93.19,
+          0.3
+        ],
+        [
+          93.19,
+          0.3
+        ],
+        [
+          93.28,
+          0.28
+        ],
+        [
+          93.2,
+          0.29
+        ]
+      ]
+    },
+    {
+      "name": "Vision Transformer",
+      "original": [
+        [
+          87.57,
+          0.41
+        ],
+        [
+          87.57,
+          0.41
+        ],
+        [
+          87.74,
+          0.38
+        ],
+        [
+          87.6,
+          0.4
+        ]
+      ],
+      "augmented": [
+        [
+          93.59,
+          0.3
+        ],
+        [
+          93.59,
+          0.3
+        ],
+        [
+          93.67,
+          0.27
+        ],
+        [
+          93.6,
+          0.29
+        ]
+      ]
+    },
+    {
+      "name": "Swin Transformer",
+      "original": [
+        [
+          88.62,
+          0.5
+        ],
+        [
+          88.62,
+          0.5
+        ],
+        [
+          88.78,
+          0.45
+        ],
+        [
+          88.66,
+          0.48
+        ]
+      ],
+      "augmented": [
+        [
+          93.06,
+          0.4
+        ],
+        [
+          93.06,
+          0.4
+        ],
+        [
+          93.17,
+          0.36
+        ],
+        [
+          93.08,
+          0.38
+        ]
+      ]
+    },
+    {
+      "name": "Proposed Model",
+      "original": [
+        [
+          95.24,
+          0.4
+        ],
+        [
+          95.24,
+          0.4
+        ],
+        [
+          95.31,
+          0.36
+        ],
+        [
+          95.24,
+          0.39
+        ]
+      ],
+      "augmented": [
+        [
+          99.01,
+          0.2
+        ],
+        [
+          99.01,
+          0.2
+        ],
+        [
+          99.02,
+          0.18
+        ],
+        [
+          99.01,
+          0.2
+        ]
+      ]
+    }
+  ],
+  "folds": 3,
+  "train": 1008,
+  "test": 504,
+  "augmented": 3024,
+  "fluence": {
+    "reference": 0.4,
+    "means": [
+      0.2101,
+      0.2108
+    ],
+    "reductions": [
+      47.48,
+      47.3
+    ]
+  },
+  "materials": [
+    {
+      "name": [
+        "Aluminium",
+        "Alüminyum"
+      ],
+      "panel": "a",
+      "file": "aluminum.png",
+      "density": 2710,
+      "conductivity": 237.0,
+      "heat": 900,
+      "note": [
+        "The warm region extends beyond the centre of the spot. Aluminium conducts heat readily, though less readily than copper.",
+        "Sıcak bölge, odak noktasının çevresine yayılıyor. Alüminyum ısıyı iyi iletir, ancak iletkenliği bakırdan düşüktür."
+      ]
+    },
+    {
+      "name": [
+        "Copper",
+        "Bakır"
+      ],
+      "panel": "b",
+      "file": "copper.png",
+      "density": 8960,
+      "conductivity": 385.0,
+      "heat": 385,
+      "note": [
+        "The broad bands around the centre show a gradual change across the surface. Copper has the highest conductivity of the three metals here.",
+        "Merkezin çevresindeki geniş bantlar, yüzey boyunca kademeli bir değişim gösteriyor. Buradaki üç metal arasında en yüksek iletkenlik bakıra ait."
+      ]
+    },
+    {
+      "name": [
+        "FR-4",
+        "FR-4"
+      ],
+      "panel": "c",
+      "file": "fr-4.png",
+      "density": 1850,
+      "conductivity": 0.29,
+      "heat": 1200,
+      "note": [
+        "The heated region is compact. This composite substrate conducts heat slowly and can resemble PTFE in the simulated images.",
+        "Isınan bölge dar bir alanda kalıyor. Bu kompozit taban ısıyı yavaş iletiyor ve benzetimlerde PTFE’ye benzeyebiliyor."
+      ]
+    },
+    {
+      "name": [
+        "Graphene",
+        "Grafen"
+      ],
+      "panel": "d",
+      "file": "graphene.png",
+      "density": 2200,
+      "conductivity": 5300.0,
+      "heat": 700,
+      "note": [
+        "The simulation uses a high effective in-plane conductivity. It treats that value as a single parameter and leaves directional differences unresolved.",
+        "Benzetimde yüksek bir etkin düzlem içi iletkenlik kullanıldı. Tek bir değer kullanıldığı için yönlere göre değişim modellenmedi."
+      ]
+    },
+    {
+      "name": [
+        "PTFE",
+        "PTFE"
+      ],
+      "panel": "e",
+      "file": "ptfe.png",
+      "density": 2200,
+      "conductivity": 0.25,
+      "heat": 1000,
+      "note": [
+        "The narrow spot resembles the one in FR-4. Distinguishing these two low-conductivity materials mattered for the fluence estimate.",
+        "Dar sıcak bölge FR-4 örneğine benziyor. İletkenliği düşük bu iki malzemeyi ayırt etmek, enerji yoğunluğu tahmini açısından önemliydi."
+      ]
+    },
+    {
+      "name": [
+        "Titanium",
+        "Titanyum"
+      ],
+      "panel": "f",
+      "file": "titanium.png",
+      "density": 4500,
+      "conductivity": 22.0,
+      "heat": 540,
+      "note": [
+        "Titanium conducts heat more slowly than aluminium or copper. Here, a few distinct bands surround the centre.",
+        "Titanyum ısıyı alüminyum ve bakırdan daha yavaş iletiyor. Bu örnekte merkezin çevresinde birkaç belirgin bant görülüyor."
+      ]
+    }
+  ],
+  "metrics": [
+    [
+      "Accuracy",
+      "Doğruluk"
+    ],
+    [
+      "Recall",
+      "Duyarlılık"
+    ],
+    [
+      "Precision",
+      "Kesinlik"
+    ],
+    [
+      "F1-score",
+      "F1 skoru"
+    ]
+  ],
+  "sections": {
+    "overview": [
+      "Overview",
+      "Genel bakış"
+    ],
+    "materials": [
+      "Materials",
+      "Malzemeler"
+    ],
+    "preparation": [
+      "Image processing",
+      "Görüntü işleme"
+    ],
+    "comparison": [
+      "Models",
+      "Modeller"
+    ],
+    "fluence": [
+      "Fluence",
+      "Enerji yoğunluğu"
+    ],
+    "publication": [
+      "Publication",
+      "Yayın"
+    ]
+  },
+  "copy": {
+    "question": [
+      "Can we identify a circuit board material from the way heat spreads across it? Our team used finite element simulations to study six materials. I turned the images into features and compared five ways to classify them.",
+      "Isının yüzeyde yayılışından bir devre kartının malzemesini tanıyabilir miyiz? Ekibimiz altı malzemeyi sonlu elemanlar yöntemiyle inceledi. Ben görüntülerden öznitelikler çıkardım ve beş sınıflandırma yöntemini karşılaştırdım."
+    ],
+    "heroCaption": [
+      "Copper · Fig. 4b. Drag to compare the simulated contour with a grayscale preview.",
+      "Bakır · Şekil 4b. Benzetim ile gri tonlu önizlemeyi karşılaştırmak için kaydırın."
+    ],
+    "role": [
+      "My contribution",
+      "Katkım"
+    ],
+    "problem": [
+      "Six materials under a laser pulse",
+      "Lazer darbesi altında altı malzeme"
+    ],
+    "why": [
+      "A single energy setting can deliver too much to one material and too little to another. We modelled a localized Gaussian heat input in ANSYS and sampled the changing surface patterns across six PCB formats.",
+      "Tek bir enerji ayarı bir malzemeye fazla, diğerine yetersiz gelebilir. ANSYS’te Gauss dağılımlı yerel bir ısı kaynağı modelledik. Altı farklı kart biçiminde yüzeydeki ısı dağılımının zamanla nasıl değiştiğini inceledik."
+    ],
+    "scale": [
+      "Fig. 4a–f · Each map has its own relative scale. The same color can represent different temperatures.",
+      "Şekil 4a–f · Her haritanın ölçeği kendine özgüdür. Aynı renk farklı sıcaklıkları gösterebilir."
+    ],
+    "property": [
+      "Material properties · Table 2",
+      "Malzeme özellikleri · Tablo 2"
+    ],
+    "density": [
+      "Density",
+      "Yoğunluk"
+    ],
+    "heat": [
+      "Specific heat",
+      "Özgül ısı"
+    ],
+    "conductivity": [
+      "Conductivity",
+      "Isıl iletkenlik"
+    ],
+    "simulation": [
+      "Inside the finite element model",
+      "Sonlu elemanlar modeli"
+    ],
+    "fem": [
+      "We meshed board geometries in ANSYS Workbench 2025 R2 and used steady-state analysis as a preliminary check. Transient Fourier heat conduction simulations supplied the relative patterns for classification. The model does not resolve ultrafast electron–lattice dynamics or predict crater depth.",
+      "ANSYS Workbench 2025 R2’de kart geometrilerini sonlu elemanlara ayırdık. İlk kontrolü kararlı hâl analiziyle yaptık. Sınıflandırma için zamana bağlı Fourier ısı iletimi benzetimlerinden bağıl dağılımlar elde ettik. Model, elektron ve kristal örgü arasındaki çok hızlı etkileşimleri veya krater derinliğini hesaplamıyor."
+    ],
+    "mesh": [
+      "Representative ANSYS mesh · project report, Fig. 2",
+      "Örnek ANSYS ağı · proje raporu, Şekil 2"
+    ],
+    "steady": [
+      "Titanium, VME 6U · preliminary steady-state total heat flux (W/m²). Project report, Fig. 3.",
+      "Titanyum, VME 6U · ön analizde kararlı hâl toplam ısı akısı (W/m²). Proje raporu, Şekil 3."
+    ],
+    "prepare": [
+      "From a thermal map to 256 numbers",
+      "Isıl haritadan 256 sayıya"
+    ],
+    "prepareText": [
+      "I checked the exports for missing files, corruption, incorrect dimensions and visual defects. I wanted the models to learn differences between materials, so I gave every image the same frame without stretching the board.",
+      "Eksik veya bozuk dosyaları, hatalı boyutları ve görüntü kusurlarını kontrol ettim. Modellerin malzemeler arasındaki farkları öğrenebilmesi için kartın en boy oranını koruyarak her görüntüyü aynı çerçeveye yerleştirdim."
+    ],
+    "demo": [
+      "This browser example computes brightness from published color figures and counts every pixel, including padding. The study used each simulated temperature field’s minimum and maximum. The original temperature arrays are unavailable here.",
+      "Bu tarayıcı örneği yayımlanan renkli görsellerden parlaklığı hesaplar ve dolgu dâhil her pikseli sayar. Çalışmada her sıcaklık alanının kendi en küçük ve en büyük değerleri kullanıldı. Özgün sıcaklık dizileri bu örnekte mevcut değildir."
+    ],
+    "source": [
+      "Image source",
+      "Görüntü kaynağı"
+    ],
+    "portrait": [
+      "ANSYS export · Fig. 6a",
+      "ANSYS çıktısı · Şekil 6a"
+    ],
+    "stage": [
+      "Processing stage",
+      "İşlem adımı"
+    ],
+    "features": [
+      "What goes into the classifier?",
+      "Sınıflandırıcının girdisi neydi?"
+    ],
+    "featureText": [
+      "I counted pixels in 256 intensity bins. A histogram keeps the distribution of tones but loses their positions. Principal component analysis (PCA) reduced these 256 values to 50 features while retaining over 90% of the variance.",
+      "Pikselleri 256 parlaklık aralığında saydım. Histogram ton dağılımını korur, ancak piksellerin konumunu kaybeder. Temel bileşen analizi (PCA) ile toplam varyansın %90’ından fazlasını koruyarak 256 değeri 50 özniteliğe indirdik."
+    ],
+    "hist": [
+      "Grayscale histogram · pixel count on a log scale",
+      "Gri ton histogramı · logaritmik piksel sayısı"
+    ],
+    "bin": [
+      "Intensity",
+      "Parlaklık"
+    ],
+    "pixels": [
+      "pixels",
+      "piksel"
+    ],
+    "ratio": [
+      "Normalized",
+      "Normalize değer"
+    ],
+    "augment": [
+      "Augmentation and source figures",
+      "Veri artırma ve kaynak görseller"
+    ],
+    "augmentText": [
+      "We flipped training images horizontally and vertically and rotated them by ±15°. Each variant stayed with its source image after the split. These were extra views of existing simulations.",
+      "Eğitim görüntülerini yatay ve dikey eksenlerde yansıttık ve ±15° döndürdük. Ayırma işleminden sonra her türev, kaynak görüntüsüyle aynı grupta kaldı. Bu örneklerin tümü mevcut benzetimlerden üretildi."
+    ],
+    "augFig": [
+      "Fig. 5 · Graphene on VME 6U. Original, reflections and rotations.",
+      "Şekil 5 · VME 6U üzerinde grafen. Özgün görüntü, yansımalar ve döndürmeler."
+    ],
+    "padFig": [
+      "Fig. 6 · Original export and centered padding.",
+      "Şekil 6 · Özgün çıktı ve ortalanmış siyah dolgu."
+    ],
+    "models": [
+      "Five ways to classify the same images",
+      "Aynı görüntüler için beş yöntem"
+    ],
+    "protocol": [
+      "I evaluated my five classifiers under the team’s three-fold cross-validation protocol. Each of the {total} original images served as a test case once. We trained each model independently in each fold and augmented only the training set.",
+      "Beş sınıflandırıcıyı ekibin üç katlı çapraz doğrulama yöntemiyle değerlendirdim. {total} özgün görüntünün her biri bir kez test için ayrıldı. Her katta modelleri yeniden eğittik ve yalnızca eğitim verisini artırdık."
+    ],
+    "train": [
+      "Training images per fold",
+      "Kat başına eğitim görüntüsü"
+    ],
+    "test": [
+      "Test images per fold",
+      "Kat başına test görüntüsü"
+    ],
+    "group": [
+      "Model group",
+      "Model grubu"
+    ],
+    "five": [
+      "My five models",
+      "Beş modelim"
+    ],
+    "all": [
+      "All 11 models",
+      "11 modelin tümü"
+    ],
+    "metric": [
+      "Metric",
+      "Ölçüt"
+    ],
+    "dataset": [
+      "Training data",
+      "Eğitim verisi"
+    ],
+    "both": [
+      "Compare both",
+      "Karşılaştır"
+    ],
+    "original": [
+      "Original",
+      "Özgün"
+    ],
+    "augmented": [
+      "Augmented",
+      "Artırılmış"
+    ],
+    "chartNote": [
+      "Tables 6 and 7 · Mean ± standard deviation across three folds. Scale 0–100%.",
+      "Tablo 6 ve 7 · Üç katın ortalaması ± standart sapma. Ölçek %0–100."
+    ],
+    "methods": [
+      "How the five algorithms differ",
+      "Beş algoritma arasındaki farklar"
+    ],
+    "table": [
+      "All measurements",
+      "Tüm ölçümler"
+    ],
+    "model": [
+      "Model",
+      "Model"
+    ],
+    "proposed": [
+      "Proposed model",
+      "Önerilen model"
+    ],
+    "finding": [
+      "Gradient Boosting led the classical models on mean accuracy with the original training set. After augmentation, Bagging had the highest mean.",
+      "Özgün eğitim kümesinde klasik modeller arasında en yüksek ortalama doğruluğu Gradient Boosting sağladı. Veri artırmanın ardından Bagging öne geçti."
+    ],
+    "hybrid": [
+      "What the histogram leaves out",
+      "Histogramın göstermediği ayrıntılar"
+    ],
+    "hybridText": [
+      "The team’s DualViT-CNN kept the spatial information. A ResNet-18 branch read local gradients while TinyViT learned relationships across the board. Cross-Attention Fusion linked the two views, and an ArcFace classifier encouraged separation between similar materials.",
+      "Ekibin DualViT-CNN modeli konum bilgisini korudu. ResNet-18 yerel değişimleri, TinyViT ise kart genelindeki ilişkileri öğrendi. Çapraz dikkat füzyonu (Cross-Attention Fusion) bu iki bilgiyi birleştirdi. ArcFace sınıflandırıcısı, benzer malzemelerin birbirinden ayrılmasını destekledi."
+    ],
+    "hybridInput": [
+      "The hybrid used the normalized grayscale image repeated over three channels, with a 224 × 224 model input. It achieved the highest reported mean accuracy in both comparisons.",
+      "Hibrit modelde normalize edilmiş gri tonlu görüntü üç kanalda tekrarlandı. Modelin girdi boyutu 224 × 224 pikseldi. Her iki karşılaştırmada da en yüksek ortalama doğruluğu bu model elde etti."
+    ],
+    "energy": [
+      "What changes with the material?",
+      "Malzeme değişince enerji nasıl değişir?"
+    ],
+    "energyText": [
+      "Fluence is energy delivered per unit area. The team assigned a reference fluence to each predicted class, then averaged those values across all out-of-fold predictions from the hybrid model.",
+      "Fluens, birim yüzeye aktarılan enerjidir. Ekip, hibrit modelin her sınıf tahminine karşılık gelen referans enerji yoğunluğunu belirledi ve tüm katların test tahminleri üzerinden ortalamayı hesapladı."
+    ],
+    "baseline": [
+      "Fixed reference",
+      "Sabit referans"
+    ],
+    "potential": [
+      "Theoretical fluence reduction",
+      "Teorik enerji yoğunluğu azalması"
+    ],
+    "caveat": [
+      "The reductions are theoretical estimates for energy delivered to the surface. We did not measure electricity use or run physical laser trials. A classification error still matters. Mistaking PTFE for FR-4 could lead to insufficient energy.",
+      "Bu oranlar, yüzeye aktarılan enerjiye ilişkin teorik tahminlerdir. Fiziksel lazer deneyi veya elektrik tüketimi ölçümü yapmadık. Sınıflandırma hataları önemlidir. Örneğin PTFE’nin FR-4 olarak tanınması yetersiz enerji seçimine yol açabilir."
+    ],
+    "lesson": [
+      "What I learned",
+      "Öğrendiklerim"
+    ],
+    "reflection": [
+      "Comparing the models made me pay attention to what each representation keeps. A histogram can tell me how often a tone occurs. To see where that tone appears on the board, I need the image. That distinction shaped how I interpreted the results.",
+      "Modelleri karşılaştırırken her gösterimin hangi bilgiyi koruduğuna dikkat ettim. Histogram bir tonun ne sıklıkla görüldüğünü söylüyor. Aynı tonun kartın neresinde olduğunu anlamak içinse görüntüye ihtiyacım var. Sonuçları yorumlarken bu farkı göz önünde bulundurdum."
+    ],
+    "paper": [
+      "Read the paper",
+      "Makaleyi oku"
+    ],
+    "funding": [
+      "Supported by",
+      "Destekleyen"
+    ],
+    "credit": [
+      "Thermal panels and preprocessing figures adapted from Özel et al. (2026), Figs. 4–6. Panels separated for interaction.",
+      "Isıl haritalar ve ön işleme görselleri Özel ve ark. (2026), Şekil 4–6’dan uyarlandı. Paneller etkileşim için ayrıldı."
+    ],
+    "enlarge": [
+      "Enlarge",
+      "Büyüt"
+    ],
+    "close": [
+      "Close",
+      "Kapat"
+    ],
+    "maps": [
+      "All six maps · Fig. 4",
+      "Altı harita · Şekil 4"
+    ],
+    "inspect": [
+      "Inspect pixels",
+      "Pikselleri incele"
+    ],
+    "process": [
+      "Process this image",
+      "Bu görüntüyü işle"
+    ],
+    "axis": [
+      "Intensity range",
+      "Parlaklık aralığı"
+    ]
+  },
+  "stages": [
+    {
+      "name": [
+        "Source",
+        "Kaynak"
+      ],
+      "note": [
+        "Start with an exported contour. Its colors encode relative differences.",
+        "Başlangıçtaki renkli harita bağıl farkları gösterir."
+      ]
+    },
+    {
+      "name": [
+        "Fit & pad",
+        "Boyutlandır"
+      ],
+      "note": [
+        "Fit the image inside 585 × 395 pixels, center it and fill unused space with zeros.",
+        "Görüntüyü oranını koruyarak 585 × 395 piksele sığdırın. Ortalayıp boşlukları sıfırla doldurun."
+      ]
+    },
+    {
+      "name": [
+        "Grayscale",
+        "Gri tonlama"
+      ],
+      "note": [
+        "Convert to one intensity channel. The preview uses weighted RGB brightness.",
+        "Tek bir parlaklık kanalına dönüştürün. Önizlemede RGB değerlerinin ağırlıklı ortalaması kullanılır."
+      ]
+    },
+    {
+      "name": [
+        "Normalize",
+        "Normalizasyon"
+      ],
+      "note": [
+        "Each 8-bit intensity is divided by 255. The image looks the same. The histogram axis now runs from 0 to 1.",
+        "Her 8 bitlik parlaklık değeri 255’e bölünür. Görüntü aynı kalır. Histogram ekseni artık 0 ile 1 arasındadır."
+      ]
+    }
+  ]
+}

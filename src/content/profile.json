@@ -1,0 +1,161 @@
+{
+  "name": "Mohamedou Mohamedhen Vall",
+  "role": [
+    "Electrical & Electronics Engineer",
+    "Elektrik ve Elektronik Mühendisi"
+  ],
+  "headline": [
+    "Curious by nature.<br>Engineer by choice.",
+    "Doğamda merak.<br>Tercihim mühendislik."
+  ],
+  "intro": [
+    "I build embedded systems that sense the world around them. For my thesis, a teammate and I built a search drone that spots people from the air.",
+    "Çevresini algılayan gömülü sistemler geliştiriyorum. Bitirme projemizde arkadaşımla birlikte insanları havadan tespit edebilen bir arama kurtarma İHA’sı yaptık."
+  ],
+  "showPlaceholders": true,
+  "meta": {
+    "projects": [
+      "Explore my engineering projects in embedded systems, computer vision, power electronics, signal processing and software.",
+      "Gömülü sistemler, bilgisayarlı görü, güç elektroniği, sinyal işleme ve yazılım alanlarındaki projelerimi inceleyin."
+    ],
+    "experience": [
+      "My internships at Z-SISTEM, ASELSAN and Infinitus in Ankara covered embedded vision, RF testing and flight control sensor integration.",
+      "Ankara’da Z-SISTEM, ASELSAN ve Infinitus’ta gömülü görüntü işleme, RF testleri ve uçuş kontrol sistemleri için sensör entegrasyonu üzerine staj yaptım."
+    ],
+    "cv": [
+      "My one-page CV covers electrical and electronics engineering, technical presentations, project work and languages. View or download the PDF.",
+      "Eğitimimi, mühendislik deneyimlerimi, teknik sunumlarımı, projelerimi ve dil becerilerimi içeren tek sayfalık özgeçmişimi inceleyin veya PDF olarak indirin."
+    ]
+  },
+  "displayName": [
+    "Mohamedou",
+    "Vall"
+  ],
+  "availability": [
+    "Open to work",
+    "İş fırsatlarına açığım"
+  ],
+  "aircraft": [
+    {
+      "title": [
+        "Search & rescue UAV",
+        "Arama kurtarma İHA’sı"
+      ],
+      "body": [
+        "On Gazi University’s football pitch in Ankara, my teammate and I came into view. On our screen, a blue box appeared around each of us.",
+        "Ankara’da, Gazi Üniversitesi’nin futbol sahasında ekip arkadaşımla kameranın görüş alanına girdik. Ekranımızda ikimizin de etrafında birer mavi kutu belirdi."
+      ]
+    },
+    {
+      "title": [
+        "Flight control",
+        "Uçuş kontrolü"
+      ],
+      "body": [
+        "The pilot flies by radio. A Pixhawk 6C running PX4 controls the motors.",
+        "Pilot İHA’yı radyo kumandasıyla uçuruyor. PX4 çalıştıran Pixhawk 6C motorları kontrol ediyor."
+      ],
+      "section": "flight-control"
+    },
+    {
+      "title": [
+        "Onboard vision",
+        "Görüntü işleme"
+      ],
+      "body": [
+        "The Jetson Nano detects people in the IMX477 camera feed and streams the results to the operator.",
+        "Jetson Nano, IMX477 kameradan gelen görüntüde insanları tespit edip sonucu operatöre iletiyor."
+      ],
+      "section": "onboard-vision"
+    }
+  ],
+  "universityWork": {
+    "school": [
+      "Gazi University",
+      "Gazi Üniversitesi"
+    ],
+    "title": [
+      "The projects in between",
+      "Diğer üniversite projelerim"
+    ],
+    "intro": [
+      "I built many smaller projects during my degree, from testing circuits on the bench to designing PCBs and programming microcontrollers.",
+      "Üniversite boyunca birçok küçük proje de yaptım. Laboratuvarda devreleri test ettim, baskı devre kartları tasarladım ve mikrodenetleyiciler programladım."
+    ],
+    "topics": [
+      {
+        "art": "circuit",
+        "title": [
+          "Electronic circuits",
+          "Elektronik devreler"
+        ]
+      },
+      {
+        "art": "board",
+        "title": [
+          "PCB design",
+          "PCB tasarımı"
+        ]
+      },
+      {
+        "art": "chip",
+        "title": [
+          "Microcontrollers",
+          "Mikrodenetleyiciler"
+        ]
+      }
+    ]
+  },
+  "experienceIntro": [
+    "In my first internship in Ankara, I traced sensor readings from a simulation to a flight controller. By my third, I was testing whether a model I’d trained could keep up with live video.",
+    "Ankara’daki ilk stajımda sensör verilerini önce simülasyonda, sonra uçuş kontrolcüsünde takip ettim. Üçüncü stajımda ise eğittiğim modelin canlı görüntüyü gerçek zamanlı işleyip işleyemediğini test ediyordum."
+  ],
+  "home": {
+    "lab": [
+      "From the pitch to the lab",
+      "Sahadan laboratuvara"
+    ],
+    "shop": [
+      "Before and after a sale",
+      "Bir satışın öncesi ve sonrası"
+    ],
+    "shopIntro": [
+      "I could test my circuit before soldering a single component. I wanted online sellers to be able to test a price just as easily, then track each order through to delivery or return.",
+      "Devremi tek bir parça lehimlemeden önce test edebiliyordum. İnternetten satış yapanların da fiyatları aynı kolaylıkla denemesini, ardından siparişleri teslimata veya iadeye kadar takip etmesini istedim."
+    ],
+    "practice": [
+      "Experience",
+      "Deneyim"
+    ],
+    "practiceIntro": [
+      "My favourite part of a project is the first test on real hardware. Can a small computer keep up with a live camera? Do the sensor readings match what I saw in simulation?",
+      "Bir projede en sevdiğim an, gerçek donanım üzerindeki ilk test. Küçük bir bilgisayar kameradan gelen görüntülere yetişebiliyor mu? Sensör değerleri simülasyonda gördüklerimle örtüşüyor mu?"
+    ],
+    "people": [
+      "Thinking out loud",
+      "Sesli düşünmek"
+    ],
+    "signalHint": [
+      "Move the slider to change the phase.",
+      "Fazı değiştirmek için kaydırıcıyı kullanın."
+    ],
+    "personalLabel": [
+      "About me",
+      "Hakkımda"
+    ]
+  },
+  "experienceBeyond": {
+    "title": [
+      "Research and leadership",
+      "Araştırma ve liderlik"
+    ],
+    "research": [
+      "I co-authored a study on identifying circuit board materials from simulated heat maps. I prepared the images and compared five classification methods.",
+      "Ortak yazarı olduğum çalışmada elektronik kart malzemelerini ısı haritalarından belirledik. Simülasyondan gelen görüntüleri hazırladım ve beş sınıflandırma yöntemini karşılaştırdım."
+    ],
+    "leadership": [
+      "In the Aspire Leaders Program, I practised building trust in a team and setting shared goals. In a customer meeting, I’d apply that by agreeing on what we’ll test, who will do it and when we’ll follow up.",
+      "Aspire’da ekip içinde güven oluşturma ve ortak hedef belirleme üzerine çalıştım. Bir müşteri görüşmesinden ayrılırken de neyi deneyeceğimizi, kimin sorumluluk alacağını ve müşteriye ne zaman döneceğimizi netleştirmek isterim."
+    ]
+  }
+}

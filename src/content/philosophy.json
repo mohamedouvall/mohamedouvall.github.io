@@ -1,0 +1,86 @@
+{
+  "title": [
+    "Still climbing.",
+    "Tırmanmaya devam."
+  ],
+  "belief": [
+    "When I arrived in Türkiye, I could solve a physics problem but couldn’t introduce myself in Turkish. By the end of my first year, I could study engineering in the language I’d just learned.",
+    "Türkiye’ye geldiğimde fizik sorularını rahatça çözüyordum ama kendimi Türkçe tanıtamıyordum. Bir yıl sonra o dilde mühendislik derslerini takip edebilecek düzeye gelmiştim."
+  ],
+  "closing": [
+    "I still like that feeling of starting from scratch. It’s the same curiosity that made me take things apart as a kid. Even now, getting something to work leaves me wondering what else I could learn by taking another look.",
+    "O yıl sıfırdan başlamanın keyfini keşfettim. Bugün de bir devreyi çalıştırdığımda çocukken söktüğüm eşyaları yeniden bir araya getirebildiğim günlerdeki gibi seviniyorum. Ardından aklıma yine bir soru geliyor. Acaba başka nasıl yapabilirdim?"
+  ],
+  "milestones": [
+    {
+      "title": [
+        "4th nationally",
+        "Ülke dördüncüsü"
+      ],
+      "detail": [
+        "High school entrance exam",
+        "Lise giriş sınavı"
+      ],
+      "x": 76,
+      "y": 255
+    },
+    {
+      "title": [
+        "50th nationally",
+        "Ülke ellincisi"
+      ],
+      "detail": [
+        "Bac C",
+        "Bac C"
+      ],
+      "x": 195,
+      "y": 222
+    },
+    {
+      "title": [
+        "IsDB–YTB",
+        "IsDB–YTB"
+      ],
+      "detail": [
+        "Full scholarship",
+        "Tam burs"
+      ],
+      "x": 231,
+      "y": 211
+    },
+    {
+      "title": [
+        "C1 Turkish",
+        "Türkçe C1"
+      ],
+      "detail": [
+        "First year in Türkiye",
+        "Türkiye’de ilk yılım"
+      ],
+      "x": 279,
+      "y": 194
+    },
+    {
+      "title": [
+        "3rd in my department",
+        "Bölüm üçüncüsü"
+      ],
+      "detail": [
+        "Gazi University",
+        "Gazi Üniversitesi"
+      ],
+      "x": 416,
+      "y": 144
+    }
+  ],
+  "home": {
+    "belief": [
+      "When I moved from Mauritania to Türkiye, I spoke no Turkish. My friends would wait while I searched for the right words. A year later, I’d reached C1 and was ready to study engineering in Turkish.",
+      "Moritanya’dan Türkiye’ye geldiğimde hiç Türkçe bilmiyordum. Bir cümle kurmaya çalışırken arkadaşlarım sabırla beni dinlerdi. Bir yılın sonunda Türkçem C1 düzeyine gelmişti. Artık mühendislik derslerini Türkçe takip edebilirdim."
+    ],
+    "closing": [
+      "I graduated third in my department with more questions than I’d started with. By then, I could ask them in Turkish, too. That’s what I love about learning. Every answer gives me something new to wonder about.",
+      "Bölümümü üçüncülükle bitirdim. Mezun olduğumda aklımda ilk güne göre çok daha fazla soru vardı. Üstelik artık o soruları Türkçe de sorabiliyordum. Öğrenmenin sonu yok. Bir sorunun cevabını bulunca bir başkasını merak ediyorum."
+    ]
+  }
+}

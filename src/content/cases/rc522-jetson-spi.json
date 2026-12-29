@@ -1,0 +1,195 @@
+{
+  "module": "RC522",
+  "selected": 0,
+  "pins": [
+    {
+      "pin": 24,
+      "signal": "CS0",
+      "label": "SDA / SS",
+      "hint": [
+        "The pin labelled SDA acts as chip select in SPI mode.",
+        "SDA etiketli pin SPI modunda çip seçimi için kullanılır."
+      ]
+    },
+    {
+      "pin": 23,
+      "signal": "SCK",
+      "label": "SCK",
+      "hint": [
+        "The Jetson supplies the 1 MHz clock.",
+        "Jetson 1 MHz saat sinyali sağlar."
+      ]
+    },
+    {
+      "pin": 19,
+      "signal": "MOSI",
+      "label": "MOSI",
+      "hint": [
+        "Carries commands and data from the Jetson to the reader.",
+        "Jetson’dan okuyucuya komut ve veri taşır."
+      ]
+    },
+    {
+      "pin": 21,
+      "signal": "MISO",
+      "label": "MISO",
+      "hint": [
+        "Returns register values and data to the Jetson.",
+        "Yazmaç değerlerini ve verileri Jetson’a taşır."
+      ]
+    },
+    {
+      "pin": 1,
+      "signal": "3.3 V",
+      "label": "3.3 V",
+      "hint": [
+        "Powers the reader from the 3.3 V rail.",
+        "Okuyucuyu 3,3 V hattından besler."
+      ]
+    },
+    {
+      "pin": 17,
+      "signal": "3.3 V",
+      "label": "RST",
+      "hint": [
+        "Holds reset high during normal operation.",
+        "Normal çalışmada sıfırlama pinini yüksek seviyede tutar."
+      ]
+    },
+    {
+      "pin": 20,
+      "signal": "GND",
+      "label": "GND",
+      "hint": [
+        "Provides the shared ground for SPI signals.",
+        "SPI sinyalleri için ortak toprak bağlantısıdır."
+      ]
+    }
+  ],
+  "open": "IRQ",
+  "uid": "04 7A 21 B6",
+  "message": "JETSON / DEMO TAG 01",
+  "blocks": [
+    8,
+    9,
+    10
+  ],
+  "copy": {
+    "intro": [
+      "A four-byte identifier tells the Jetson which test tag is present. The C++ reader also stores short text on a MIFARE Classic 1K tag using three data blocks.",
+      "Jetson, dört baytlık kimlikten hangi deneme etiketinin yakında olduğunu anlar. C++ okuyucu ayrıca MIFARE Classic 1K etiketinin üç veri bloğunda kısa metin saklar."
+    ],
+    "start": [
+      "Try a virtual tag",
+      "Sanal etiketi deneyin"
+    ],
+    "headline": [
+      "What fits on a tag?",
+      "Bir etikete ne sığar?"
+    ],
+    "guide": [
+      "Tap the virtual tag or drag it onto the reader. Write the 20-character sample, then read it back. Block 8 holds the first 16 characters. Can you spot the last four in Block 9?",
+      "Sanal etikete dokunun veya etiketi okuyucuya sürükleyin. 20 karakterlik örnek mesajı yazıp geri okuyun. İlk 16 karakter Blok 8’e sığıyor. Son dört karakteri Blok 9’da görebiliyor musunuz?"
+    ],
+    "tap": [
+      "Tap tag",
+      "Etikete dokun"
+    ],
+    "away": [
+      "Remove tag",
+      "Etiketi kaldır"
+    ],
+    "wait": [
+      "Waiting for the test tag",
+      "Deneme etiketi bekleniyor"
+    ],
+    "found": [
+      "Tag detected",
+      "Etiket algılandı"
+    ],
+    "write": [
+      "Write",
+      "Yaz"
+    ],
+    "read": [
+      "Read",
+      "Oku"
+    ],
+    "clear": [
+      "Clear",
+      "Temizle"
+    ],
+    "saved": [
+      "Message written",
+      "Mesaj yazıldı"
+    ],
+    "empty": [
+      "Empty",
+      "Boş"
+    ],
+    "cleared": [
+      "Text cleared",
+      "Metin temizlendi"
+    ],
+    "invalid": [
+      "Use up to 48 printable ASCII characters.",
+      "En fazla 48 yazdırılabilir ASCII karakteri kullanın."
+    ],
+    "label": [
+      "Message",
+      "Mesaj"
+    ],
+    "block": [
+      "Block",
+      "Blok"
+    ],
+    "note": [
+      "Fictional tag · Each dot is a space. This simulation uses browser memory only. It cannot read or change a physical card.",
+      "Sanal etiket · Her nokta bir boşluktur. Benzetim yalnızca tarayıcı belleğini kullanır. Fiziksel kartı okuyamaz veya değiştiremez."
+    ],
+    "details": [
+      "The C++ program uses Linux spidev at 1 MHz. Each of the three 16-byte data blocks holds up to 16 ASCII characters. Short messages are padded with spaces.",
+      "C++ programı Linux spidev ile 1 MHz’de haberleşir. Üç veri bloğunun her biri 16 ASCII karakteri saklar. Kısa mesajlar boşluklarla tamamlanır."
+    ]
+  },
+  "sequence": [
+    [
+      "Reader check",
+      "Okuyucu kontrolü",
+      "VersionReg"
+    ],
+    [
+      "Identify",
+      "Tanıma",
+      "UID"
+    ],
+    [
+      "Select",
+      "Seçim",
+      "MIFARE"
+    ],
+    [
+      "Data",
+      "Veri",
+      "3 × 16 B"
+    ]
+  ],
+  "steps": [
+    [
+      "The driver checks the reader’s version register before listening for tags.",
+      "Sürücü etiket aramadan önce okuyucunun sürüm yazmacını denetler."
+    ],
+    [
+      "The program reads a four-byte identifier when a compatible test tag enters the field.",
+      "Uyumlu bir deneme etiketi alana girdiğinde program dört baytlık kimliği okur."
+    ],
+    [
+      "The reader selects that tag for the requested text operation.",
+      "Okuyucu, seçilen metin işlemi için bu etiketi seçer."
+    ],
+    [
+      "A message spans blocks 8, 9 and 10. The program removes trailing spaces when it reads them back.",
+      "Mesaj 8, 9 ve 10 numaralı bloklara dağılır. Program okuma sırasında sondaki boşlukları kaldırır."
+    ]
+  ]
+}

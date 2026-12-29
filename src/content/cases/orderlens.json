@@ -1,0 +1,343 @@
+{
+  "intro": [
+    "What’s still available to sell?",
+    "Satışa açık kaç ürün kaldı?"
+  ],
+  "description": [
+    "Orders arrive in separate marketplace files. OrderLens brings them into one local workspace so sellers can reserve stock, prepare shipments and decide which returns can go back on the shelf.",
+    "Farklı pazaryerlerinden gelen sipariş dosyalarını tek bir yerel çalışma alanında toplayın. Stok ayırın, gönderileri hazırlayın ve hangi iadelerin yeniden satılabileceğine karar verin."
+  ],
+  "action": [
+    "Follow an order",
+    "Siparişi takip et"
+  ],
+  "title": [
+    "One order, from import to return",
+    "Dosyadan iadeye bir sipariş"
+  ],
+  "brief": [
+    "Five canvas totes, one order. Try shipping them, then decide whether two returned bags can go back into stock.",
+    "Tek siparişte beş bez çanta. Siparişi gönderin, ardından iade edilen iki çantanın tekrar stoğa girip girmeyeceğine karar verin."
+  ],
+  "note": [
+    "Available stock equals on-hand stock minus reservations. OrderLens reads CSV and Excel files. Tracking is manual, with no live marketplace or carrier connection.",
+    "Kullanılabilir stok, eldeki stoktan ayrılan miktar çıkarılarak hesaplanır. OrderLens CSV ve Excel dosyalarını okur. Takip bilgileri elle girilir. Pazaryerlerine veya kargo şirketlerine canlı bağlantı yoktur."
+  ],
+  "stock": [
+    "On hand",
+    "Eldeki stok"
+  ],
+  "reserved": [
+    "Reserved",
+    "Ayrılan"
+  ],
+  "available": [
+    "Available",
+    "Kullanılabilir"
+  ],
+  "shelf": [
+    "One box represents one unit.",
+    "Her kutu bir ürünü gösterir."
+  ],
+  "item": [
+    "Canvas tote",
+    "Bez çanta"
+  ],
+  "ref": "LAB-CHAIN",
+  "sku": "LAB-01",
+  "quantity": 5,
+  "initial": 20,
+  "returnQty": 2,
+  "steps": [
+    [
+      "Import",
+      "Aktarım"
+    ],
+    [
+      "Prepare",
+      "Hazırlık"
+    ],
+    [
+      "Ship",
+      "Gönderim"
+    ],
+    [
+      "Return",
+      "İade"
+    ]
+  ],
+  "states": {
+    "start": {
+      "stage": 0,
+      "title": [
+        "Order file ready",
+        "Sipariş dosyası hazır"
+      ],
+      "body": [
+        "The stock card holds 20 units. Import the confirmed order from a sample spreadsheet.",
+        "Stok kartında 20 ürün var. Onaylı siparişi örnek dosyadan içe aktarın."
+      ]
+    },
+    "imported": {
+      "stage": 0,
+      "title": [
+        "Order imported",
+        "Sipariş aktarıldı"
+      ],
+      "body": [
+        "Importing adds the order to the queue. All 20 units are still available.",
+        "Aktarım siparişi sıraya ekler. 20 ürünün tamamı hâlâ satışa açık."
+      ]
+    },
+    "reserved": {
+      "stage": 1,
+      "title": [
+        "Five units reserved",
+        "Beş ürün ayrıldı"
+      ],
+      "body": [
+        "The bags are still on the shelf. Other orders can claim only the 15 remaining units.",
+        "Çantalar hâlâ rafta. Diğer siparişler için yalnızca kalan 15 ürün kullanılabilir."
+      ]
+    },
+    "preparing": {
+      "stage": 1,
+      "title": [
+        "Preparing the parcel",
+        "Paket hazırlanıyor"
+      ],
+      "body": [
+        "Pick the five bags for this order. Packing leaves stock balances unchanged.",
+        "Bu sipariş için beş çantayı toplayın. Paketleme stok miktarlarını değiştirmez."
+      ]
+    },
+    "ready": {
+      "stage": 1,
+      "title": [
+        "Ready to ship",
+        "Gönderime hazır"
+      ],
+      "body": [
+        "Shipping will deduct five units from physical stock and release the reservation.",
+        "Gönderimle birlikte eldeki stoktan beş ürün düşecek ve ayrılan miktar sıfırlanacak."
+      ]
+    },
+    "shipped": {
+      "stage": 2,
+      "title": [
+        "Shipment recorded",
+        "Gönderim kaydedildi"
+      ],
+      "body": [
+        "Five bags left the shelf. Available stock stays at 15 because those bags were already reserved.",
+        "Beş çanta raftan çıktı. Önceden ayrıldıkları için satışa açık stok 15 olarak kaldı."
+      ]
+    },
+    "cancelled": {
+      "stage": 1,
+      "title": [
+        "Order cancelled",
+        "Sipariş iptal edildi"
+      ],
+      "body": [
+        "No bags shipped. Any reservation is released, so all 20 units are available again.",
+        "Gönderim yapılmadı. Ayrılmış ürünler serbest kaldı ve 20 ürünün tamamı satışa açık."
+      ]
+    },
+    "requested": {
+      "stage": 3,
+      "title": [
+        "Return requested",
+        "İade talebi açıldı"
+      ],
+      "body": [
+        "Two of the five bags are coming back. A request alone does not increase stock.",
+        "Beş çantadan ikisi geri geliyor. İade talebi tek başına stoğu artırmaz."
+      ]
+    },
+    "received": {
+      "stage": 3,
+      "title": [
+        "Return received",
+        "İade teslim alındı"
+      ],
+      "body": [
+        "Two bags are waiting for inspection. They are still outside the stock balance.",
+        "İki çanta inceleme bekliyor. Henüz stok miktarına eklenmediler."
+      ]
+    },
+    "inspected": {
+      "stage": 3,
+      "title": [
+        "Inspection complete",
+        "İnceleme tamamlandı"
+      ],
+      "body": [
+        "Decide whether both bags can be sold again. Only explicit approval adds them to stock.",
+        "İki çantanın yeniden satılıp satılamayacağına karar verin. Stoğa eklemek için açık onay gerekir."
+      ]
+    },
+    "restocked": {
+      "stage": 3,
+      "title": [
+        "Two units restocked",
+        "İki ürün stoğa eklendi"
+      ],
+      "body": [
+        "The approved return restores two units. Three bags from this order remain sold.",
+        "Onaylanan iadeyle iki ürün geri girdi. Siparişteki diğer üç çanta satılmış durumda."
+      ]
+    },
+    "unsellable": {
+      "stage": 3,
+      "title": [
+        "Return set aside",
+        "İade ayrıldı"
+      ],
+      "body": [
+        "The bags cannot be resold. Inventory stays at 15 units.",
+        "Çantalar yeniden satılamaz. Stok 15 üründe kalır."
+      ]
+    },
+    "closed": {
+      "stage": 3,
+      "title": [
+        "Return closed",
+        "İade kapatıldı"
+      ],
+      "body": [
+        "You put both returned bags back on the shelf. You now have {available} bags available to sell.",
+        "İade edilen iki çantayı da rafa geri koydunuz. Artık satışa hazır {available} çantanız var."
+      ],
+      "unsellableBody": [
+        "You set both returned bags aside because they can’t be resold. You still have {available} bags available to sell.",
+        "İade edilen iki çantayı da yeniden satılamayacakları için ayırdınız. Satışa hazır çanta sayısı {available} olarak kaldı."
+      ]
+    }
+  },
+  "actions": {
+    "imported": [
+      "Import order",
+      "Siparişi aktar"
+    ],
+    "reserved": [
+      "Reserve 5 units",
+      "5 ürün ayır"
+    ],
+    "preparing": [
+      "Start preparing",
+      "Hazırlamaya başla"
+    ],
+    "ready": [
+      "Mark ready",
+      "Hazır olarak işaretle"
+    ],
+    "shipped": [
+      "Ship order",
+      "Siparişi gönder"
+    ],
+    "cancelled": [
+      "Cancel order",
+      "Siparişi iptal et"
+    ],
+    "requested": [
+      "Return 2 units",
+      "2 ürün iade et"
+    ],
+    "received": [
+      "Receive return",
+      "İadeyi teslim al"
+    ],
+    "inspected": [
+      "Inspect items",
+      "Ürünleri incele"
+    ],
+    "restocked": [
+      "Approve & restock",
+      "Onayla ve stoğa ekle"
+    ],
+    "unsellable": [
+      "Mark unsellable",
+      "Satışa uygun değil"
+    ],
+    "closed": [
+      "Close return",
+      "İadeyi kapat"
+    ]
+  },
+  "tour": [
+    {
+      "key": "home",
+      "name": [
+        "Overview",
+        "Genel bakış"
+      ],
+      "caption": [
+        "Check imported sales channels, deadlines and orders that need attention.",
+        "Aktarılan satış kanallarını, teslim sürelerini ve işlem bekleyen siparişleri görün."
+      ]
+    },
+    {
+      "key": "orders",
+      "name": [
+        "Orders",
+        "Siparişler"
+      ],
+      "caption": [
+        "Search across stores while keeping marketplace status separate from local preparation.",
+        "Pazaryeri durumunu yerel hazırlık aşamasından ayrı tutarak mağazalarda arama yapın."
+      ]
+    },
+    {
+      "key": "picking",
+      "name": [
+        "Fulfillment",
+        "Hazırlık"
+      ],
+      "caption": [
+        "Move orders through the board and combine items from multiple orders into a picking list.",
+        "Siparişleri aşamalar arasında ilerletin ve farklı siparişlerdeki ürünleri tek toplama listesinde birleştirin."
+      ]
+    },
+    {
+      "key": "stock",
+      "name": [
+        "Stock",
+        "Stok"
+      ],
+      "caption": [
+        "See quantities by SKU, check reservations and review inventory movements.",
+        "Stok koduna göre miktarları, ayrılan ürünleri ve stok hareketlerini inceleyin."
+      ]
+    },
+    {
+      "key": "returns",
+      "name": [
+        "Returns",
+        "İadeler"
+      ],
+      "caption": [
+        "Track each returned item from receipt through inspection and the resale decision.",
+        "İade edilen ürünleri teslim alma aşamasından inceleme ve yeniden satış kararına kadar izleyin."
+      ]
+    }
+  ],
+  "tech": [
+    "FastAPI checks incoming rows and groups order lines by marketplace, store and order ID. SQLite stores the orders and stock ledger. Unique movement references prevent a retry from deducting the same stock twice.",
+    "FastAPI gelen satırları doğrular ve sipariş kalemlerini pazaryeri, mağaza ve sipariş numarasına göre gruplar. SQLite siparişleri ve stok hareketlerini saklar. Her hareketin benzersiz referansı, tekrarlanan işlemlerde stoğun iki kez düşmesini önler."
+  ],
+  "next": [
+    "How much did each sale earn?",
+    "Her satışın kârı ne kadar?"
+  ],
+  "scenarios": {
+    "reserve": [
+      "Five of the 20 bags are reserved. Compare what happens to available stock if you ship the order or cancel it.",
+      "20 çantanın 5’i bu siparişe ayrıldı. Siparişi gönderirseniz veya iptal ederseniz satışa açık stok nasıl değişir?"
+    ],
+    "returns": [
+      "Two bags came back after shipment. You’ve inspected them. Should they go back on sale?",
+      "Gönderdiğiniz çantalardan ikisi iade edildi. İncelemeyi tamamladınız. Çantaları yeniden satışa açacak mısınız?"
+    ]
+  }
+}

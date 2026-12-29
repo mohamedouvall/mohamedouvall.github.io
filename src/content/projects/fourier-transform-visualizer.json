@@ -1,0 +1,38 @@
+{
+  "id": 9,
+  "slug": "fourier-transform-visualizer",
+  "title": "Fourier Transform Visualizer",
+  "category": [
+    "Digital Signal Processing",
+    "MATLAB"
+  ],
+  "template": "interactive",
+  "featured": false,
+  "contentStatus": "ready",
+  "repository": "https://github.com/mohamedouvall/Fourier-Transform-Visualizer",
+  "summary": "Change a waveform and inspect its harmonics in the amplitude and phase spectra.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "cover": "/images/projects/fourier-transform-visualizer/signal.svg",
+  "translations": {
+    "tr": {
+      "title": "Fourier Dönüşümü Görselleştiricisi",
+      "category": [
+        "Sayısal Sinyal İşleme",
+        "MATLAB"
+      ],
+      "summary": "Dalga biçimini değiştirin, harmoniklerin genliğini ve fazını inceleyin."
+    }
+  },
+  "technologies": [
+    "MATLAB R2024b",
+    "Signal Processing Toolbox"
+  ],
+  "listing": {
+    "title": [
+      "Fourier visualizer",
+      "Fourier görselleştiricisi"
+    ]
+  }
+}

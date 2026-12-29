@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "slug": "ms5611-jetson-i2c",
+  "title": "MS5611 Barometric Sensor Integration",
+  "category": [
+    "Embedded Systems",
+    "I²C"
+  ],
+  "template": "compact",
+  "featured": false,
+  "contentStatus": "ready",
+  "repository": "https://github.com/mohamedouvall/ms5611-jetson-i2c",
+  "summary": "Trace the I²C connections and convert raw MS5611 readings with the Python driver’s calibration logic.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "translations": {
+    "tr": {
+      "title": "MS5611 Barometrik Sensör Entegrasyonu",
+      "category": [
+        "Gömülü Sistemler",
+        "I²C"
+      ],
+      "summary": "I²C bağlantılarını izleyin. Ham MS5611 değerlerini Python sürücüsünün kalibrasyon yöntemiyle dönüştürün."
+    }
+  },
+  "cover": "/images/projects/ms5611-jetson-i2c.svg",
+  "technologies": [
+    "Jetson Orin Nano",
+    "Python",
+    "I²C"
+  ],
+  "listing": {
+    "title": [
+      "MS5611 barometer",
+      "MS5611 barometre"
+    ]
+  }
+}

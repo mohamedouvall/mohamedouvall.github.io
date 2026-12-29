@@ -1,0 +1,47 @@
+{
+  "map": [
+    "Select a connection to trace its signal.",
+    "Sinyali izlemek için bir bağlantı seçin."
+  ],
+  "pin": [
+    "Physical pin",
+    "Fiziksel pin"
+  ],
+  "unwired": [
+    "Unconnected",
+    "Bağlantısız"
+  ],
+  "hint": [
+    "J12 physical pin numbers · Logical connections, not board layout. Power down before wiring.",
+    "J12 fiziksel pin numaraları · Şema bağlantıları gösterir. Kablolamadan önce gücü kesin."
+  ],
+  "simulation": [
+    "Browser simulation",
+    "Tarayıcı benzetimi"
+  ],
+  "reset": [
+    "Reset",
+    "Sıfırla"
+  ],
+  "method": [
+    "Inside the driver",
+    "Sürücünün içinde"
+  ],
+  "pinout": [
+    "J12 pinout",
+    "J12 pin dizilimi"
+  ],
+  "ref": "https://jetsonhacks.com/nvidia-jetson-orin-nano-gpio-header-pinout/",
+  "play": [
+    "Play sequence",
+    "Sırayı oynat"
+  ],
+  "pause": [
+    "Pause",
+    "Duraklat"
+  ],
+  "replay": [
+    "Replay",
+    "Tekrar oynat"
+  ]
+}

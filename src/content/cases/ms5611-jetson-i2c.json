@@ -1,0 +1,192 @@
+{
+  "module": "GY-63",
+  "selected": 3,
+  "pins": [
+    {
+      "pin": 1,
+      "signal": "3.3 V",
+      "label": "VCC",
+      "hint": [
+        "Supplies the sensor board.",
+        "Sensör kartını besler."
+      ]
+    },
+    {
+      "pin": 6,
+      "signal": "GND",
+      "label": "GND",
+      "hint": [
+        "Provides a common ground reference.",
+        "Ortak toprak referansını sağlar."
+      ]
+    },
+    {
+      "pin": 5,
+      "signal": "SCL",
+      "label": "SCL",
+      "hint": [
+        "The Jetson clocks each bit on I²C bus 7.",
+        "Jetson, I²C veri yolu 7’de saat sinyalini sağlar."
+      ]
+    },
+    {
+      "pin": 3,
+      "signal": "SDA",
+      "label": "SDA",
+      "hint": [
+        "Commands and conversion results share this data line.",
+        "Komutlar ve dönüşüm sonuçları bu veri hattını paylaşır."
+      ]
+    },
+    {
+      "pin": 14,
+      "signal": "GND",
+      "label": "CSB",
+      "hint": [
+        "Holding CSB low selects address 0x77.",
+        "CSB düşük seviyedeyken adres 0x77 olur."
+      ]
+    },
+    {
+      "pin": 17,
+      "signal": "3.3 V",
+      "label": "PS",
+      "hint": [
+        "A high level on PS selects I²C operation.",
+        "PS yüksek seviyedeyken I²C seçilir."
+      ]
+    }
+  ],
+  "open": "SDO",
+  "coefficients": [
+    40127,
+    36924,
+    23317,
+    23282,
+    33464,
+    28312
+  ],
+  "ranges": [
+    [
+      8600000,
+      9650000,
+      9085466
+    ],
+    [
+      7400000,
+      9240000,
+      8569150
+    ]
+  ],
+  "datasheet": "https://www.amsys-sensor.com/downloads/data/MS5611-01BA03-AMSYS-datasheet.pdf#page=8",
+  "copy": {
+    "intro": [
+      "A pressure sensor returns two raw numbers. The Python driver reads both over I²C and uses the sensor’s factory calibration to turn them into pressure and temperature.",
+      "Sensörden iki ham sayı gelir. Python sürücüsü bu değerleri I²C üzerinden okur ve fabrika kalibrasyonunu kullanarak basınç ve sıcaklığa dönüştürür."
+    ],
+    "start": [
+      "Try the calculation",
+      "Hesabı deneyin"
+    ],
+    "headline": [
+      "From two readings to pressure",
+      "İki okumadan basınca"
+    ],
+    "guide": [
+      "Keep D1 fixed and lower D2. The pressure changes because the driver adjusts sensitivity and offset for temperature.",
+      "D1’i sabit tutup D2’yi düşürün. Sürücü duyarlılığı ve ofseti sıcaklığa göre düzelttiği için basınç da değişir."
+    ],
+    "raw1": [
+      "Raw pressure",
+      "Ham basınç"
+    ],
+    "raw2": [
+      "Raw temperature",
+      "Ham sıcaklık"
+    ],
+    "pressure": [
+      "Pressure",
+      "Basınç"
+    ],
+    "initialTemperature": [
+      "Initial temperature",
+      "İlk sıcaklık tahmini"
+    ],
+    "temperature": [
+      "Corrected temperature",
+      "Düzeltilmiş sıcaklık"
+    ],
+    "status": [
+      "Compensation",
+      "Düzeltme"
+    ],
+    "warm": [
+      "First order",
+      "Birinci derece"
+    ],
+    "cold": [
+      "Below 20 °C · second order",
+      "20 °C altı · ikinci derece"
+    ],
+    "ice": [
+      "Below −15 °C · extra correction",
+      "−15 °C altı · ek düzeltme"
+    ],
+    "note": [
+      "The example starts with published test values. Adjustments are simulated. No live sensor is connected.",
+      "Başlangıç değerleri teknik belgedeki örnekten alınmıştır. Değişiklikler benzetimdir. Canlı sensör bağlantısı yoktur."
+    ],
+    "source": [
+      "Datasheet example, p. 8",
+      "Teknik belge, s. 8"
+    ],
+    "coeff": [
+      "Factory coefficients",
+      "Fabrika katsayıları"
+    ],
+    "details": [
+      "The driver reads eight PROM words and uses C1–C6. It rejects zero coefficients. The low-temperature thresholds use the first temperature estimate before correction. The continuous reader pauses half a second between pairs.",
+      "Sürücü sekiz PROM sözcüğü okur ve C1–C6 katsayılarını kullanır. Sıfır katsayıları reddeder. Düşük sıcaklık eşikleri düzeltme öncesi sıcaklık tahminine uygulanır. Sürekli okuma betiği her ölçüm çiftinden sonra yarım saniye bekler."
+    ]
+  },
+  "sequence": [
+    [
+      "Reset",
+      "Sıfırlama",
+      "0x1E"
+    ],
+    [
+      "Calibration",
+      "Kalibrasyon",
+      "C1–C6"
+    ],
+    [
+      "Pressure",
+      "Basınç",
+      "D1 · 0x48"
+    ],
+    [
+      "Temperature",
+      "Sıcaklık",
+      "D2 · 0x58"
+    ]
+  ],
+  "steps": [
+    [
+      "The driver sends a reset command and waits 10 ms.",
+      "Sürücü sıfırlama komutunu gönderir ve 10 ms bekler."
+    ],
+    [
+      "Eight words are read from PROM. Six coefficients describe this sensor’s calibration.",
+      "PROM’dan sekiz sözcük okunur. Altı katsayı sensörün kalibrasyonunu tanımlar."
+    ],
+    [
+      "At 4096× oversampling, the driver waits 10 ms and reads the 24-bit pressure count D1.",
+      "4096× aşırı örneklemede sürücü 10 ms bekler ve 24 bitlik ham basınç değeri D1’i okur."
+    ],
+    [
+      "A second conversion gives D2. Both counts enter the compensation calculation.",
+      "İkinci dönüşüm D2 değerini verir. İki ham değer birlikte düzeltme hesabına girer."
+    ]
+  ]
+}

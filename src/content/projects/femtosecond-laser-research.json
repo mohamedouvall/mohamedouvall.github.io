@@ -1,0 +1,80 @@
+{
+  "id": 2,
+  "slug": "femtosecond-laser-research",
+  "title": "AI-Assisted Femtosecond Laser Processing",
+  "category": [
+    "Scientific Research",
+    "Machine Learning",
+    "Thermal Analysis",
+    "Engineering Simulation"
+  ],
+  "template": "case",
+  "featured": true,
+  "contentStatus": "ready",
+  "repository": null,
+  "summary": "Can a thermal image reveal which material is on a circuit board? I compared five classifiers on simulated heat patterns.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "contribution": "I prepared the dataset, standardized and normalized thermal images, developed augmentation and feature extraction software, and created technical visualizations. I implemented and evaluated five classical classifiers for Tables 6 and 7. I also assisted with finite element analysis and technical evaluation.",
+  "translations": {
+    "tr": {
+      "summary": "Bir devre kartındaki malzeme ısıl görüntüsünden tanınabilir mi? Benzetimle elde edilen ısı dağılımlarında beş sınıflandırıcıyı karşılaştırdım.",
+      "contribution": "Veri kümesini hazırladım, ısıl görüntüleri standartlaştırıp normalize ettim. Veri artırma ve öznitelik çıkarma yazılımları geliştirdim, teknik görseller hazırladım. Makalenin 6. ve 7. tablolarında yer alan beş klasik sınıflandırıcıyı uygulayıp değerlendirdim. Sonlu elemanlar analizine ve teknik değerlendirmeye de destek verdim.",
+      "title": "Yapay Zekâ Destekli Femtosaniye Lazer İşleme",
+      "category": [
+        "Bilimsel Araştırma",
+        "Makine Öğrenmesi",
+        "Isıl Analiz",
+        "Mühendislik Simülasyonu"
+      ]
+    }
+  },
+  "cover": "/images/projects/femtosecond-laser-research/copper.png",
+  "home": {
+    "group": "lab",
+    "study": "thermal",
+    "title": [
+      "Reading a heat map",
+      "Bir ısı haritasını okumak"
+    ],
+    "text": [
+      "For our laser study, I worked with simulated images of heat spreading across a circuit board. I compared five classifiers to see how well they could tell six materials apart.",
+      "Lazer araştırmamızda, ısının devre kartında nasıl yayıldığını gösteren simülasyon görüntüleriyle çalıştım. Altı malzemeyi ne kadar iyi ayırt edebildiklerini görmek için beş sınıflandırıcıyı karşılaştırdım."
+    ],
+    "points": [
+      {
+        "label": [
+          "Pulse",
+          "Darbe"
+        ],
+        "section": "materials",
+        "text": [
+          "In ANSYS, our team simulated a laser pulse. We concentrated the heat at the centre of the spot and let it taper off toward the edges.",
+          "ANSYS’te lazer darbesini simüle ettik. Isı girdisini merkezde en yüksek, kenarlara doğru giderek azalacak şekilde modelledik."
+        ]
+      },
+      {
+        "label": [
+          "Copper",
+          "Bakır"
+        ],
+        "section": "preparation",
+        "text": [
+          "I counted pixels in 256 shades of gray. The histogram tells me how often each shade appears in this simulated copper map, but it loses the pattern of rings.",
+          "Bu bakır simülasyonunda her gri tona düşen pikselleri saydım. Histogramda 256 tonun dağılımını görebiliyorum ama halkaların şekli kayboluyor."
+        ]
+      }
+    ]
+  },
+  "listing": {
+    "title": [
+      "Femtosecond laser processing",
+      "Femtosaniye lazerle işleme"
+    ],
+    "text": [
+      "I compared five classifiers to see how well they could identify six circuit board materials from simulated heat patterns.",
+      "Simülasyonla elde edilen ısı haritalarından altı devre kartı malzemesini ayırt etmek için beş sınıflandırıcıyı karşılaştırdım."
+    ]
+  }
+}

@@ -1,0 +1,864 @@
+/* Home uses the aircraft's dotted drawing surface for each project. */
+body {
+  container-type: inline-size;
+}
+main p {
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: wrap;
+  hyphens: auto;
+  hyphenate-limit-chars: 10 4 4;
+}
+#work,
+#experience,
+.personal,
+.philosophy {
+  border: 0;
+}
+#experience {
+  padding-top: clamp(62px, 6vw, 92px);
+}
+#work {
+  padding-bottom: clamp(30px, 3vw, 48px);
+}
+.sale-story {
+  margin-top: clamp(58px, 6vw, 90px);
+}
+.personal {
+  padding-top: clamp(54px, 6vw, 90px);
+  padding-bottom: clamp(32px, 4vw, 66px);
+}
+.toolkit {
+  border-bottom: 1px solid var(--rule);
+}
+.philosophy {
+  padding-bottom: clamp(70px, 7.2vw, 110px);
+}
+
+.practice-copy .instrument {
+  animation: none;
+}
+#experience,
+#contact {
+  position: relative;
+  isolation: isolate;
+}
+#experience:before,
+#contact:before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  inset: -96px 0 -60px;
+  inset-inline: calc(50% - 50cqw);
+  background: linear-gradient(
+    transparent,
+    color-mix(in srgb, var(--blue) 4%, transparent) 35% 60%,
+    transparent
+  );
+}
+#experience button:not(.primary),
+#contact button {
+  background: transparent;
+}
+#contact:before {
+  inset-block: -78px -30px;
+  background: linear-gradient(
+    transparent,
+    color-mix(in srgb, var(--blue) 5%, transparent) 78px,
+    transparent
+  );
+}
+#contact {
+  border-top: 0;
+}
+/* The same wash sits behind the aircraft and the first pair of studies. */
+#work {
+  position: relative;
+  isolation: isolate;
+}
+#work:before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset: -150px 0 auto;
+  inset-inline: calc(50% - 50cqw);
+  height: clamp(600px, 52vw, 860px);
+  background: linear-gradient(
+    transparent,
+    color-mix(in srgb, var(--blue) 3%, transparent) 45% 58%,
+    transparent
+  );
+}
+
+#work .study {
+  position: relative;
+  isolation: isolate;
+  color: var(--blue);
+  background: transparent;
+  border-radius: 0;
+}
+#work .study::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--blue) 31%, transparent) 0.9px,
+      transparent 1px
+    )
+    center/18px 18px;
+  mask-image: radial-gradient(ellipse closest-side, #000 60%, transparent 150%);
+  z-index: -1;
+}
+#work .study svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: none;
+}
+.dark #work .base-plate {
+  filter: drop-shadow(0 0 1px #c1e4ff) brightness(1.08);
+}
+
+/* The anchor covers the drawing. Its sibling buttons keep separate hit areas. */
+.study-figure {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  container-type: inline-size;
+}
+.study-figure:not(:has(button:not([hidden]))) .notation {
+  display: none;
+}
+.study-figure figcaption {
+  font: inherit;
+}
+.study-dot {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+.pin-map:has(button:not([hidden])) .study-dot {
+  cursor: pointer;
+  pointer-events: auto;
+}
+.study-dot:hover {
+  box-shadow: inset 0 0 0 1px var(--blue);
+  background: color-mix(in srgb, var(--blue) 10%, transparent);
+}
+#work .study-figure .project {
+  position: static;
+}
+#work .study-figure .project::after,
+.pin-map {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 16/10;
+}
+.pin-map {
+  pointer-events: none;
+  z-index: 1;
+}
+.pin-map .callout {
+  z-index: 1;
+  top: 16%;
+  left: 2%;
+  pointer-events: auto;
+  font-size: clamp(11px, 2.4cqw, 14px);
+  padding: 0 6px;
+  gap: 5px;
+  min-height: 44px;
+  background: transparent;
+}
+.pin-map .callout[hidden],
+.study-controls .step[hidden] {
+  display: none;
+}
+.pin-map b {
+  font-weight: inherit;
+  background: var(--bg);
+  padding: 5px 2px;
+}
+.pin-map .callout span {
+  width: 26px;
+  height: 26px;
+  background: var(--bg);
+  box-shadow: 0 0 0 3px var(--bg);
+}
+.pin-map .callout:is(:hover, :focus-visible, [aria-pressed="true"]) span {
+  color: var(--bg);
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.pin-map [aria-pressed="true"] span {
+  rotate: 45deg;
+}
+.pin-map .callout[data-pin="2"] {
+  left: auto;
+  right: 2%;
+  top: 20.25%;
+  flex-direction: row-reverse;
+}
+.sale-story .pin-map .callout {
+  top: 22%;
+  width: 44px;
+  justify-content: center;
+  left: calc(8% - 22px);
+}
+.sale-story .pin-map .callout[data-pin="2"] {
+  right: calc(8% - 22px);
+  left: auto;
+}
+.sale-story .pin-map b {
+  position: absolute;
+  bottom: 90%;
+  padding: 6px;
+  border-radius: 4px;
+  visibility: hidden;
+}
+.sale-story .callout:first-child b {
+  left: 0;
+}
+.sale-story .callout[data-pin="2"] b {
+  right: 0;
+}
+.sale-story .callout:is(:hover, :focus-visible) b {
+  visibility: visible;
+}
+#work .notation {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.notation circle {
+  fill: currentColor;
+  stroke: var(--bg);
+  stroke-width: 2;
+}
+#work .notation g {
+  opacity: 0.86;
+}
+#work [data-mode="1"] .notation g:last-child,
+#work [data-mode="2"] .notation g:first-child {
+  opacity: 0.16;
+}
+#work [data-mode="1"] .notation g:first-child,
+#work [data-mode="2"] .notation g:last-child {
+  stroke-width: 3;
+  opacity: 1;
+}
+#work [data-mode="1"] .notation g:first-child circle,
+#work [data-mode="2"] .notation g:last-child circle {
+  r: 10px;
+}
+.lab-story .study-figure[data-mode="1"] .raised,
+.sale-story .study-figure[data-mode="1"] .sheet,
+.sale-story .study-figure[data-mode="2"] .raised {
+  translate: 0 -12px;
+}
+.lab-story .study-figure[data-mode="2"] .raised,
+.sale-story .study-figure[data-mode="2"] .sheet,
+.sale-story .study-figure[data-mode="1"] .raised {
+  filter: saturate(0.48);
+}
+#work .study-figure[data-study="thermal"][data-mode="2"] .heat-ring {
+  transform-origin: 321px 193px;
+  transform: scale(2);
+}
+/* One caption scale for the aircraft, experiments and photographs. */
+#work .study-figure figcaption {
+  border-top: 1px solid var(--rule);
+  margin-top: 6px;
+  padding-top: 13px;
+}
+#work .study-heading {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  align-items: center;
+  gap: 8px;
+}
+#work .study-heading h3 {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  font-size: 16px;
+  margin: 0;
+}
+#work .study-heading h3 span {
+  font-size: 0.95em;
+  color: inherit;
+}
+.frame-count,
+.bio-kicker {
+  font: 13px/1.35 var(--mono);
+  color: var(--blue);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+#work .study-copy p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.48;
+  max-width: 58ch;
+}
+#work .study-copy a {
+  display: inline;
+  white-space: nowrap;
+  color: var(--blue);
+  margin-right: 4px;
+  font-size: inherit;
+}
+#work .study-copy a:hover {
+  color: var(--link-hover);
+}
+.study-controls {
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+.study-controls .step,
+.home-album .step {
+  width: 38px;
+  height: 38px;
+  background: transparent;
+}
+.study-controls .step:is(:focus-visible, :hover),
+.home-album .step:is(:hover, :focus-visible) {
+  background: var(--blue);
+  color: var(--bg);
+}
+@container (min-width:440px) {
+  #work .study-figure figcaption {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 14px;
+    align-items: start;
+    padding-top: 16px;
+  }
+  #work .study-heading {
+    display: contents;
+  }
+  .study-controls {
+    grid-column: 2;
+    grid-row: 1/3;
+    align-self: center;
+    gap: 9px;
+  }
+  .study-controls .step {
+    width: 42px;
+    height: 42px;
+  }
+  #work .study-copy p {
+    margin-top: 6px;
+    line-height: 1.45;
+  }
+}
+@container (max-width:400px) {
+  #work .study-heading h3 {
+    gap: 8px;
+    font-size: 15px;
+  }
+  .pin-map .callout {
+    padding: 0 4px;
+    gap: 3px;
+  }
+  .study-controls .step {
+    width: 35px;
+    height: 35px;
+  }
+}
+@container (max-width:380px) {
+  #work .study-heading h3 {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .frame-count {
+    font-size: 12px;
+  }
+}
+
+/* Echo the drafting surface from the project drawings in the live plot,
+   the photo margin and the contour drawing. */
+#experience {
+  position: relative;
+  align-items: start;
+}
+.placements {
+  align-self: center;
+}
+.job-link h3 {
+  font-size: clamp(20px, 1.65vw, 24px);
+}
+.job-link .job-role,
+.job-link p {
+  font-size: 15px;
+  line-height: 1.52;
+}
+.job-link:after {
+  outline: 3px solid var(--bg);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 38%, transparent);
+}
+.job-link:is(:hover, :focus-visible):after {
+  box-shadow:
+    0 0 0 4px var(--blue),
+    0 0 0 8px color-mix(in srgb, var(--blue) 12%, transparent);
+}
+.job-title .tenure {
+  font-size: 13px;
+}
+#experience .instrument figcaption {
+  flex-wrap: wrap;
+  font:
+    600 14px/1.4 "DM Sans",
+    sans-serif;
+  color: var(--ink);
+}
+#experience .phase-hint {
+  font:
+    400 13px/1.4 "DM Sans",
+    sans-serif;
+  color: var(--muted);
+  margin-left: auto;
+}
+#experience #plot {
+  background: none;
+  position: relative;
+}
+#experience #plot:after,
+.terrain:after,
+.album-print:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(currentColor, currentColor) 2% 5%/13px 1px,
+    linear-gradient(currentColor, currentColor) 98% 95%/13px 1px,
+    linear-gradient(currentColor, currentColor) calc(2% + 6px) calc(5% - 5px) /
+      1px 13px,
+    linear-gradient(currentColor, currentColor) calc(98% - 6px)
+      calc(95% + 5px) / 1px 13px;
+  background-repeat: no-repeat;
+  color: var(--blue);
+  opacity: 0.42;
+}
+#experience #plot:before,
+.home-album:before,
+.terrain:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--blue) 28%, transparent) 0.8px,
+      transparent 1px
+    )
+    center/18px 18px;
+  mask-image: radial-gradient(ellipse closest-side, #000 52%, transparent 147%);
+}
+#experience #plot:after {
+  inset: 6px;
+}
+#experience .signal-tools label {
+  max-width: none;
+}
+.toolkit summary {
+  font-size: 20px;
+}
+.home-album {
+  grid-row: span 2;
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  min-width: 0;
+}
+.home-album:before {
+  inset: -6% -8% 11%;
+}
+.album-print {
+  touch-action: pan-y pinch-zoom;
+  position: relative;
+  margin-inline: 5%;
+  aspect-ratio: 1;
+}
+.album-print:after {
+  inset: -6% -7%;
+}
+.album-print > div {
+  position: absolute;
+  inset: 0;
+}
+.personal .home-album .album-print img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  max-width: none;
+  margin: 0;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 3px;
+  object-position: 50% 28%;
+}
+.personal .home-album [data-photo="flag"] img {
+  object-position: 50% 22%;
+}
+.home-album figcaption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 5% 0;
+  padding: 13px 0 0;
+  border-top: 1px solid var(--rule);
+  font: inherit;
+}
+.home-album .step[hidden] {
+  display: none;
+}
+.home-album .views > div {
+  align-self: center;
+}
+.home-album .views {
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.4;
+}
+.bio-kicker {
+  display: block;
+  margin-bottom: 12px;
+}
+.personal .aspire-preview h2 {
+  font-size: 21px;
+}
+.personal #about p,
+.personal .aspire-preview p {
+  font-size: clamp(16px, 1.2vw, 18px);
+  line-height: 1.6;
+}
+.personal #about a,
+.personal .aspire-preview a {
+  font-size: 15px;
+}
+.personal .aspire-preview {
+  margin-top: 17px;
+  padding-top: 20px;
+}
+.philosophy {
+  padding-top: clamp(38px, 5vw, 76px);
+}
+.mount .terrain .ridge {
+  fill: url(#altitude);
+  stroke: none;
+}
+.mount .terrain .far {
+  fill: color-mix(in srgb, var(--blue) 5%, transparent);
+}
+.mount .terrain .crease {
+  stroke: color-mix(in srgb, var(--blue) 30%, transparent);
+}
+.terrain:before {
+  inset: 0;
+  opacity: 0.6;
+}
+.terrain:after {
+  inset: 0;
+  opacity: 0.35;
+}
+@media (max-width: 1000px) {
+  .album-print {
+    aspect-ratio: 0.8;
+  }
+  .home-album figcaption {
+    margin-inline: 0;
+  }
+  #experience .phase-hint {
+    width: 100%;
+    margin: 0;
+  }
+}
+@media (min-width: 761px) and (max-width: 960px) {
+  #work .study-heading h3 {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  #work .study-heading h3 {
+    font-size: 15px;
+  }
+  #work .study-copy p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 5px;
+  }
+  .home-album {
+    max-width: 480px;
+    margin: 0 auto 36px;
+  }
+  .home-album:before {
+    inset: -4% -3% 13%;
+  }
+  .album-print {
+    aspect-ratio: 1.04;
+    margin-inline: 4%;
+  }
+  .album-print:after {
+    inset: -5% -6%;
+  }
+  .home-album .step {
+    width: 36px;
+    height: 36px;
+  }
+  .home-album figcaption {
+    gap: 6px;
+  }
+  .home-album .frame-count {
+    font-size: 11px;
+  }
+  #experience .phase-hint {
+    width: auto;
+    margin-left: auto;
+  }
+  .personal .aspire-preview {
+    margin-top: 18px;
+  }
+  .philosophy {
+    padding-top: 34px;
+  }
+}
+@media (max-width: 470px) {
+  #experience .phase-hint {
+    width: 100%;
+    margin: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-album [data-photo]:not([hidden]) {
+    animation: turn-print 0.45s cubic-bezier(0.2, 0.75, 0.25, 1) both;
+  }
+  @keyframes turn-print {
+    from {
+      opacity: 0;
+      translate: 7px 0;
+    }
+    to {
+      opacity: 1;
+      translate: none;
+    }
+  }
+  .job-link:after {
+    transition: box-shadow 0.32s;
+  }
+  @supports (animation-timeline: view()) {
+    #plot,
+    .album-print,
+    .terrain {
+      view-timeline-name: --illustration;
+    }
+    #plot canvas,
+    .terrain .contours {
+      animation: unfold linear both;
+      animation-timeline: --illustration;
+      animation-range: entry 0% entry 90%;
+    }
+    @keyframes unfold {
+      from {
+        clip-path: inset(0 70% 0 0);
+        opacity: 0.28;
+      }
+      to {
+        clip-path: inset(0);
+        opacity: 1;
+      }
+    }
+    .personal .album-print {
+      animation: place-print linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 87%;
+      transform-origin: 20% 50%;
+    }
+    @keyframes place-print {
+      from {
+        transform: translateY(14px) rotate(-2deg) scale(0.97);
+      }
+      to {
+        transform: none;
+      }
+    }
+    .mount .terrain .far {
+      animation: distant-ridge linear both;
+      animation-timeline: --illustration;
+      animation-range: entry 0% entry 90%;
+    }
+    @keyframes distant-ridge {
+      from {
+        translate: -14px 24px;
+      }
+      to {
+        translate: 0 0;
+      }
+    }
+  }
+}
+
+.mount.playing .ridge {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mount.awaiting-trail:not(.playing) :is(.climb, .point, .future, .milestone) {
+    opacity: 0;
+  }
+  .pin-map .callout span,
+  .notation g,
+  .notation circle,
+  .study :is(.raised, .base-plate, .sheet, .heat-ring) {
+    transition:
+      opacity 0.3s,
+      filter 0.3s,
+      rotate 0.3s,
+      translate 0.5s cubic-bezier(0.2, 0.75, 0.25, 1),
+      r 0.3s,
+      transform 0.45s;
+  }
+  @supports (animation-timeline: view()) {
+    .hero {
+      view-timeline-name: --flight;
+    }
+    .hero .drawing {
+      animation: lift-aircraft linear both;
+      animation-timeline: --flight;
+      animation-range: exit 0% exit 90%;
+    }
+    @keyframes lift-aircraft {
+      to {
+        translate: 0 -18px;
+      }
+    }
+    .rotor-turn {
+      animation: flight-turn linear both;
+      animation-timeline: --flight;
+      animation-range: exit 0% exit 90%;
+    }
+    @keyframes flight-turn {
+      to {
+        transform: rotate(155deg);
+      }
+    }
+    #work .study {
+      view-timeline-name: --project;
+    }
+    #work .study :is(.raised, .base-plate, .sheet, .beam, .notation) {
+      animation: assemble linear both;
+      animation-timeline: --project;
+      animation-range: entry 0% entry 90%;
+    }
+    .study .raised {
+      --origin: translateY(-31px);
+    }
+    .study .sheet {
+      --origin: translateY(18px);
+    }
+    .study .base-plate {
+      --origin: translateY(44px);
+    }
+    .study .beam {
+      --origin: scaleY(0.48);
+      transform-origin: 321px 100px;
+    }
+    #work .study .notation {
+      animation-name: label-study;
+      animation-range: entry 58% entry 94%;
+    }
+    @keyframes assemble {
+      from {
+        transform: var(--origin);
+      }
+      to {
+        transform: none;
+      }
+    }
+    @keyframes label-study {
+      from {
+        opacity: 0.15;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+    /* Let each visible section hand off to the next without moving the controls. */
+    .job-link {
+      view-timeline-name: --placement;
+    }
+    .job-link:after {
+      animation: note-point linear both;
+      animation-timeline: --placement;
+      animation-range: entry 0% entry 75%;
+    }
+    @keyframes note-point {
+      from {
+        scale: 0.55;
+        opacity: 0.5;
+      }
+      to {
+        scale: 1;
+        opacity: 1;
+      }
+    }
+    .personal,
+    #experience {
+      view-timeline-name: --section;
+    }
+    .home-album:before,
+    #experience:before {
+      animation: paper-light linear both;
+      animation-timeline: --section;
+      animation-range: entry 0% entry 85%;
+    }
+    @keyframes paper-light {
+      from {
+        opacity: 0.28;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+    .aspire-preview,
+    .mountcopy,
+    .practice-copy {
+      animation: align-notes linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 62%;
+    }
+    @keyframes align-notes {
+      from {
+        translate: 0 11px;
+      }
+      to {
+        translate: 0 0;
+      }
+    }
+    .job-link:before {
+      transform-origin: top;
+      animation: draw-stem linear both;
+      animation-timeline: --placement;
+      animation-range: entry 0% entry 100%;
+    }
+    @keyframes draw-stem {
+      from {
+        transform: scaleY(0);
+      }
+    }
+  }
+}

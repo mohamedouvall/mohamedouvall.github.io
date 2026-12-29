@@ -1,0 +1,66 @@
+{
+  "id": 5,
+  "slug": "orderlens",
+  "title": "OrderLens",
+  "category": [
+    "Software Development"
+  ],
+  "template": "compact",
+  "featured": true,
+  "contentStatus": "ready",
+  "repository": "https://github.com/mohamedouvall/OrderLens",
+  "summary": "Track orders from marketplace spreadsheets through picking, shipment and returns. See which units are still available.",
+  "gallery": [],
+  "videos": [],
+  "sections": [],
+  "cover": "/images/projects/orderlens/picking-en.webp",
+  "translations": {
+    "tr": {
+      "summary": "Pazaryeri dosyalarındaki siparişleri hazırlıktan sevkiyata ve iadeye kadar izleyin. Satışa açık stok miktarını görün.",
+      "category": [
+        "Yazılım Geliştirme"
+      ],
+      "cover": "/images/projects/orderlens/picking-tr.webp"
+    }
+  },
+  "technologies": [
+    "React",
+    "TypeScript",
+    "FastAPI",
+    "SQLite"
+  ],
+  "home": {
+    "group": "shop",
+    "study": "stock",
+    "text": [
+      "If I reserve this order or accept a return, how many units can I still sell?",
+      "Bu sipariş için stok ayırırsam ya da bir iade alırsam kaç ürün satabilirim?"
+    ],
+    "points": [
+      {
+        "label": [
+          "Reserve",
+          "Ayırma"
+        ],
+        "section": "demo",
+        "text": [
+          "Reserve 5 of 20 bags in the demo. All 20 are on the shelf, but only 15 are for sale.",
+          "Demoda 20 çantadan 5’ini bir siparişe ayırın. Rafta hâlâ 20 çanta var ama yalnızca 15’i satışa açık."
+        ],
+        "scenario": "reserve"
+      },
+      {
+        "label": [
+          "Returns",
+          "İade"
+        ],
+        "section": "demo",
+        "text": [
+          "A returned bag goes back on sale only after it passes inspection.",
+          "İade edilen çanta, ancak kontrolden geçerse satışa döner."
+        ],
+        "scenario": "returns"
+      }
+    ]
+  }
+}

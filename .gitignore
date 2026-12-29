@@ -1,0 +1,20 @@
+node_modules/
+dist/
+
+/Projects/.uav-review/
+/Projects/UAV_content/
+/Projects/Research_content/
+/Projects/.research-review/
+/Projects/UAV_content.zip
+/UAV_content.zip
+/Projects/.boost-review/
+/Projects/.products-review/
+/Projects/personal photographs/
+
+# Private source material, review runs and application-specific files
+/Projects/
+output/
+screenshots/
+.vercel/
+.env*
+!.env.example

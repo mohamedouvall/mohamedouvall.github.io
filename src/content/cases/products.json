@@ -1,0 +1,46 @@
+{
+  "reset": [
+    "Reset",
+    "Sıfırla"
+  ],
+  "expand": [
+    "Enlarge",
+    "Büyüt"
+  ],
+  "close": [
+    "Close",
+    "Kapat"
+  ],
+  "full": [
+    "Actual size",
+    "Gerçek boyut"
+  ],
+  "fit": [
+    "Fit to screen",
+    "Ekrana sığdır"
+  ],
+  "screens": [
+    "Product screens",
+    "Uygulama ekranları"
+  ],
+  "demo": [
+    "Fictional example",
+    "Örnek senaryo"
+  ],
+  "build": [
+    "How it works locally",
+    "Yerel çalışma biçimi"
+  ],
+  "again": [
+    "Start again",
+    "Yeniden başla"
+  ],
+  "prev": [
+    "Previous screen",
+    "Önceki ekran"
+  ],
+  "next": [
+    "Next screen",
+    "Sonraki ekran"
+  ]
+}
